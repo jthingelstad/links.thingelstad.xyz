@@ -421,6 +421,23 @@ class EnrichmentTest(Base):
         self.fixture.pages["2020"][C["id"]] = dict(WAYBACK_ONLY, error="HTTP 404")
         self.assertFails(f"pages/2020.json {C['id']}: liveness fields with no liveness check", ": error")
 
+    def test_a_refused_wayback_answer(self):
+        """The archive will not answer for the link: refused and when, or what it said before plus refused."""
+        self.fixture.pages["2020"][C["id"]] = dict(WAYBACK_ONLY, wayback={"refused": True, "checked": STAMP})
+        self.fixture.pages["2019"][B["id"]] = page_record(
+            wayback={"first": WAYBACK["first"], "last": WAYBACK["last"], "count": 3, "refused": True, "checked": STAMP}
+        )
+        report, _ = self.run_validate()
+        self.assertTrue(report.ok, report.errors)
+        self.fixture.pages["2020"][C["id"]] = dict(WAYBACK_ONLY, wayback={"refused": False, "checked": STAMP})
+        self.assertFails(f"{C['id']} wayback: refused is not true")
+        self.fixture.pages["2020"][C["id"]] = dict(WAYBACK_ONLY, wayback={"refused": True, "first": None, "checked": STAMP})
+        self.assertFails(f"{C['id']} wayback: unknown first")
+        self.fixture.pages["2020"][C["id"]] = dict(WAYBACK_ONLY, wayback={"refused": True, "checked": "yesterday"})
+        self.assertFails(f"{C['id']} wayback: checked is not YYYY-MM-DDTHH:MM:SSZ")
+        self.fixture.pages["2020"][C["id"]] = dict(WAYBACK_ONLY, wayback={"checked": STAMP, "refused": True})
+        self.assertFails(f"{C['id']} wayback: fields out of order")
+
     def test_a_liveness_record_has_every_liveness_field(self):
         partial = page_record()
         del partial["content_type"]

@@ -183,10 +183,13 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   `com.thingelstad.links-nightly` (`tools/nightly.sh` at 00:30 Central; the plist is in
   `launchd/`), which commits `data/` and `public/media` as "Nightly: sync and
   enrichment, <date>" and pushes, and the push releases to the AWS publisher. CI never holds the token. The
-  job needs the main checkout on `main` and clean, so work in a worktree. While the
-  first enrichment pass runs (about three weeks of nights) a night takes about three
-  hours (2026-10-24: 1,000 hosts in 75 minutes, 800 Wayback lookups in 97 minutes), so
-  the main checkout is busy from 00:30 to about 03:30 Central.
+  job needs the main checkout on `main` and clean, so work in a worktree. A night
+  does a night's share of each recheck (250 hosts, 200 Wayback lookups; `tools/README.md`,
+  "After the first pass"), about 18 minutes now and about 45 from 2027-01-22, so the
+  main checkout is busy from 00:30 to about 01:15 Central. A link the Wayback Machine
+  refuses to answer for (`wayback.refused`) is never asked about again (Jamie,
+  2026-11-29: "if wayback refused we should NOT recheck... we aren't being good
+  friends by doing that"); never add a recheck for one.
 - **Sitemap dates** (2026-10-28, `src/lib/lastmod.ts`, the sitemap's `serialize` in
   `astro.config.mjs`): every URL carries the date its content last changed, never the
   build time. A record: saved, the newest issue that carried it, a later mention or

@@ -323,12 +323,12 @@ loads `.env` and `GITHUB_TOKEN` from `gh auth token` without echoing either; run
 archive, never the active local Weekly checkout); `sky.py`, which embeds the new links
 on Bedrock as `cloud-engineer` (the profile's `credential_process` needs no login) and
 makes them stars, keeping the vectors in
-`~/Library/Application Support/links.thingelstad.xyz/vectors/`; then, one after another, `enrich_hosts.py --limit 1000`,
-`enrich_facts.py --limit 500` and `enrich_pages.py --wayback-only --limit 800`;
+`~/Library/Application Support/links.thingelstad.xyz/vectors/`; then, one after another, `enrich_hosts.py --limit 250`,
+`enrich_facts.py --limit 500` and `enrich_pages.py --wayback-only --limit 200`;
 validates `data/`; commits `data/` and `public/media/` as `Linking Things nightly` with
 the message `Nightly: sync and enrichment, <YYYY-MM-DD>` and each step's summary in the
 body; and pushes to main with retries after 2, 4, 8 and 16 seconds. A Pinboard rate
-limit, a Bedrock failure, a Wayback refusal or a GitHub rate limit is logged and the
+limit, a Bedrock failure, the archive turning us away or a GitHub rate limit is logged and the
 run goes on (after a Bedrock failure the new links wait a night for their stars); a failed
 validation exits 1 and leaves the tree as it is for a look.
 
@@ -337,8 +337,13 @@ validation exits 1 and leaves the tree as it is for a look.
 00:30 runs it on waking). A first pass over the 7,064 hosts and 16,524 Wayback lookups
 takes about three weeks of nights of about three hours each (2026-10-24: 1,000 hosts in
 75 minutes, 800 Wayback lookups in 97 minutes at the 6 s pace, committed at 03:21
-Central); after that a night is well under an hour. The per-night limits are set in
-`tools/nightly.sh`.
+Central). That pass ended on 2026-11-17. Since 2026-11-29 the per-night limits in
+`tools/nightly.sh` are a night's share of each recheck (250 hosts, 200 Wayback
+lookups), so a night is about 18 minutes of host checks and, from 2027-01-22 when
+the first Wayback answers turn 90 days old, about 24 minutes of Wayback: the same
+every night. With 1,000 and 800 the rechecks came back as the waves the first pass
+made, a week of 70-minute host checks each month and three weeks of 96-minute
+Wayback nights each quarter.
 
 **Logs:** `~/Library/Logs/links/nightly.log`, every line stamped in US Central, with each
 tool's full output; launchd's own `nightly.out` and `nightly.err` beside it. The lock is

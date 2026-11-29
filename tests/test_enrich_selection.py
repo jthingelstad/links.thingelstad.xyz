@@ -230,6 +230,52 @@ class PageSelectTest(unittest.TestCase):
         live = {"checked": "2026-10-01T00:00:00Z", "method": "enrich_pages", "version": 1, "status": 200, "alive": True}
         self.assertEqual(pg.with_wayback(live, observed, NOW)["checked"], "2026-10-01T00:00:00Z")
 
+    def test_a_refused_link_is_never_due(self):
+        """Jamie, 2026-11-29: "if wayback refused we should NOT recheck... we aren't being good
+        friends by doing that". 240 links were asked about every night, six seconds apiece."""
+        a = link("https://www.theguardian.com/a", "2022-01-02T00:00:00Z")
+        b = link("https://b.example/", "2022-01-03T00:00:00Z")
+        store = FakeStore(
+            {
+                a["id"]: {"checked": days_ago(400), "wayback": {"refused": True, "checked": days_ago(400)}},
+                b["id"]: {"checked": days_ago(400), "wayback": {"checked": days_ago(400)}},
+            }
+        )
+        self.assertEqual([item["id"] for item, _ in pg.select([a, b], store, NOW, mode="wayback")], [b["id"]])
+        # Not even when a run asks for everything older than a day.
+        chosen = pg.select([a, b], store, NOW, mode="wayback", recheck_after=1)
+        self.assertEqual([item["id"] for item, _ in chosen], [b["id"]])
+        self.assertIsNone(pg.wayback_due(store.get(a["id"]), NOW, 0))
+        # A person naming the link is the one way to ask again.
+        self.assertEqual(pg.select([a, b], store, NOW, mode="wayback", ids=[a["id"]]), [(a, "named")])
+
+    def test_a_refusal_record(self):
+        record = pg.with_refusal(None, NOW)
+        self.assertEqual(
+            record,
+            {"checked": "2026-10-23T12:00:00Z", "method": "enrich_pages", "version": 1,
+             "wayback": {"refused": True, "checked": "2026-10-23T12:00:00Z"}},
+        )
+        self.assertEqual(list(record["wayback"]), ["refused", "checked"])
+        self.assertEqual(pg.with_refusal(record, datetime(2027, 2, 1, tzinfo=timezone.utc))["wayback"]["refused"], True)
+
+    def test_a_refusal_keeps_what_the_archive_said_before(self):
+        """A site that leaves the archive's index later does not take its captures with it."""
+        answered = {"checked": "2026-10-24T02:00:00Z", "method": "enrich_pages", "version": 1,
+                    "wayback": {"first": "2005-03-02T00:00:00Z", "last": "2026-10-01T00:00:00Z", "count": 10000,
+                                "count_capped": True, "checked": "2026-10-24T02:00:00Z"}}
+        later = datetime(2027, 1, 23, tzinfo=timezone.utc)
+        record = pg.with_refusal(answered, later)
+        self.assertEqual(
+            record["wayback"],
+            {"first": "2005-03-02T00:00:00Z", "last": "2026-10-01T00:00:00Z", "count": 10000, "count_capped": True,
+             "refused": True, "checked": "2026-10-24T02:00:00Z"},  # checked still dates the captures
+        )
+        self.assertEqual(record["checked"], "2026-10-24T02:00:00Z")
+        self.assertNotIn("refused", answered["wayback"])  # the earlier record is not changed in place
+        self.assertIsNone(pg.wayback_due(record, datetime(2030, 1, 1, tzinfo=timezone.utc)))
+        self.assertEqual(pg.with_refusal(record, later), record)  # asked again by name: nothing more to add
+
 
 if __name__ == "__main__":
     unittest.main()
