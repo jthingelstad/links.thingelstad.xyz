@@ -36,7 +36,7 @@
   }
  },
  "waitbutwhy.com": {
-  "checked": "2026-10-30T06:16:10Z",
+  "checked": "2026-11-29T07:38:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -62,9 +62,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:10Z",
+   "checked": "2026-11-29T07:38:00Z",
    "title": "Wait But Why",
-   "generator": "Site Kit by Google 1.190.0",
+   "generator": "Site Kit by Google 1.192.0",
    "feeds": [
     {
      "type": "rss",
@@ -88,7 +88,7 @@
   }
  },
  "waiterrant.net": {
-  "checked": "2026-10-30T06:16:12Z",
+  "checked": "2026-11-29T07:38:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -112,7 +112,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:12Z",
+   "checked": "2026-11-29T07:38:03Z",
    "title": "Waiter Rant - DO YOU WANT POMMES FRITES WITH THAT?",
    "generator": "Divi v.4.27.8",
    "feeds": [
@@ -133,7 +133,7 @@
   }
  },
  "waitwow.com": {
-  "checked": "2026-10-30T06:16:15Z",
+  "checked": "2026-11-29T07:38:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -154,24 +154,23 @@
    "mx": false
   },
   "https": {
-   "reachable": false,
+   "reachable": true,
    "redirects_http": true,
-   "status": null,
-   "error": "tls: UNEXPECTED_EOF_WHILE_READING"
+   "status": 403
   },
   "home": {
-   "checked": "2026-10-30T06:16:15Z",
+   "checked": "2026-11-29T07:38:05Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "tls: UNEXPECTED_EOF_WHILE_READING"
+   "error": "HTTP 403 (Cloudflare challenge)"
   }
  },
  "wakingup.com": {
-  "checked": "2026-10-30T06:16:16Z",
+  "checked": "2026-11-29T07:38:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -195,7 +194,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:16Z",
+   "checked": "2026-11-29T07:38:06Z",
    "title": "Waking Up - A New Operating System for Your Mind",
    "generator": null,
    "feeds": [],
@@ -205,7 +204,7 @@
   }
  },
  "walkingshadow.org": {
-  "checked": "2026-10-30T06:16:19Z",
+  "checked": "2026-11-29T07:38:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -231,9 +230,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:19Z",
+   "checked": "2026-11-29T07:38:09Z",
    "title": "Walking Shadow Theatre Company - Original Theater in Minneapolis",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -252,15 +251,15 @@
   }
  },
  "walkscore.com": {
-  "checked": "2026-10-30T06:16:23Z",
+  "checked": "2026-11-29T07:38:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "3.210.65.236",
-    "23.23.105.100",
-    "54.163.193.32"
+    "34.235.55.29",
+    "52.4.187.156",
+    "54.83.80.242"
    ],
    "aaaa": [],
    "cname": null,
@@ -278,7 +277,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:23Z",
+   "checked": "2026-11-29T07:38:13Z",
    "title": "Find Apartments for Rent and Rentals - Get Your Walk Score",
    "generator": null,
    "feeds": [],
@@ -288,7 +287,7 @@
   }
  },
  "wallabag.org": {
-  "checked": "2026-10-30T06:16:27Z",
+  "checked": "2026-11-29T07:38:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -311,9 +310,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:27Z",
+   "checked": "2026-11-29T07:38:17Z",
    "title": "Save the web, freely | wallabag: a self hostable application for saving web pages",
-   "generator": "Eleventy v3.1.7",
+   "generator": "Eleventy v3.1.8",
    "feeds": [],
    "hcard": false,
    "rel_me": [
@@ -323,7 +322,7 @@
   }
  },
  "wallbase.cc": {
-  "checked": "2026-10-30T06:16:31Z",
+  "checked": "2026-11-29T07:38:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -349,7 +348,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:31Z",
+   "checked": "2026-11-29T07:38:21Z",
    "title": "Wallhalla - Quality Wallpapers",
    "generator": null,
    "feeds": [],
@@ -359,7 +358,7 @@
   }
  },
  "walletchat.fun": {
-  "checked": "2026-10-30T06:16:33Z",
+  "checked": "2026-11-29T07:38:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -381,7 +380,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:33Z",
+   "checked": "2026-11-29T07:38:23Z",
    "title": "WalletChat - Wallet to Wallet messaging chat for web3",
    "generator": null,
    "feeds": [],
@@ -391,7 +390,7 @@
   }
  },
  "walletwallet.alen.ro": {
-  "checked": "2026-10-30T06:16:36Z",
+  "checked": "2026-11-29T07:38:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -414,7 +413,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:36Z",
+   "checked": "2026-11-29T07:38:25Z",
    "title": "WalletWallet — Create Apple Passes for Free",
    "generator": null,
    "feeds": [],
@@ -424,7 +423,7 @@
   }
  },
  "wallofaweso.me": {
-  "checked": "2026-10-30T06:16:40Z",
+  "checked": "2026-11-29T07:38:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -443,7 +442,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:16:40Z",
+   "checked": "2026-11-29T07:38:28Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -454,7 +453,7 @@
   }
  },
  "wallpaper.com": {
-  "checked": "2026-10-30T06:16:40Z",
+  "checked": "2026-11-29T07:38:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -479,7 +478,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:40Z",
+   "checked": "2026-11-29T07:38:28Z",
    "title": "Wallpaper*: design, interiors, architecture, fashion, art",
    "generator": null,
    "feeds": [
@@ -495,7 +494,7 @@
   }
  },
  "wallstreetandtech.com": {
-  "checked": "2026-10-30T06:16:43Z",
+  "checked": "2026-11-29T07:38:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -516,7 +515,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:16:43Z",
+   "checked": "2026-11-29T07:38:30Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -527,7 +526,7 @@
   }
  },
  "walrus.readthedocs.io": {
-  "checked": "2026-10-30T06:16:43Z",
+  "checked": "2026-11-29T07:38:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -550,7 +549,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:43Z",
+   "checked": "2026-11-29T07:38:30Z",
    "title": "walrus — walrus 0.9.8 documentation",
    "generator": null,
    "feeds": [],
@@ -560,7 +559,7 @@
   }
  },
  "walthers.com": {
-  "checked": "2026-10-30T06:16:49Z",
+  "checked": "2026-11-29T07:38:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -582,7 +581,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:49Z",
+   "checked": "2026-11-29T07:38:36Z",
    "title": "walthers.com – Walthers",
    "generator": null,
    "feeds": [],
@@ -592,7 +591,7 @@
   }
  },
  "wandb.com": {
-  "checked": "2026-10-30T06:16:52Z",
+  "checked": "2026-11-29T07:38:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -616,7 +615,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:52Z",
+   "checked": "2026-11-29T07:38:39Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -626,13 +625,13 @@
   }
  },
  "waoanime.tv": {
-  "checked": "2026-10-30T06:16:54Z",
+  "checked": "2026-11-29T07:38:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "192.157.56.140"
+    "192.157.56.139"
    ],
    "aaaa": [],
    "cname": null,
@@ -645,16 +644,17 @@
   "https": {
    "reachable": true,
    "redirects_http": false,
-   "status": 200
+   "status": 401
   },
   "home": {
-   "checked": "2026-10-30T06:16:54Z",
-   "title": "waoanime.tv",
+   "checked": "2026-11-29T07:38:41Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 401"
   }
  },
  "wapo.st": {
@@ -693,7 +693,7 @@
   }
  },
  "warms.maxbittker.repl.co": {
-  "checked": "2026-10-30T06:16:56Z",
+  "checked": "2026-11-29T07:38:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -712,7 +712,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:16:56Z",
+   "checked": "2026-11-29T07:38:43Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -723,7 +723,7 @@
   }
  },
  "warp.dev": {
-  "checked": "2026-10-30T06:16:56Z",
+  "checked": "2026-11-29T07:38:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -745,7 +745,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:16:56Z",
+   "checked": "2026-11-29T07:38:43Z",
    "title": "Warp — Open Infrastructure for Cloud Software Factories",
    "generator": null,
    "feeds": [],
@@ -969,7 +969,7 @@
   }
  },
  "wasitup.com": {
-  "checked": "2026-10-30T06:17:00Z",
+  "checked": "2026-11-29T07:38:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -992,7 +992,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-30T06:17:00Z",
+   "checked": "2026-11-29T07:38:47Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1003,14 +1003,14 @@
   }
  },
  "wasmer.io": {
-  "checked": "2026-10-30T06:17:48Z",
+  "checked": "2026-11-29T07:39:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "66.33.60.34",
-    "76.76.21.164"
+    "66.33.60.130",
+    "76.76.21.61"
    ],
    "aaaa": [],
    "cname": null,
@@ -1026,7 +1026,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:17:48Z",
+   "checked": "2026-11-29T07:39:05Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1036,7 +1036,7 @@
   }
  },
  "watabou.github.io": {
-  "checked": "2026-10-30T06:17:51Z",
+  "checked": "2026-11-29T07:39:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1063,7 +1063,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:17:51Z",
+   "checked": "2026-11-29T07:39:08Z",
    "title": "Watabou's Procgen Arcana",
    "generator": null,
    "feeds": [],
@@ -1114,7 +1114,7 @@
   }
  },
  "watchmouse.com": {
-  "checked": "2026-10-30T06:17:53Z",
+  "checked": "2026-11-29T07:39:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1139,7 +1139,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-30T06:17:53Z",
+   "checked": "2026-11-29T07:39:09Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1150,7 +1150,7 @@
   }
  },
  "waterllama.com": {
-  "checked": "2026-10-30T06:18:24Z",
+  "checked": "2026-11-29T07:39:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1172,7 +1172,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:18:24Z",
+   "checked": "2026-11-29T07:39:40Z",
    "title": "Waterllama: Water tracker app & drink water reminder",
    "generator": null,
    "feeds": [],
@@ -1182,7 +1182,7 @@
   }
  },
  "watermeters.com": {
-  "checked": "2026-10-30T06:18:27Z",
+  "checked": "2026-11-29T07:39:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1205,7 +1205,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'watermeters.com'"
   },
   "home": {
-   "checked": "2026-10-30T06:18:27Z",
+   "checked": "2026-11-29T07:39:44Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1216,7 +1216,7 @@
   }
  },
  "wattenberger.com": {
-  "checked": "2026-10-30T06:18:29Z",
+  "checked": "2026-11-29T07:39:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1241,7 +1241,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:18:29Z",
+   "checked": "2026-11-29T07:39:45Z",
    "title": "Amelia Wattenberger",
    "generator": null,
    "feeds": [],
@@ -1251,7 +1251,7 @@
   }
  },
  "wave.com": {
-  "checked": "2026-10-30T06:18:32Z",
+  "checked": "2026-11-29T07:39:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1275,7 +1275,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:18:32Z",
+   "checked": "2026-11-29T07:39:48Z",
    "title": "Wave",
    "generator": "Hugo 0.85.0",
    "feeds": [],
