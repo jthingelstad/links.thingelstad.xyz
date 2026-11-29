@@ -210,6 +210,14 @@ class BuildDbTest(unittest.TestCase):
                                                                    "2027-12-26", "kottke.org", 1))
         self.assertEqual(json.loads(feeds), [{"type": "rss", "url": "https://kottke.org/feed"}])
 
+    def test_a_refused_wayback_answer_is_no_row(self):
+        """The database holds captures. A refusal is not one; captures learned before a refusal still are."""
+        refused = {"wayback": {"refused": True, "checked": "2026-11-30T07:40:00Z"}}
+        self.assertIsNone(build_db.wayback_row("abc", refused))
+        kept = {"wayback": {"first": "2019-07-05T00:00:00Z", "last": "2024-01-01T00:00:00Z", "count": 3,
+                            "refused": True, "checked": "2026-10-24T02:00:00Z"}}
+        self.assertEqual(build_db.wayback_row("abc", kept), ("abc", "2019-07-05T00:00:00Z", "2024-01-01T00:00:00Z", 3, 0))
+
     def test_wayback_and_facts(self):
         self.assertEqual(
             self.rows("SELECT id, count, count_capped FROM wayback ORDER BY id"),

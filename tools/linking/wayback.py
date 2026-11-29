@@ -9,6 +9,13 @@ request (limit=-1) fetch the true latest capture; count then says
 ROW_LIMIT and count_capped is true. A 429 that survives the one retry, or a
 refused connection, means the archive wants us to stop: Blocked is raised and
 the caller ends Wayback lookups for the run.
+
+The archive answers for some sites with a 403 whose body says "This type of
+CDX query requires authorization" (the Guardian, Quora, ma.tt and others,
+2026-11): it will not say what it holds for that URL, tonight or any night.
+That is Refused, an answer the caller records and never asks for again. Only
+a 403 that says so counts. Any other 403 could be the archive turning this
+address away, so it stays a failure that is asked again another night.
 """
 
 import json
@@ -19,15 +26,21 @@ CDX = "https://web.archive.org/cdx/search/cdx"
 ROW_LIMIT = 10000
 CDX_CAP = 2 * 1024 * 1024  # 10,000 timestamp rows are about 190 KB
 CDX_TIMEOUT_SECONDS = 30  # the CDX server is slow on big answers
+REFUSAL_WORDS = "requires authorization"  # the CDX server's words on a 403 for a URL it will not answer about
+ERROR_CAP = 2048  # the refusal page is about 200 bytes
 TIMESTAMP_RE = re.compile(r"\d{14}")
 
 
 class Blocked(Exception):
-    """The archive refused us (429 after the retry, or a refused connection)."""
+    """The archive turned us away (429 after the retry, or a refused connection)."""
 
 
 class LookupFailed(Exception):
     """This URL's lookup failed; others may still work."""
+
+
+class Refused(LookupFailed):
+    """The archive will not answer for this URL, and says so; asking again changes nothing."""
 
 
 def cdx_url(url, limit):
@@ -65,7 +78,9 @@ def iso(timestamp):
 
 
 def _fetch(web, url):
-    result, body = web.follow(url, cap=CDX_CAP, accept="application/json", timeout=CDX_TIMEOUT_SECONDS)
+    result, body = web.follow(
+        url, cap=CDX_CAP, accept="application/json", timeout=CDX_TIMEOUT_SECONDS, error_cap=ERROR_CAP
+    )
     if result["alive"]:
         try:
             return parse_cdx(body)
@@ -74,6 +89,8 @@ def _fetch(web, url):
     error = result.get("error") or "no response"
     if result["status"] == 429 or error in ("connection refused", "connection reset"):
         raise Blocked(error)
+    if result["status"] == 403 and REFUSAL_WORDS in body.decode("utf-8", "replace").lower():
+        raise Refused(error)
     raise LookupFailed(error)
 
 

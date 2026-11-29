@@ -69,7 +69,9 @@ test('Wayback: first capture and count; the cap is a floor; none says nothing', 
     capped: false,
   });
   assert.equal(e.waybackLabel(e.waybackOf('9207883516b6')), undefined);
+  // The archive refused to answer for this link: nothing known, so nothing said.
   assert.equal(e.waybackOf('413067378db1'), undefined);
+  assert.equal(e.waybackOf('ffffffffffff'), undefined); // no record at all
   assert.equal(e.waybackLabel(undefined), undefined);
 });
 

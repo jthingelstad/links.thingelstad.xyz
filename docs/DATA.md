@@ -319,6 +319,12 @@ record (no `home`) is due on the next run.
     "method": "enrich_pages",
     "version": 1,
     "wayback": { "first": "2005-03-02T01:02:03Z", "last": "2026-10-20T00:00:00Z", "count": 10000, "count_capped": true, "checked": "2026-10-24T02:00:00Z" }
+  },
+  "f5d2b33ff706": {
+    "checked": "2026-11-30T07:40:00Z",
+    "method": "enrich_pages",
+    "version": 1,
+    "wayback": { "refused": true, "checked": "2026-11-30T07:40:00Z" }
   }
 }
 ```
@@ -346,8 +352,19 @@ addresses refused. Wayback from the CDX API in one query
 otherwise) at a six-second pace, because bursts get the IP blocked (learned on
 thingelstad.xyz); `count` covers every capture status and the http, https and www
 forms; `first` and `last` are `null` when there are no captures. A failed lookup
-writes nothing. Rechecks: dead pages every 30 days, live ones every 90, Wayback
-every 90 (by `wayback.checked`). The host, facts and Wayback runs go one after
+writes nothing. **A refusal is an answer.** For some sites (the Guardian, Quora,
+ma.tt and about 60 more in 2026-11, 240 links) the archive answers 403 with "This
+type of CDX query requires authorization": it will not say what it holds. That
+link's `wayback` is `{"refused": true, "checked"}`, with no `first`, `last` or
+`count`, and the link is never asked about again (Jamie, 2026-11-29: "if wayback
+refused we should NOT recheck... we aren't being good friends by doing that");
+only `--ids`, a person naming the link, asks once more. A link refused after it
+was answered keeps `first`, `last`, `count` and the `checked` that dates them, and
+gains `refused: true` before `checked`. Only a 403 with those words counts: any
+other 403 is a failed lookup, asked again another night, because it could be the
+archive turning this address away. The site and `links.db` read captures alone, so
+a refusal with no `count` says nothing there. Rechecks: dead pages every 30 days,
+live ones every 90, Wayback every 90 (by `wayback.checked`), a refused link never. The host, facts and Wayback runs go one after
 another, never in parallel, because they share one address. `tools/README.md` has
 the full-pass estimates and the nightly slices.
 

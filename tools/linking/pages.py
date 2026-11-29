@@ -3,7 +3,9 @@
 docs/DATA.md, "data/enrichment/pages/<yyyy>.json". A record is filed by the
 year the link was saved. Liveness is rechecked monthly for a dead page and
 quarterly for a live one, by checked; Wayback has its own checked and is
-looked up again quarterly. Liveness is never run for the site (Jamie,
+looked up again quarterly, except a link the archive refused to answer for,
+which is never asked about again (Jamie, 2026-11-29: "if wayback refused we
+should NOT recheck... we aren't being good friends by doing that"). Liveness is never run for the site (Jamie,
 2026-10-23: "You don't need to validate the links. They just are."), so most
 records come from Wayback-only runs and hold checked, method, version and
 wayback alone.
@@ -49,6 +51,8 @@ def wayback_due(record, now, recheck_after=None):
     archived = record.get("wayback") if record is not None else None
     if not archived:
         return "no wayback"
+    if archived.get("refused") is True:
+        return None  # the archive said it will not answer: never due, whatever recheck_after says
     age = age_days(archived.get("checked"), now)
     if age is None or age >= (recheck_after if recheck_after is not None else WAYBACK_RECHECK_DAYS):
         return f"wayback checked {archived.get('checked')}"
@@ -157,6 +161,23 @@ def with_wayback(record, observed, now):
     updated = dict(record)
     updated["wayback"] = wayback
     return updated
+
+
+def with_refusal(record, now):
+    """record once the archive has refused to answer for the link.
+
+    A link never answered for gets {"refused": true, "checked"}. One answered
+    before keeps what the archive said then (first, last, count and the checked
+    that dates them) and gains refused, so a site that leaves the archive's
+    index later does not take the captures we already knew of with it.
+    """
+    previous = record.get("wayback") if record is not None else None
+    if isinstance(previous, dict) and "count" in previous:
+        kept = {key: value for key, value in previous.items() if key not in ("refused", "checked")}
+        updated = dict(record)
+        updated["wayback"] = {**kept, "refused": True, "checked": previous.get("checked")}
+        return updated
+    return with_wayback(record, {"refused": True}, now)
 
 
 def observe_wayback(web, link):

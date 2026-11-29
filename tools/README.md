@@ -386,8 +386,8 @@ anywhere but `<data>/enrichment/`, except the images `enrich_facts.py` keeps in
 Every run loads all existing shards first. A record whose host or id is no longer
 in the public links is dropped (a bookmark made private takes its observations
 with it), and a record in the wrong shard is moved. Both end with a one-line
-summary and exit 0 when the run finished, 1 on an error, an interrupt, a
-Wayback refusal, or a facts method stopped by a rate limit. `--dry-run` prints the selection, one line per host or link with
+summary and exit 0 when the run finished, 1 on an error, an interrupt, the
+archive turning us away (a 429, a refused or reset connection), or a facts method stopped by a rate limit. `--dry-run` prints the selection, one line per host or link with
 the reason it was chosen, and makes no request and writes nothing. `--data DIR`
 works as for the other tools.
 
@@ -479,7 +479,8 @@ years (an equal share per year, the remainder to the busiest years, evenly space
 within a year, the same picks every time for the same state), `--limit N` caps
 the run. `--wayback-only` selects links with no Wayback answer, in saved order,
 then Wayback answers older than 90 days (by `wayback.checked`, oldest first),
-whether or not the link has a liveness record; a link with no record gets a
+whether or not the link has a liveness record, and never a link the archive
+refused to answer for (below); a link with no record gets a
 Wayback-only record: `checked`, `method`, `version` and `wayback`, nothing else. A
 record with liveness keeps its own `checked` and gains `wayback`. `--no-wayback`
 skips Wayback. With neither, each selected link gets both. Liveness stays in the
@@ -518,8 +519,21 @@ captured gets `{"first": null, "last": null, "count": 0}`. A 429 that survives t
 retry, or a refused or reset connection, ends Wayback lookups for the run (the
 archive blocks an IP that keeps going) and the run exits 1; liveness carries on.
 
+**A link the archive will not answer for** is recorded and never asked about
+again. For some sites the CDX API answers 403 with "This type of CDX query
+requires authorization" (the Guardian, Quora, ma.tt and about 60 more in 2026-11,
+240 links): `wayback` becomes `{"refused": true, "checked"}`, or keeps the
+captures it had and gains `refused: true`. No recheck window brings it back, not
+even `--recheck-after 0`; `--ids` asks once more, because a person named the link.
+Until 2026-11-29 these 240 were asked about every night, 25 minutes at the
+six-second pace for nothing (Jamie: "if wayback refused we should NOT recheck...
+we aren't being good friends by doing that"). Only a 403 with those words counts.
+Any other 403 is a failed lookup, written nowhere and asked again another night:
+it could be the archive turning this address away, and recording that would end
+the lookups for every link asked that night.
+
 The summary counts links checked, alive, dead, and Wayback lookups made, with
-captures, and failed. A `--wayback-only` run says `liveness skipped` and how many
+captures, refused, and failed. A `--wayback-only` run says `liveness skipped` and how many
 links it selected.
 
 ### enrich_facts.py
@@ -599,7 +613,8 @@ real spacing is longer.
 
 Not yet observed, never dead. The same holds for a missing part: a host record
 without `rdap` was not asked (fewer links than `--rdap-min-links`), and a page
-record without `wayback` has not been looked up. `rdap: null` with `rdap_error`
+record without `wayback` has not been looked up. `wayback.refused` is an answer:
+the archive will not say what it holds for that link. `rdap: null` with `rdap_error`
 is an answer (no service, a refusal, not found), and a page with `alive: false`
 says why in `error`.
 
@@ -625,24 +640,35 @@ So a first pass over everything takes roughly:
 | Facts | 616 links | about 9 minutes |
 
 None of that needs to happen in one sitting. Every run saves as it goes and the
-next run picks up what is left, so the first pass fits in nightly slices, which
-`tools/nightly.sh` runs (below):
+next run picks up what is left. The first pass (2026-10-24 to 2026-11-17) ran in
+nightly slices of 1,000 hosts (about an hour; 8 nights) and 800 Wayback lookups
+(about 90 minutes; 21 nights). `tools/nightly.sh` (below) now runs a night's share
+of each recheck:
 
 ```sh
-python3 -I tools/enrich_hosts.py --limit 1000                # about an hour; 8 nights
+python3 -I tools/enrich_hosts.py --limit 250                 # about 18 minutes
 python3 -I tools/enrich_facts.py --limit 500                 # minutes; new links and rechecks
-python3 -I tools/enrich_pages.py --wayback-only --limit 800  # about 90 minutes; 21 nights
+python3 -I tools/enrich_pages.py --wayback-only --limit 200  # about 24 minutes once answers turn 90 days old
 ```
 
 Run them one after another, not side by side: they share a home IP, and the
-Wayback Machine in particular blocks an address that keeps going. A Wayback
-refusal stops that run with exit 1; the next night carries on. Page liveness
+Wayback Machine in particular blocks an address that keeps going. The archive
+turning us away (a 429, a refused or reset connection) stops that run with exit 1;
+the next night carries on. Page liveness
 (`--no-wayback`) is not part of it.
 
 After the first pass the cadence is the recheck windows: hosts every 30 days
 (about 235 a day), RDAP every 90 days, facts every 90 days (about 7 a day),
-Wayback every 90 days (about 185 a day). The same commands with the same limits
-then finish in well under an hour a night, most of it Wayback.
+Wayback every 90 days (about 185 a day). The limits have to be near those shares
+for that to hold. A host or a link comes due the same number of days after its
+last check, so the first pass's big slices came back as waves: with 1,000 hosts a
+night, a week of 70-minute host checks every month (2026-11-23 to 11-29), and with
+800 lookups, three weeks of 96-minute Wayback nights every quarter (due from
+2027-01-22). At 250 and 200 (2026-11-29) the oldest go first and the rest wait
+their turn, so within one cycle every night does the same work: about 18 minutes
+of hosts and 24 of Wayback. New hosts and links are always taken first. When the
+pool outgrows a limit (7,500 hosts, 18,000 links) the oldest answers wait a little
+longer than their window; raise the limit then.
 
 ## The nightly job: nightly.sh
 
@@ -668,10 +694,10 @@ has the install. In order, each step's output going to the log:
 4. **Sky.** `sky.py`: new links become stars. Exit 1 (Bedrock or the identity check
    failed) is logged and the run goes on; removed links have still left the sky, and
    the new ones wait for the next night.
-5. **Enrichment**, one after another: `enrich_hosts.py --limit 1000`,
-   `enrich_facts.py --limit 500`, `enrich_pages.py --wayback-only --limit 800`
+5. **Enrichment**, one after another: `enrich_hosts.py --limit 250`,
+   `enrich_facts.py --limit 500`, `enrich_pages.py --wayback-only --limit 200`
    (`--hosts`, `--facts`, `--wayback` change the limits). A tool that stops early
-   (a Wayback refusal, a GitHub rate limit) has saved what it learned; the exit is
+   (the archive turning us away, a GitHub rate limit) has saved what it learned; the exit is
    logged and the run goes on.
 6. **Validation.** `validate_data.py`. A failure exits 1 and leaves the tree as it
    is for a look (the next night's preflight then refuses until it is cleaned up).

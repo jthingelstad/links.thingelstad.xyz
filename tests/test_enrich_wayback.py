@@ -119,6 +119,35 @@ class ObserveTest(unittest.TestCase):
         with self.assertRaises(wb.LookupFailed):
             wb.observe(client, URL)
 
+    def test_a_403_that_says_so_is_a_refusal(self):
+        """What the archive sends for the Guardian, Quora, ma.tt and others (2026-11): its own
+        words say it will not answer, so there is nothing to retry and nothing to ask again."""
+        page = b"<title>403 Forbidden</title>\n<h1>Forbidden</h1>\n<p>This type of CDX query requires authorization.</p>\n"
+        client, transport, clock = web_client({wb.cdx_url(URL, wb.ROW_LIMIT): (403, {}, page)})
+        with self.assertRaises(wb.Refused):
+            wb.observe(client, URL)
+        self.assertEqual(len(transport.calls), 1)  # no retry
+        self.assertEqual(clock.sleeps, [])
+        self.assertTrue(issubclass(wb.Refused, wb.LookupFailed))  # a caller that knows no better skips the link
+
+    def test_any_other_403_is_a_failure_to_ask_again(self):
+        """A 403 without those words might be the archive turning this address away. Recording
+        that as a refusal would end the lookups for every link asked that night, for good."""
+        for answer in ((403, {}), (403, {}, b"<h1>Access denied</h1>"), (403, {}, b"\xff\xfe")):
+            client, _, _ = web_client({wb.cdx_url(URL, wb.ROW_LIMIT): answer})
+            with self.assertRaises(wb.LookupFailed) as caught:
+                wb.observe(client, URL)
+            self.assertNotIsInstance(caught.exception, wb.Refused, answer)
+
+    def test_an_error_body_is_read_only_when_asked_for(self):
+        target = wb.cdx_url(URL, wb.ROW_LIMIT)
+        client, transport, _ = web_client({target: (403, {}, b"x" * 5000)})
+        result, body = client.follow(target)
+        self.assertEqual((result["status"], body), (403, b""))
+        self.assertEqual(transport.responses[-1].bytes_read, 0)
+        result, body = client.follow(target, error_cap=wb.ERROR_CAP)
+        self.assertEqual((result["status"], result["error"], len(body)), (403, "HTTP 403", wb.ERROR_CAP))
+
 
 if __name__ == "__main__":
     unittest.main()

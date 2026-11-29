@@ -342,6 +342,50 @@ class PagesTest(Base):
         # Liveness carried on for every link and was written.
         self.assertEqual(len(jsonio.load(self.data / "enrichment" / "pages" / "2005.json")), 2)
 
+    def test_a_refusal_is_recorded_and_never_asked_again(self):
+        page = b"<h1>Forbidden</h1>\n<p>This type of CDX query requires authorization.</p>"
+        refused = {wb.cdx_url("http://macstories.net/a", wb.ROW_LIMIT): (403, {}, page)}
+        web_client, transport = page_web(refused)
+        code, out = self.run_pages("--wayback-only", web_client=web_client)
+        self.assertEqual(code, 0, out)  # a refusal is an answer, not a failed run
+        self.assertIn(f"{ALIVE} 2005: Wayback will not answer for this page (HTTP 403); recorded, not asked again", out)
+        self.assertIn("wayback 2 looked up, 1 with captures, 1 refused, 0 failed", out.strip().splitlines()[-1])
+        self.assertEqual(
+            jsonio.load(self.data / "enrichment" / "pages" / "2005.json")[ALIVE],
+            {"checked": "2026-10-24T02:00:00Z", "method": "enrich_pages", "version": 1,
+             "wayback": {"refused": True, "checked": "2026-10-24T02:00:00Z"}},
+        )
+        self.assertEqual(len(transport.calls), 3)  # one request a link: the refusal earns no retry
+        # The next night, the next quarter and a run told to recheck everything all leave it alone.
+        first = snapshot(self.data)
+        for days, extra in ((1, ()), (200, ("--dry-run",)), (1, ("--recheck-after", "0", "--dry-run"))):
+            self.clock.now += timedelta(days=days)
+            web_client, transport = page_web(refused)
+            code, out = self.run_pages("--wayback-only", *extra, web_client=web_client)
+            self.assertNotIn(ALIVE, out, (days, extra))
+            self.assertEqual([url for url, _, _ in transport.calls if "macstories.net%2Fa" in url], [])
+        self.assertEqual(snapshot(self.data), first)
+        # Liveness with Wayback (never the nightly) does not ask either.
+        web_client, transport = page_web(refused)
+        self.run_pages(web_client=web_client)
+        self.assertEqual([url for url, _, _ in transport.calls if "macstories.net%2Fa" in url], [])
+        self.assertEqual(
+            jsonio.load(self.data / "enrichment" / "pages" / "2005.json")[ALIVE]["wayback"],
+            {"refused": True, "checked": "2026-10-24T02:00:00Z"},
+        )
+        # A person naming the link asks once more, and an answer replaces the refusal.
+        code, out = self.run_pages("--wayback-only", "--ids", ALIVE)
+        self.assertEqual(jsonio.load(self.data / "enrichment" / "pages" / "2005.json")[ALIVE]["wayback"]["count"], 2)
+
+    def test_a_403_that_does_not_say_why_is_asked_again(self):
+        denied = {wb.cdx_url("http://macstories.net/a", wb.ROW_LIMIT): (403, {}, b"<h1>Access denied</h1>")}
+        code, out = self.run_pages("--wayback-only", web_client=page_web(denied)[0])
+        self.assertIn(f"{ALIVE} 2005: Wayback failed (HTTP 403)", out)
+        self.assertIn("0 refused, 1 failed", out.strip().splitlines()[-1])
+        self.assertNotIn(ALIVE, jsonio.load(self.data / "enrichment" / "pages" / "2005.json"))
+        code, out = self.run_pages("--wayback-only", "--dry-run")
+        self.assertIn(f"would observe {ALIVE} 2005 (no wayback)", out)
+
     def test_nothing_due_means_nothing_rewritten(self):
         self.run_pages("--no-wayback")
         first = snapshot(self.data)

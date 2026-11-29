@@ -321,7 +321,16 @@ class Checker:
 
     def wayback(self, where, wayback):
         where = f"{where} wayback"
-        if not self.shape(where, wayback, WAYBACK_FIELDS + ("count_capped", "checked"), ("count_capped",)):
+        if isinstance(wayback, dict) and "refused" in wayback and wayback["refused"] is not True:
+            self.error(where, "refused is not true")
+            return
+        if isinstance(wayback, dict) and "refused" in wayback and "count" not in wayback:
+            # The archive never answered for this link: the refusal and when it came, nothing else.
+            if self.shape(where, wayback, ("refused", "checked")) and not _stamp(wayback["checked"]):
+                self.error(where, "checked is not YYYY-MM-DDTHH:MM:SSZ")
+            return
+        order = WAYBACK_FIELDS + ("count_capped", "refused", "checked")
+        if not self.shape(where, wayback, order, ("count_capped", "refused")):
             return
         for field in ("first", "last"):
             if wayback[field] is not None and not _stamp(wayback[field]):

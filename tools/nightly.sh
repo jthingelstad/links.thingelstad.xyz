@@ -22,9 +22,14 @@
 set -euo pipefail
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
-HOSTS_LIMIT=1000
+# A night's share of each recheck, so the work is the same every night instead
+# of arriving in waves: a little over 7,100 hosts / 30 days and 16,400 links /
+# 90 days (2026-11-29, when 1,000 and 800 made a week of 70-minute host checks
+# a month and would have made three weeks of 96-minute Wayback nights a quarter).
+# When the pool outgrows a limit the oldest answers wait a little longer.
+HOSTS_LIMIT=250
 FACTS_LIMIT=500
-WAYBACK_LIMIT=800
+WAYBACK_LIMIT=200
 DRY_RUN=0
 LOG_DIR="${LINKS_NIGHTLY_LOG_DIR:-$HOME/Library/Logs/links}"
 LOG="$LOG_DIR/nightly.log"
@@ -248,7 +253,7 @@ step join "0" "${PY[@]}" tools/join_issues.py
 step sky "0,1" "${PY[@]}" tools/sky.py
 
 # One after another, never in parallel. A tool that stops early (a rate limit,
-# a bot wall, Wayback refusing) has already written what it learned; the
+# a bot wall, Wayback turning us away) has already written what it learned; the
 # validation below decides whether that is committed.
 step hosts "0" "${PY[@]}" tools/enrich_hosts.py --limit "$HOSTS_LIMIT"
 step facts "0" "${PY[@]}" tools/enrich_facts.py --limit "$FACTS_LIMIT"

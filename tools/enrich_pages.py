@@ -7,7 +7,9 @@ timeout, up to five redirects walked and recorded, at most 256 KB read and
 dropped), one request a second per host; it stays in the tool and is not run
 for the site. Wayback is one CDX request per link at a six-second pace;
 --wayback-only picks links with no Wayback answer, then answers older than
-90 days, whatever their liveness. Writes only under <data>/enrichment/pages/.
+90 days, whatever their liveness. A link the archive refuses to answer for
+(a 403 that says so) is recorded as refused and never asked about again;
+only --ids, a person naming the link, asks once more. Writes only under <data>/enrichment/pages/.
 See tools/README.md.
 """
 
@@ -120,7 +122,9 @@ def run(args, *, web_client=None, now=now_utc, clock=time.monotonic):
     web_client = web_client or web.Client()
     do_liveness = not args.wayback_only
     do_wayback = not args.no_wayback
-    counts = {"checked": 0, "alive": 0, "dead": 0, "wayback": 0, "archived": 0, "wayback_failed": 0}
+    counts = {
+        "checked": 0, "alive": 0, "dead": 0, "wayback": 0, "archived": 0, "wayback_refused": 0, "wayback_failed": 0,
+    }
     written = set()
     status = EXIT_OK
     blocked = None
@@ -141,7 +145,11 @@ def run(args, *, web_client=None, now=now_utc, clock=time.monotonic):
                         observed = pg.observe_wayback(web_client, link)
                     except wb.Blocked as error:
                         blocked = str(error)
-                        parts.append(f"Wayback refused us ({blocked}); no more Wayback this run")
+                        parts.append(f"Wayback turned us away ({blocked}); no more Wayback this run")
+                    except wb.Refused as error:
+                        record = pg.with_refusal(record, now())
+                        counts["wayback_refused"] += 1
+                        parts.append(f"Wayback will not answer for this page ({error}); recorded, not asked again")
                     except wb.LookupFailed as error:
                         counts["wayback_failed"] += 1
                         parts.append(f"Wayback failed ({error})")
@@ -165,6 +173,7 @@ def run(args, *, web_client=None, now=now_utc, clock=time.monotonic):
     elapsed = clock() - started
     wayback_part = (
         f"wayback {counts['wayback']} looked up, {counts['archived']} with captures, "
+        f"{counts['wayback_refused']} refused, "
         f"{counts['wayback_failed']} failed{', STOPPED: ' + blocked if blocked else ''}"
         if do_wayback
         else "wayback skipped"

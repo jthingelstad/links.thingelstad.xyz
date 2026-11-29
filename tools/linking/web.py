@@ -302,11 +302,15 @@ class Client:
             total += len(chunk)
         return b"".join(chunks)
 
-    def get(self, url, *, cap=PAGE_CAP, accept="*/*", timeout=TIMEOUT_SECONDS, jar=None, extra_headers=None):
+    def get(
+        self, url, *, cap=PAGE_CAP, accept="*/*", timeout=TIMEOUT_SECONDS, jar=None, extra_headers=None, error_cap=0
+    ):
         """One GET (and at most one retry). Returns a Response or raises FetchError.
 
         extra_headers (an Authorization header, say) are sent as given; follow()
-        decides which hops get them.
+        decides which hops get them. error_cap reads up to that many bytes of a
+        4xx or 5xx body, for a caller that needs the server's own words for why;
+        a body that will not read is empty, never an error.
         """
         parts = urlsplit(url)
         if parts.scheme not in ("http", "https"):
@@ -340,6 +344,11 @@ class Client:
                             body = self._read(response, cap, self._clock() + timeout)
                         except Exception as error:  # noqa: BLE001
                             raise FetchError(describe_error(error) + " while reading") from None
+                    elif error_cap and status >= 400:
+                        try:
+                            body = self._read(response, error_cap, self._clock() + timeout)
+                        except Exception:  # noqa: BLE001 - the status already says it failed
+                            body = b""
                 finally:
                     response.close()
             if attempt == 1 and should_retry(status, names):
@@ -349,7 +358,9 @@ class Client:
             return Response(status, names, body)
         raise AssertionError("unreachable")
 
-    def follow(self, url, *, max_redirects=MAX_REDIRECTS, cap=PAGE_CAP, accept="*/*", timeout=TIMEOUT_SECONDS):
+    def follow(
+        self, url, *, max_redirects=MAX_REDIRECTS, cap=PAGE_CAP, accept="*/*", timeout=TIMEOUT_SECONDS, error_cap=0
+    ):
         """GET url and walk its redirects. Returns (result, body).
 
         result: status (of the last response, None when none came back), alive
@@ -357,10 +368,11 @@ class Client:
         ([{"status", "url"}] in order, url being where each hop pointed),
         content_type (of the last response), and error when not alive.
         Recorded URLs pass through redact_url. body is the last response's
-        body (empty unless it was a 2xx); callers that do not parse it drop it.
+        body (empty unless it was a 2xx, or a 4xx or 5xx read with error_cap);
+        callers that do not parse it drop it.
         """
         result, body, _headers = self.fetch(
-            url, max_redirects=max_redirects, cap=cap, accept=accept, timeout=timeout
+            url, max_redirects=max_redirects, cap=cap, accept=accept, timeout=timeout, error_cap=error_cap
         )
         return result, body
 
@@ -373,6 +385,7 @@ class Client:
         accept="*/*",
         timeout=TIMEOUT_SECONDS,
         extra_headers=None,
+        error_cap=0,
     ):
         """follow(), plus the last response's headers (lower-case names, {} when none came back).
 
@@ -389,7 +402,7 @@ class Client:
             try:
                 response = self.get(
                     current, cap=cap, accept=accept, timeout=timeout, jar=jar,
-                    extra_headers=extra_headers if same_origin else None,
+                    extra_headers=extra_headers if same_origin else None, error_cap=error_cap,
                 )
             except FetchError as error:
                 return _result(None, current, redirects, None, error.reason), b"", {}
@@ -417,7 +430,7 @@ class Client:
                 return _result(status, current, redirects, kind, None), response.body, response.headers
             return (
                 _result(status, current, redirects, kind, http_error(status, response.headers)),
-                b"",
+                response.body if error_cap else b"",
                 response.headers,
             )
         raise AssertionError("unreachable")
