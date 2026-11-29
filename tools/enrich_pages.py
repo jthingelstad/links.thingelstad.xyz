@@ -7,7 +7,7 @@ timeout, up to five redirects walked and recorded, at most 256 KB read and
 dropped), one request a second per host; it stays in the tool and is not run
 for the site. Wayback is one CDX request per link at a six-second pace;
 --wayback-only picks links with no Wayback answer, then answers older than
-90 days, whatever their liveness. A link the archive refuses to answer for
+a year, whatever their liveness. A link the archive refuses to answer for
 (a 403 that says so) is recorded as refused and never asked about again;
 only --ids, a person naming the link, asks once more. Writes only under <data>/enrichment/pages/.
 See tools/README.md.
@@ -61,7 +61,7 @@ def parse_args(argv):
     mode.add_argument(
         "--wayback-only",
         action="store_true",
-        help="Wayback only: links with no Wayback answer first, in saved order, then answers older than 90 days",
+        help="Wayback only: links with no Wayback answer first, in saved order, then answers older than a year",
     )
     parser.add_argument("--dry-run", action="store_true", help="print the selection; no network, no writes")
     args = parser.parse_args(argv)

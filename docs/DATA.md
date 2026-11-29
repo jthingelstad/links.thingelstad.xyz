@@ -364,7 +364,8 @@ gains `refused: true` before `checked`. Only a 403 with those words counts: any
 other 403 is a failed lookup, asked again another night, because it could be the
 archive turning this address away. The site and `links.db` read captures alone, so
 a refusal with no `count` says nothing there. Rechecks: dead pages every 30 days,
-live ones every 90, Wayback every 90 (by `wayback.checked`), a refused link never. The host, facts and Wayback runs go one after
+live ones every 90, Wayback every 365 (by `wayback.checked`; Jamie, 2026-11-29: "move
+wayback recheck to yearly"), a refused link never. The host, facts and Wayback runs go one after
 another, never in parallel, because they share one address. `tools/README.md` has
 the full-pass estimates and the nightly slices.
 

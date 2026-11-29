@@ -184,9 +184,9 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   `launchd/`), which commits `data/` and `public/media` as "Nightly: sync and
   enrichment, <date>" and pushes, and the push releases to the AWS publisher. CI never holds the token. The
   job needs the main checkout on `main` and clean, so work in a worktree. A night
-  does a night's share of each recheck (250 hosts, 200 Wayback lookups; `tools/README.md`,
-  "After the first pass"), about 18 minutes now and about 45 from 2027-01-22, so the
-  main checkout is busy from 00:30 to about 01:15 Central. A link the Wayback Machine
+  does a night's share of each recheck (250 hosts for the 30-day host check, 50 Wayback
+  lookups for the yearly Wayback one; `tools/README.md`, "After the first pass"), about
+  20 to 25 minutes, so the main checkout is busy from 00:30 to about 01:00 Central. A link the Wayback Machine
   refuses to answer for (`wayback.refused`) is never asked about again (Jamie,
   2026-11-29: "if wayback refused we should NOT recheck... we aren't being good
   friends by doing that"); never add a recheck for one.

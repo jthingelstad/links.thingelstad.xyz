@@ -478,7 +478,7 @@ picks links whatever their state, `--sample N` takes N spread evenly across the
 years (an equal share per year, the remainder to the busiest years, evenly spaced
 within a year, the same picks every time for the same state), `--limit N` caps
 the run. `--wayback-only` selects links with no Wayback answer, in saved order,
-then Wayback answers older than 90 days (by `wayback.checked`, oldest first),
+then Wayback answers older than a year (by `wayback.checked`, oldest first),
 whether or not the link has a liveness record, and never a link the archive
 refused to answer for (below); a link with no record gets a
 Wayback-only record: `checked`, `method`, `version` and `wayback`, nothing else. A
@@ -648,7 +648,7 @@ of each recheck:
 ```sh
 python3 -I tools/enrich_hosts.py --limit 250                 # about 18 minutes
 python3 -I tools/enrich_facts.py --limit 500                 # minutes; new links and rechecks
-python3 -I tools/enrich_pages.py --wayback-only --limit 200  # about 24 minutes once answers turn 90 days old
+python3 -I tools/enrich_pages.py --wayback-only --limit 50   # about 5 minutes once answers turn a year old
 ```
 
 Run them one after another, not side by side: they share a home IP, and the
@@ -659,14 +659,19 @@ the next night carries on. Page liveness
 
 After the first pass the cadence is the recheck windows: hosts every 30 days
 (about 235 a day), RDAP every 90 days, facts every 90 days (about 7 a day),
-Wayback every 90 days (about 185 a day). The limits have to be near those shares
-for that to hold. A host or a link comes due the same number of days after its
+Wayback every 365 days (about 45 a day; it was every 90 until 2026-11-29, when
+Jamie said "move wayback recheck to yearly": a quarter meant 66,000 requests a
+year to the archive only to refresh capture counts, and a first capture date
+never changes). The limits have to be near those shares for that to hold. A host or a link comes due the same number of days after its
 last check, so the first pass's big slices came back as waves: with 1,000 hosts a
 night, a week of 70-minute host checks every month (2026-11-23 to 11-29), and with
 800 lookups, three weeks of 96-minute Wayback nights every quarter (due from
-2027-01-22). At 250 and 200 (2026-11-29) the oldest go first and the rest wait
+2027-01-22). At 250 and 50 (2026-11-29) the oldest go first and the rest wait
 their turn, so within one cycle every night does the same work: about 18 minutes
-of hosts and 24 of Wayback. New hosts and links are always taken first. When the
+of hosts and, from 2027-10-23 when the first Wayback answers turn a year old, 5 of
+Wayback. Until then Wayback asks only about new links. In that first cycle the
+last answers wait their turn for most of a second year; that is fine for a
+capture count. New hosts and links are always taken first. When the
 pool outgrows a limit (7,500 hosts, 18,000 links) the oldest answers wait a little
 longer than their window; raise the limit then.
 
@@ -695,7 +700,7 @@ has the install. In order, each step's output going to the log:
    failed) is logged and the run goes on; removed links have still left the sky, and
    the new ones wait for the next night.
 5. **Enrichment**, one after another: `enrich_hosts.py --limit 250`,
-   `enrich_facts.py --limit 500`, `enrich_pages.py --wayback-only --limit 200`
+   `enrich_facts.py --limit 500`, `enrich_pages.py --wayback-only --limit 50`
    (`--hosts`, `--facts`, `--wayback` change the limits). A tool that stops early
    (the archive turning us away, a GitHub rate limit) has saved what it learned; the exit is
    logged and the run goes on.
