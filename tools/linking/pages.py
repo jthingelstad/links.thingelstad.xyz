@@ -3,7 +3,9 @@
 docs/DATA.md, "data/enrichment/pages/<yyyy>.json". A record is filed by the
 year the link was saved. Liveness is rechecked monthly for a dead page and
 quarterly for a live one, by checked; Wayback has its own checked and is
-looked up again quarterly, except a link the archive refused to answer for,
+looked up again yearly (Jamie, 2026-11-29: "move wayback recheck to yearly";
+a quarter meant 66,000 requests a year to refresh capture counts), except a
+link the archive refused to answer for,
 which is never asked about again (Jamie, 2026-11-29: "if wayback refused we
 should NOT recheck... we aren't being good friends by doing that"). Liveness is never run for the site (Jamie,
 2026-10-23: "You don't need to validate the links. They just are."), so most
@@ -18,7 +20,7 @@ METHOD = "enrich_pages"
 SHARD_RE = r"\d{4}\.json"
 DEAD_RECHECK_DAYS = 30
 ALIVE_RECHECK_DAYS = 90
-WAYBACK_RECHECK_DAYS = 90
+WAYBACK_RECHECK_DAYS = 365
 # The fields a liveness check writes; a Wayback-only record has none of them.
 LIVENESS_FIELDS = ("status", "alive", "final_url", "redirects", "content_type", "error")
 

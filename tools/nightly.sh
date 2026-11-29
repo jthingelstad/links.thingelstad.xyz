@@ -23,13 +23,13 @@ set -euo pipefail
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
 # A night's share of each recheck, so the work is the same every night instead
-# of arriving in waves: a little over 7,100 hosts / 30 days and 16,400 links /
-# 90 days (2026-11-29, when 1,000 and 800 made a week of 70-minute host checks
+# of arriving in waves: a little over 7,100 hosts / 30 days and 16,600 links /
+# 365 days (2026-11-29, when 1,000 and 800 made a week of 70-minute host checks
 # a month and would have made three weeks of 96-minute Wayback nights a quarter).
 # When the pool outgrows a limit the oldest answers wait a little longer.
 HOSTS_LIMIT=250
 FACTS_LIMIT=500
-WAYBACK_LIMIT=200
+WAYBACK_LIMIT=50
 DRY_RUN=0
 LOG_DIR="${LINKS_NIGHTLY_LOG_DIR:-$HOME/Library/Logs/links}"
 LOG="$LOG_DIR/nightly.log"

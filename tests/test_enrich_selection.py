@@ -194,8 +194,8 @@ class PageSelectTest(unittest.TestCase):
             {
                 b["id"]: {"checked": days_ago(1), "alive": True},  # liveness, no Wayback
                 c["id"]: {"checked": days_ago(5), "wayback": {"checked": days_ago(5)}},  # fresh
-                d["id"]: {"checked": days_ago(1), "alive": True, "wayback": {"checked": days_ago(120)}},
-                e["id"]: {"checked": days_ago(200), "wayback": {"checked": days_ago(200)}},  # Wayback-only, older
+                d["id"]: {"checked": days_ago(1), "alive": True, "wayback": {"checked": days_ago(400)}},
+                e["id"]: {"checked": days_ago(500), "wayback": {"checked": days_ago(500)}},  # Wayback-only, older
             }
         )
         chosen = pg.select([a, b, c, d, e, f], store, NOW, mode="wayback")
@@ -205,11 +205,24 @@ class PageSelectTest(unittest.TestCase):
                 (a["id"], "no wayback"),  # never observed at all, in saved order
                 (b["id"], "no wayback"),
                 (f["id"], "no wayback"),
-                (e["id"], f"wayback checked {days_ago(200)}"),  # then the oldest answers
-                (d["id"], f"wayback checked {days_ago(120)}"),
+                (e["id"], f"wayback checked {days_ago(500)}"),  # then the oldest answers
+                (d["id"], f"wayback checked {days_ago(400)}"),
             ],
         )
         self.assertEqual(len(pg.select([a, b, c, d, e, f], store, NOW, mode="wayback", limit=2)), 2)
+
+    def test_a_wayback_answer_is_good_for_a_year(self):
+        """Jamie, 2026-11-29: "move wayback recheck to yearly". A quarter was 66,000 requests a
+        year to the archive to refresh capture counts."""
+
+        def answered(days):
+            return {"checked": days_ago(days), "wayback": {"count": 3, "checked": days_ago(days)}}
+
+        self.assertEqual(pg.WAYBACK_RECHECK_DAYS, 365)
+        for days in (91, 200, 364):
+            self.assertIsNone(pg.wayback_due(answered(days), NOW), days)
+        self.assertEqual(pg.wayback_due(answered(365), NOW), f"wayback checked {days_ago(365)}")
+        self.assertIsNotNone(pg.wayback_due(answered(200), NOW, 90))  # a run by hand can still ask sooner
 
     def test_a_wayback_only_record_is_unobserved_for_liveness(self):
         a = link("https://a.example/", "2005-01-01T00:00:00Z")
