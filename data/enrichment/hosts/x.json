@@ -1,12 +1,12 @@
 {
  "x.com": {
-  "checked": "2026-10-30T06:32:51Z",
+  "checked": "2026-11-30T06:43:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "151.101.66.146"
+    "162.159.140.229"
    ],
    "aaaa": [],
    "cname": null,
@@ -24,11 +24,11 @@
   },
   "https": {
    "reachable": true,
-   "redirects_http": false,
+   "redirects_http": true,
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:32:51Z",
+   "checked": "2026-11-30T06:43:43Z",
    "title": "X. It’s what’s happening / X",
    "generator": null,
    "feeds": [],
@@ -38,7 +38,7 @@
   }
  },
  "x402.org": {
-  "checked": "2026-10-30T06:33:04Z",
+  "checked": "2026-11-30T06:43:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -64,9 +64,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:33:04Z",
+   "checked": "2026-11-30T06:43:47Z",
    "title": "x402",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -85,7 +85,7 @@
   }
  },
  "xaprb.com": {
-  "checked": "2026-10-30T06:33:07Z",
+  "checked": "2026-11-30T06:43:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -107,7 +107,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:33:07Z",
+   "checked": "2026-11-30T06:43:50Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -117,7 +117,7 @@
   }
  },
  "xaviershay.github.io": {
-  "checked": "2026-10-30T06:33:10Z",
+  "checked": "2026-11-30T06:43:53Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -144,7 +144,7 @@
    "status": 404
   },
   "home": {
-   "checked": "2026-10-30T06:33:10Z",
+   "checked": "2026-11-30T06:43:53Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -155,7 +155,7 @@
   }
  },
  "xcancel.com": {
-  "checked": "2026-10-30T06:33:12Z",
+  "checked": "2026-11-30T06:43:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -180,7 +180,7 @@
    "status": 451
   },
   "home": {
-   "checked": "2026-10-30T06:33:12Z",
+   "checked": "2026-11-30T06:43:54Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -227,7 +227,7 @@
   }
  },
  "xeno.graphics": {
-  "checked": "2026-10-30T06:33:15Z",
+  "checked": "2026-11-30T06:43:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -252,9 +252,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:33:15Z",
+   "checked": "2026-11-30T06:43:57Z",
    "title": "Xenographics – Weird but (sometimes) useful charts",
-   "generator": "WordPress 4.9.35",
+   "generator": "WordPress 4.9.36",
    "feeds": [
     {
      "type": "rss",
@@ -273,7 +273,7 @@
   }
  },
  "xericdesign.com": {
-  "checked": "2026-10-30T06:33:20Z",
+  "checked": "2026-11-30T06:44:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -295,7 +295,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:33:20Z",
+   "checked": "2026-11-30T06:44:02Z",
    "title": "Xeric Design, Ltd.",
    "generator": null,
    "feeds": [],
@@ -305,7 +305,7 @@
   }
  },
  "xipu.li": {
-  "checked": "2026-10-30T06:33:22Z",
+  "checked": "2026-11-30T06:44:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -328,7 +328,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:33:22Z",
+   "checked": "2026-11-30T06:44:03Z",
    "title": "Xipu Li",
    "generator": null,
    "feeds": [
@@ -416,7 +416,7 @@
   }
  },
  "xmox.nl": {
-  "checked": "2026-10-30T06:33:25Z",
+  "checked": "2026-11-30T06:44:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -440,7 +440,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:33:25Z",
+   "checked": "2026-11-30T06:44:07Z",
    "title": "Mox: modern, secure, all-in-one mail server",
    "generator": null,
    "feeds": [],
@@ -503,7 +503,7 @@
   }
  },
  "xtermjs.org": {
-  "checked": "2026-10-30T06:33:29Z",
+  "checked": "2026-11-30T06:44:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -533,7 +533,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:33:29Z",
+   "checked": "2026-11-30T06:44:10Z",
    "title": "Xterm.js",
    "generator": null,
    "feeds": [],
@@ -543,7 +543,7 @@
   }
  },
  "xtimeline.com": {
-  "checked": "2026-10-30T06:33:32Z",
+  "checked": "2026-11-30T06:44:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -570,7 +570,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-30T06:33:32Z",
+   "checked": "2026-11-30T06:44:13Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -581,7 +581,7 @@
   }
  },
  "xys.org": {
-  "checked": "2026-10-30T06:34:04Z",
+  "checked": "2026-11-30T06:44:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -606,7 +606,7 @@
    "error": "tls: TLS_ALERT_HANDSHAKE_FAILURE"
   },
   "home": {
-   "checked": "2026-10-30T06:34:04Z",
+   "checked": "2026-11-30T06:44:45Z",
    "title": null,
    "generator": null,
    "feeds": [],

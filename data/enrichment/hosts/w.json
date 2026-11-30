@@ -1343,7 +1343,7 @@
   }
  },
  "waynehale.wordpress.com": {
-  "checked": "2026-10-30T06:18:36Z",
+  "checked": "2026-11-30T06:30:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1363,7 +1363,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:18:36Z",
+   "checked": "2026-11-30T06:30:03Z",
    "title": "Wayne Hale's Blog | space > exploration > leadership",
    "generator": "WordPress.com",
    "feeds": [
@@ -1384,7 +1384,7 @@
   }
  },
  "waypoint.vice.com": {
-  "checked": "2026-10-30T06:18:38Z",
+  "checked": "2026-11-30T06:30:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1403,7 +1403,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:18:38Z",
+   "checked": "2026-11-30T06:30:05Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1414,7 +1414,7 @@
   }
  },
  "wbloggar.com": {
-  "checked": "2026-10-30T06:18:38Z",
+  "checked": "2026-11-30T06:30:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1440,7 +1440,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:18:38Z",
+   "checked": "2026-11-30T06:30:05Z",
    "title": "Office Cleaning Glasgow | สล็อตเว็บตรง เว็บสล็อต PG SLOT อัตราชนะสูง 100% เว็บตรง 2025",
    "generator": null,
    "feeds": [],
@@ -1450,7 +1450,7 @@
   }
  },
  "wbur.org": {
-  "checked": "2026-10-30T06:18:43Z",
+  "checked": "2026-11-30T06:30:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1474,7 +1474,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:18:43Z",
+   "checked": "2026-11-30T06:30:09Z",
    "title": "WBUR",
    "generator": null,
    "feeds": [
@@ -1490,7 +1490,7 @@
   }
  },
  "weasner.com": {
-  "checked": "2026-10-30T06:18:45Z",
+  "checked": "2026-11-30T06:30:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1504,27 +1504,31 @@
     "ns23.worldnic.com",
     "ns24.worldnic.com"
    ],
-   "mx": false
+   "mx": true
   },
   "https": {
-   "reachable": false,
+   "reachable": true,
    "redirects_http": false,
-   "status": null,
-   "error": "tls: TLSV1_ALERT_INTERNAL_ERROR"
+   "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:18:45Z",
-   "title": null,
-   "generator": null,
-   "feeds": [],
+   "checked": "2026-11-30T06:30:12Z",
+   "title": "Mike and Laurraine's Home Page",
+   "generator": "BBEdit 16",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://weasner.com/rss.xml",
+     "title": "Mike and Laurraine's Home Page"
+    }
+   ],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "tls: TLSV1_ALERT_INTERNAL_ERROR"
+   "webmention": null
   }
  },
  "weathershop.com": {
-  "checked": "2026-10-30T06:19:09Z",
+  "checked": "2026-11-30T06:30:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1548,7 +1552,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'weathershop.com'"
   },
   "home": {
-   "checked": "2026-10-30T06:19:09Z",
+   "checked": "2026-11-30T06:30:14Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1559,7 +1563,7 @@
   }
  },
  "weatherspark.com": {
-  "checked": "2026-10-30T06:19:19Z",
+  "checked": "2026-11-30T06:30:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1586,7 +1590,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:19:19Z",
+   "checked": "2026-11-30T06:30:20Z",
    "title": "The Weather Year Round Anywhere on Earth - Weather Spark",
    "generator": null,
    "feeds": [],
@@ -1596,7 +1600,7 @@
   }
  },
  "web.archive.org": {
-  "checked": "2026-10-30T06:19:21Z",
+  "checked": "2026-11-30T06:30:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1615,7 +1619,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:19:21Z",
+   "checked": "2026-11-30T06:30:22Z",
    "title": "Wayback Machine",
    "generator": null,
    "feeds": [],
@@ -1625,7 +1629,7 @@
   }
  },
  "web.canon.jp": {
-  "checked": "2026-10-30T06:19:28Z",
+  "checked": "2026-11-30T06:30:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1644,7 +1648,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:19:28Z",
+   "checked": "2026-11-30T06:30:29Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1655,7 +1659,7 @@
   }
  },
  "web.mit.edu": {
-  "checked": "2026-10-30T06:19:28Z",
+  "checked": "2026-11-30T06:30:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1664,8 +1668,8 @@
     "23.11.2.34"
    ],
    "aaaa": [
-    "2600:1418:1000:38c::255e",
-    "2600:1418:1000:38f::255e"
+    "2600:1418:1000:49a::255e",
+    "2600:1418:1000:49c::255e"
    ],
    "cname": "www.mit.edu.edgekey.net",
    "ns": [],
@@ -1677,7 +1681,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:19:28Z",
+   "checked": "2026-11-30T06:30:29Z",
    "title": "MIT - Massachusetts Institute of Technology",
    "generator": null,
    "feeds": [],
@@ -1718,7 +1722,7 @@
   }
  },
  "web7.creativebasic.com": {
-  "checked": "2026-10-30T06:19:32Z",
+  "checked": "2026-11-30T06:30:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1737,7 +1741,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:19:32Z",
+   "checked": "2026-11-30T06:30:33Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1748,7 +1752,7 @@
   }
  },
  "webaim.org": {
-  "checked": "2026-10-30T06:19:32Z",
+  "checked": "2026-11-30T06:30:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1760,14 +1764,14 @@
     "18.160.181.110"
    ],
    "aaaa": [
-    "2600:9000:254a:4800:a:cad:b0c0:93a1",
-    "2600:9000:254a:5800:a:cad:b0c0:93a1",
-    "2600:9000:254a:6c00:a:cad:b0c0:93a1",
-    "2600:9000:254a:7800:a:cad:b0c0:93a1",
-    "2600:9000:254a:7a00:a:cad:b0c0:93a1",
-    "2600:9000:254a:8600:a:cad:b0c0:93a1",
-    "2600:9000:254a:a800:a:cad:b0c0:93a1",
-    "2600:9000:254a:ce00:a:cad:b0c0:93a1"
+    "2600:9000:254a:6a00:a:cad:b0c0:93a1",
+    "2600:9000:254a:9400:a:cad:b0c0:93a1",
+    "2600:9000:254a:9e00:a:cad:b0c0:93a1",
+    "2600:9000:254a:a600:a:cad:b0c0:93a1",
+    "2600:9000:254a:ae00:a:cad:b0c0:93a1",
+    "2600:9000:254a:c200:a:cad:b0c0:93a1",
+    "2600:9000:254a:f200:a:cad:b0c0:93a1",
+    "2600:9000:254a:fe00:a:cad:b0c0:93a1"
    ],
    "cname": null,
    "ns": [
@@ -1784,7 +1788,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:19:32Z",
+   "checked": "2026-11-30T06:30:33Z",
    "title": "WebAIM: Web Accessibility In Mind",
    "generator": null,
    "feeds": [
@@ -1800,7 +1804,7 @@
   }
  },
  "webbiquity.com": {
-  "checked": "2026-10-30T06:19:36Z",
+  "checked": "2026-11-30T06:30:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1824,7 +1828,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:19:36Z",
+   "checked": "2026-11-30T06:30:36Z",
    "title": "B2B Marketing Blog | Webbiquity - The B2B Marketing Blog",
    "generator": null,
    "feeds": [
@@ -1845,7 +1849,7 @@
   }
  },
  "webbkoll.dataskydd.net": {
-  "checked": "2026-10-30T06:19:41Z",
+  "checked": "2026-11-30T06:30:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1864,7 +1868,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:19:41Z",
+   "checked": "2026-11-30T06:30:41Z",
    "title": "Analyze | Webbkoll - 5july.net",
    "generator": null,
    "feeds": [],
@@ -1874,7 +1878,7 @@
   }
  },
  "webcrate.app": {
-  "checked": "2026-10-30T06:19:45Z",
+  "checked": "2026-11-30T06:30:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1900,7 +1904,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:19:45Z",
+   "checked": "2026-11-30T06:30:44Z",
    "title": "스포츠중계- Toto Super Man |토토사이트 커뮤니티",
    "generator": null,
    "feeds": [],
@@ -1910,7 +1914,7 @@
   }
  },
  "webdemo.myscript.com": {
-  "checked": "2026-10-30T06:19:48Z",
+  "checked": "2026-11-30T06:30:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1922,14 +1926,14 @@
     "18.160.102.108"
    ],
    "aaaa": [
-    "2600:9000:254b:1000:7:33eb:8880:93a1",
-    "2600:9000:254b:3000:7:33eb:8880:93a1",
-    "2600:9000:254b:3a00:7:33eb:8880:93a1",
-    "2600:9000:254b:4800:7:33eb:8880:93a1",
-    "2600:9000:254b:6200:7:33eb:8880:93a1",
-    "2600:9000:254b:6600:7:33eb:8880:93a1",
-    "2600:9000:254b:9e00:7:33eb:8880:93a1",
-    "2600:9000:254b:f600:7:33eb:8880:93a1"
+    "2600:9000:254b:200:7:33eb:8880:93a1",
+    "2600:9000:254b:2600:7:33eb:8880:93a1",
+    "2600:9000:254b:ac00:7:33eb:8880:93a1",
+    "2600:9000:254b:b400:7:33eb:8880:93a1",
+    "2600:9000:254b:c400:7:33eb:8880:93a1",
+    "2600:9000:254b:d400:7:33eb:8880:93a1",
+    "2600:9000:254b:e800:7:33eb:8880:93a1",
+    "2600:9000:254b:fe00:7:33eb:8880:93a1"
    ],
    "cname": null,
    "ns": [],
@@ -1941,7 +1945,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:19:48Z",
+   "checked": "2026-11-30T06:30:48Z",
    "title": "MyScript Webdemo",
    "generator": null,
    "feeds": [],
@@ -1951,7 +1955,7 @@
   }
  },
  "webdevlaw.uk": {
-  "checked": "2026-10-30T06:19:50Z",
+  "checked": "2026-11-30T06:30:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1973,9 +1977,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:19:50Z",
+   "checked": "2026-11-30T06:30:50Z",
    "title": "Hi, I'm Heather Burns – — yes, that one.",
-   "generator": "WordPress 7.1.3",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -2033,7 +2037,7 @@
   }
  },
  "webintents.org": {
-  "checked": "2026-10-30T06:19:54Z",
+  "checked": "2026-11-30T06:30:53Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2056,7 +2060,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-30T06:19:54Z",
+   "checked": "2026-11-30T06:30:53Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2258,7 +2262,7 @@
   }
  },
  "weblogs.hitwise.com": {
-  "checked": "2026-10-30T06:20:25Z",
+  "checked": "2026-11-30T06:31:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2278,7 +2282,7 @@
    "error": "network: No route to host"
   },
   "home": {
-   "checked": "2026-10-30T06:20:25Z",
+   "checked": "2026-11-30T06:31:25Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2343,16 +2347,16 @@
   }
  },
  "webmasters.googleblog.com": {
-  "checked": "2026-10-30T06:20:27Z",
+  "checked": "2026-11-30T06:31:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.214.65"
+    "142.251.210.97"
    ],
    "aaaa": [
-    "2607:f8b0:4009:802::2001"
+    "2607:f8b0:4009:810::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -2364,7 +2368,7 @@
    "status": 404
   },
   "home": {
-   "checked": "2026-10-30T06:20:27Z",
+   "checked": "2026-11-30T06:31:27Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2375,7 +2379,7 @@
   }
  },
  "webmd.com": {
-  "checked": "2026-10-30T06:20:30Z",
+  "checked": "2026-11-30T06:31:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2397,7 +2401,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:20:30Z",
+   "checked": "2026-11-30T06:31:30Z",
    "title": "WebMD - Better information. Better health.",
    "generator": null,
    "feeds": [],
@@ -2407,7 +2411,7 @@
   }
  },
  "webmention.io": {
-  "checked": "2026-10-30T06:20:32Z",
+  "checked": "2026-11-30T06:31:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2432,7 +2436,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:20:32Z",
+   "checked": "2026-11-30T06:31:31Z",
    "title": "Webmention.io",
    "generator": null,
    "feeds": [],
@@ -2442,7 +2446,7 @@
   }
  },
  "webmonkey.com": {
-  "checked": "2026-10-30T06:20:35Z",
+  "checked": "2026-11-30T06:31:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2465,7 +2469,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:20:35Z",
+   "checked": "2026-11-30T06:31:34Z",
    "title": "Make Money Online, Launch A Business & Grow Digital Skills",
    "generator": "WP Rocket 3.22.0.2",
    "feeds": [
@@ -2486,7 +2490,7 @@
   }
  },
  "webosnation.com": {
-  "checked": "2026-10-30T06:20:38Z",
+  "checked": "2026-11-30T06:31:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2511,7 +2515,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:20:38Z",
+   "checked": "2026-11-30T06:31:36Z",
    "title": "TechRadar | the technology experts",
    "generator": null,
    "feeds": [
@@ -2527,7 +2531,7 @@
   }
  },
  "webpagetest.org": {
-  "checked": "2026-10-30T06:20:41Z",
+  "checked": "2026-11-30T06:31:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2556,22 +2560,24 @@
    "mx": true
   },
   "https": {
-   "reachable": true,
+   "reachable": false,
    "redirects_http": true,
-   "status": 200
+   "status": null,
+   "error": "tls: certificate has expired"
   },
   "home": {
-   "checked": "2026-10-30T06:20:41Z",
-   "title": "WebPageTest | Open-Source Web Performance Optimization",
+   "checked": "2026-11-30T06:31:40Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "tls: certificate has expired"
   }
  },
  "webperl.zero-g.net": {
-  "checked": "2026-10-30T06:20:43Z",
+  "checked": "2026-11-30T06:31:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2598,7 +2604,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:20:43Z",
+   "checked": "2026-11-30T06:31:41Z",
    "title": "WebPerl | Run Perl in the browser with WebPerl!",
    "generator": "Jekyll v3.8.7",
    "feeds": [],
@@ -2608,7 +2614,7 @@
   }
  },
  "websequencediagrams.com": {
-  "checked": "2026-10-30T06:20:46Z",
+  "checked": "2026-11-30T06:31:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2630,7 +2636,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:20:46Z",
+   "checked": "2026-11-30T06:31:44Z",
    "title": "WebSequenceDiagrams - Draw sequence diagrams online in seconds",
    "generator": null,
    "feeds": [],
@@ -2640,7 +2646,7 @@
   }
  },
  "websitepulse.com": {
-  "checked": "2026-10-30T06:20:48Z",
+  "checked": "2026-11-30T06:31:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2663,7 +2669,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:20:48Z",
+   "checked": "2026-11-30T06:31:46Z",
    "title": "Monitoring Service by WebSitePulse",
    "generator": null,
    "feeds": [],
@@ -2673,7 +2679,7 @@
   }
  },
  "websocketd.com": {
-  "checked": "2026-10-30T06:20:50Z",
+  "checked": "2026-11-30T06:31:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2699,8 +2705,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:20:50Z",
-   "title": "websocketd: turn any program into a WebSocket server",
+   "checked": "2026-11-30T06:31:48Z",
+   "title": "websocketd",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -2709,7 +2715,7 @@
   }
  },
  "websota.com": {
-  "checked": "2026-10-30T06:20:53Z",
+  "checked": "2026-11-30T06:31:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2730,7 +2736,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:20:53Z",
+   "checked": "2026-11-30T06:31:50Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2741,13 +2747,13 @@
   }
  },
  "websters1913.com": {
-  "checked": "2026-10-30T06:20:53Z",
+  "checked": "2026-11-30T06:31:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "5.196.88.123"
+    "2.58.33.16"
    ],
    "aaaa": [],
    "cname": null,
@@ -2766,7 +2772,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'websters1913.com'"
   },
   "home": {
-   "checked": "2026-10-30T06:20:53Z",
+   "checked": "2026-11-30T06:31:51Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2813,7 +2819,7 @@
   }
  },
  "webtag.io": {
-  "checked": "2026-10-30T06:20:57Z",
+  "checked": "2026-11-30T06:31:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2839,18 +2845,18 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:20:57Z",
-   "title": "ONE88 Webtag - Link Nhà Cái ONE88.COM - Link Vào ONE888 Mới Nhất 10/2026",
-   "generator": "WordPress 7.1.3",
+   "checked": "2026-11-30T06:31:54Z",
+   "title": "ONE88 Swissreplica - Link Nhà Cái ONE88.COM - Link Vào ONE888 Mới Nhất 2026",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
-     "url": "https://webtag.io/feed/",
+     "url": "https://m.tig022-ufabet.com/feed/",
      "title": "Dòng thông tin ONE88 »"
     },
     {
      "type": "rss",
-     "url": "https://webtag.io/comments/feed/",
+     "url": "https://m.tig022-ufabet.com/comments/feed/",
      "title": "ONE88 » Dòng bình luận"
     }
    ],
@@ -2860,7 +2866,7 @@
   }
  },
  "webtide.intalio.com": {
-  "checked": "2026-10-30T06:21:02Z",
+  "checked": "2026-11-30T06:31:58Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2879,7 +2885,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:21:02Z",
+   "checked": "2026-11-30T06:31:58Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2926,7 +2932,7 @@
   }
  },
  "webvision.mozilla.org": {
-  "checked": "2026-10-30T06:21:02Z",
+  "checked": "2026-11-30T06:31:58Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2947,7 +2953,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:21:02Z",
+   "checked": "2026-11-30T06:31:58Z",
    "title": "Mozilla's Vision of the Web — Mozilla",
    "generator": null,
    "feeds": [],
@@ -2959,7 +2965,7 @@
   }
  },
  "webvm.io": {
-  "checked": "2026-10-30T06:21:08Z",
+  "checked": "2026-11-30T06:32:04Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2985,7 +2991,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:21:08Z",
+   "checked": "2026-11-30T06:32:04Z",
    "title": "WebVM - Linux virtualization in WebAssembly",
    "generator": null,
    "feeds": [],
@@ -2995,7 +3001,7 @@
   }
  },
  "wecode.wepay.com": {
-  "checked": "2026-10-30T06:21:11Z",
+  "checked": "2026-11-30T06:32:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3014,7 +3020,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:21:11Z",
+   "checked": "2026-11-30T06:32:06Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3025,7 +3031,7 @@
   }
  },
  "weekdone.com": {
-  "checked": "2026-10-30T06:21:13Z",
+  "checked": "2026-11-30T06:32:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3048,9 +3054,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:21:13Z",
+   "checked": "2026-11-30T06:32:07Z",
    "title": "Weekdone – Leading OKR Software for Goal Tracking and Weekly Status Reporting",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -3069,7 +3075,7 @@
   }
  },
  "weekly.hatnote.com": {
-  "checked": "2026-10-30T06:21:18Z",
+  "checked": "2026-11-30T06:32:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3088,7 +3094,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:21:18Z",
+   "checked": "2026-11-30T06:32:13Z",
    "title": "Weeklypedia",
    "generator": null,
    "feeds": [],
@@ -3098,7 +3104,7 @@
   }
  },
  "weeks.ginatrapani.org": {
-  "checked": "2026-10-30T06:21:21Z",
+  "checked": "2026-11-30T06:32:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3117,7 +3123,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:21:21Z",
+   "checked": "2026-11-30T06:32:16Z",
    "title": "My Life in Weeks by Gina Trapani",
    "generator": "Hugo 0.143.1",
    "feeds": [],
@@ -3127,7 +3133,7 @@
   }
  },
  "wefollow.com": {
-  "checked": "2026-10-30T06:21:25Z",
+  "checked": "2026-11-30T06:32:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3152,7 +3158,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-30T06:21:25Z",
+   "checked": "2026-11-30T06:32:19Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3163,14 +3169,14 @@
   }
  },
  "weforum.org": {
-  "checked": "2026-10-30T06:21:56Z",
+  "checked": "2026-11-30T06:32:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "99.81.117.70",
-    "108.132.238.172"
+    "18.202.92.138",
+    "52.50.238.212"
    ],
    "aaaa": [],
    "cname": null,
@@ -3188,7 +3194,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-10-30T06:21:56Z",
+   "checked": "2026-11-30T06:32:51Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3199,7 +3205,7 @@
   }
  },
  "weightshift.com": {
-  "checked": "2026-10-30T06:22:00Z",
+  "checked": "2026-11-30T06:32:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3224,7 +3230,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:22:00Z",
+   "checked": "2026-11-30T06:32:54Z",
    "title": "Weightshift • Product design, direction & strategy • San Francisco, CA",
    "generator": null,
    "feeds": [],
@@ -3234,7 +3240,7 @@
   }
  },
  "welcome.storyworth.com": {
-  "checked": "2026-10-30T06:22:03Z",
+  "checked": "2026-11-30T06:32:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3255,7 +3261,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:22:03Z",
+   "checked": "2026-11-30T06:32:57Z",
    "title": "Storyworth - Everyone has a story worth sharing",
    "generator": null,
    "feeds": [],
@@ -3265,7 +3271,7 @@
   }
  },
  "well.blogs.nytimes.com": {
-  "checked": "2026-10-30T06:22:05Z",
+  "checked": "2026-11-30T06:33:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3287,7 +3293,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:22:05Z",
+   "checked": "2026-11-30T06:33:00Z",
    "title": "Well - The New York Times",
    "generator": null,
    "feeds": [
@@ -3303,7 +3309,7 @@
   }
  },
  "well.com": {
-  "checked": "2026-10-30T06:22:08Z",
+  "checked": "2026-11-30T06:33:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3327,7 +3333,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:22:08Z",
+   "checked": "2026-11-30T06:33:01Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3337,7 +3343,7 @@
   }
  },
  "welshheritagefarm.com": {
-  "checked": "2026-10-30T06:22:15Z",
+  "checked": "2026-11-30T06:33:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3363,7 +3369,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:22:15Z",
+   "checked": "2026-11-30T06:33:08Z",
    "title": "JENIUSTOTO 2026: Link Login dan Daftar Terbaru yang Mudah Diakses2026",
    "generator": null,
    "feeds": [],
@@ -3403,43 +3409,37 @@
   }
  },
  "wemakeawesomesh.it": {
-  "checked": "2026-10-30T06:22:17Z",
+  "checked": "2026-11-30T06:33:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
-   "resolves": true,
-   "a": [
-    "104.21.41.214",
-    "172.67.151.172"
-   ],
-   "aaaa": [
-    "2606:4700:3030::ac43:97ac",
-    "2606:4700:3032::6815:29d6"
-   ],
+   "resolves": false,
+   "a": [],
+   "aaaa": [],
    "cname": null,
-   "ns": [
-    "daisy.ns.cloudflare.com",
-    "jobs.ns.cloudflare.com"
-   ],
-   "mx": true
+   "ns": [],
+   "mx": false,
+   "error": "NXDOMAIN"
   },
   "https": {
-   "reachable": true,
+   "reachable": false,
    "redirects_http": false,
-   "status": 200
+   "status": null,
+   "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:22:17Z",
-   "title": "We Make Awesome Sh",
+   "checked": "2026-11-30T06:33:10Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "does not resolve"
   }
  },
  "weputachipinit.tumblr.com": {
-  "checked": "2026-10-30T06:22:19Z",
+  "checked": "2026-11-30T06:33:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3459,7 +3459,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-10-30T06:22:19Z",
+   "checked": "2026-11-30T06:33:10Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3518,19 +3518,20 @@
   }
  },
  "werve.net": {
-  "checked": "2026-10-30T06:22:21Z",
+  "checked": "2026-11-30T06:33:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "16.15.212.139",
-    "16.15.214.168",
-    "16.15.236.158",
-    "16.15.246.60",
-    "52.216.25.123",
-    "52.217.123.157",
-    "52.217.195.133"
+    "16.15.199.15",
+    "16.15.213.51",
+    "16.15.245.34",
+    "16.15.253.188",
+    "16.15.254.94",
+    "16.15.254.251",
+    "52.217.77.155",
+    "52.217.115.69"
    ],
    "aaaa": [],
    "cname": null,
@@ -3549,7 +3550,7 @@
    "error": "connection reset"
   },
   "home": {
-   "checked": "2026-10-30T06:22:21Z",
+   "checked": "2026-11-30T06:33:14Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3592,7 +3593,7 @@
   }
  },
  "weth.io": {
-  "checked": "2026-10-30T06:22:23Z",
+  "checked": "2026-11-30T06:33:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3618,7 +3619,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:22:23Z",
+   "checked": "2026-11-30T06:33:30Z",
    "title": "WETH - Wrapped Ether: What It Is, How It Works & Contract Addresses",
    "generator": null,
    "feeds": [],
@@ -3628,7 +3629,7 @@
   }
  },
  "wetwebmedia.com": {
-  "checked": "2026-10-30T06:22:24Z",
+  "checked": "2026-11-30T06:33:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3651,7 +3652,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'wetwebmedia.com'"
   },
   "home": {
-   "checked": "2026-10-30T06:22:24Z",
+   "checked": "2026-11-30T06:33:32Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3662,7 +3663,7 @@
   }
  },
  "weusecoins.com": {
-  "checked": "2026-10-30T06:22:26Z",
+  "checked": "2026-11-30T06:33:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3688,7 +3689,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:22:26Z",
+   "checked": "2026-11-30T06:33:33Z",
    "title": "What is Bitcoin? Introductory video and current Bitcoin price.",
    "generator": null,
    "feeds": [
@@ -3704,7 +3705,7 @@
   }
  },
  "whalewisdom.com": {
-  "checked": "2026-10-30T06:22:29Z",
+  "checked": "2026-11-30T06:33:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3728,7 +3729,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:22:29Z",
+   "checked": "2026-11-30T06:33:36Z",
    "title": "Track Hedge Funds Using 13F Filings and Data from the Whales",
    "generator": null,
    "feeds": [],
@@ -3738,7 +3739,7 @@
   }
  },
  "what-if.xkcd.com": {
-  "checked": "2026-10-30T06:22:32Z",
+  "checked": "2026-11-30T06:33:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3765,7 +3766,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:22:32Z",
+   "checked": "2026-11-30T06:33:38Z",
    "title": "Comet Ice",
    "generator": null,
    "feeds": [
@@ -3822,7 +3823,7 @@
   }
  },
  "whatevernevermind.com": {
-  "checked": "2026-10-30T06:22:35Z",
+  "checked": "2026-11-30T06:33:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3845,7 +3846,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-30T06:22:35Z",
+   "checked": "2026-11-30T06:33:41Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3856,7 +3857,7 @@
   }
  },
  "whathifi.com": {
-  "checked": "2026-10-30T06:22:53Z",
+  "checked": "2026-11-30T06:33:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3883,7 +3884,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:22:53Z",
+   "checked": "2026-11-30T06:33:59Z",
    "title": "What Hi-Fi? | Tech news and reviews",
    "generator": null,
    "feeds": [
@@ -3899,7 +3900,7 @@
   }
  },
  "whats.new": {
-  "checked": "2026-10-30T06:22:54Z",
+  "checked": "2026-11-30T06:34:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3931,7 +3932,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:22:54Z",
+   "checked": "2026-11-30T06:34:00Z",
    "title": "Do Something .new | A Domain Exclusively for Shortcuts | Google Registry",
    "generator": null,
    "feeds": [],
@@ -3941,7 +3942,7 @@
   }
  },
  "whatthegolf.com": {
-  "checked": "2026-10-30T06:22:58Z",
+  "checked": "2026-11-30T06:34:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3967,7 +3968,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:22:58Z",
+   "checked": "2026-11-30T06:34:03Z",
    "title": "WHAT THE GOLF?",
    "generator": null,
    "feeds": [],
@@ -3977,7 +3978,7 @@
   }
  },
  "whatwelost.substack.com": {
-  "checked": "2026-10-30T06:23:00Z",
+  "checked": "2026-11-30T06:34:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4001,7 +4002,7 @@
    "error": "dns: name does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:23:00Z",
+   "checked": "2026-11-30T06:34:05Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4012,7 +4013,7 @@
   }
  },
  "whatwepayfor.com": {
-  "checked": "2026-10-30T06:23:02Z",
+  "checked": "2026-11-30T06:34:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4035,20 +4036,21 @@
   "https": {
    "reachable": true,
    "redirects_http": false,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-10-30T06:23:02Z",
-   "title": "SPOTBET : Slot Online RTP Berbasis Data dengan Toto Slot Transparan",
+   "checked": "2026-11-30T06:34:07Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   }
  },
  "wheelingit.us": {
-  "checked": "2026-10-30T06:23:05Z",
+  "checked": "2026-11-30T06:34:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4071,7 +4073,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:23:05Z",
+   "checked": "2026-11-30T06:34:14Z",
    "title": "Wheeling It: Tales From a Nomadic Life – On the Road Since 2010, Traveling Across USA & Europe With Pets",
    "generator": null,
    "feeds": [
@@ -4272,7 +4274,7 @@
   }
  },
  "whimsical.co": {
-  "checked": "2026-10-30T06:23:08Z",
+  "checked": "2026-11-30T06:34:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4298,8 +4300,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:23:08Z",
-   "title": "Whimsical — The whiteboard for product builders",
+   "checked": "2026-11-30T06:34:17Z",
+   "title": "Whimsical — Whiteboards and docs for product builders",
    "generator": null,
    "feeds": [
     {
@@ -4319,7 +4321,7 @@
   }
  },
  "whimsical.com": {
-  "checked": "2026-10-30T06:23:10Z",
+  "checked": "2026-11-30T06:34:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4345,8 +4347,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:23:10Z",
-   "title": "Whimsical — The whiteboard for product builders",
+   "checked": "2026-11-30T06:34:19Z",
+   "title": "Whimsical — Whiteboards and docs for product builders",
    "generator": null,
    "feeds": [
     {
@@ -4366,7 +4368,7 @@
   }
  },
  "whiona.weblog.lol": {
-  "checked": "2026-10-30T06:23:14Z",
+  "checked": "2026-11-30T06:34:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4382,27 +4384,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 404
   },
   "home": {
-   "checked": "2026-10-30T06:23:14Z",
-   "title": "Welcome! · wiwi blog",
+   "checked": "2026-11-30T06:34:22Z",
+   "title": null,
    "generator": null,
-   "feeds": [
-    {
-     "type": "rss",
-     "url": "https://whiona.weblog.lol/rss.xml",
-     "title": "RSS feed"
-    },
-    {
-     "type": "atom",
-     "url": "https://whiona.weblog.lol/atom.xml",
-     "title": "Atom feed"
-    }
-   ],
+   "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 404"
   }
  },
  "whitehouse.gov": {
@@ -4440,7 +4432,7 @@
   }
  },
  "whoismanu.com": {
-  "checked": "2026-10-30T06:23:20Z",
+  "checked": "2026-11-30T06:34:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4462,7 +4454,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:23:20Z",
+   "checked": "2026-11-30T06:34:26Z",
    "title": "whoismanu.com for sale",
    "generator": null,
    "feeds": [],
@@ -4472,7 +4464,7 @@
   }
  },
  "whoisnnamdi.com": {
-  "checked": "2026-10-30T06:23:22Z",
+  "checked": "2026-11-30T06:34:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4496,7 +4488,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:23:22Z",
+   "checked": "2026-11-30T06:34:28Z",
    "title": "Who Is Nnamdi?",
    "generator": null,
    "feeds": [],
@@ -4506,7 +4498,7 @@
   }
  },
  "whoownsmyavailability.com": {
-  "checked": "2026-10-30T06:23:25Z",
+  "checked": "2026-11-30T06:34:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4538,7 +4530,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:23:25Z",
+   "checked": "2026-11-30T06:34:30Z",
    "title": "Who Owns My Availability?",
    "generator": null,
    "feeds": [
@@ -4554,7 +4546,7 @@
   }
  },
  "why.usesthis.com": {
-  "checked": "2026-10-30T06:23:26Z",
+  "checked": "2026-11-30T06:34:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4573,7 +4565,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:23:26Z",
+   "checked": "2026-11-30T06:34:32Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4584,7 +4576,7 @@
   }
  },
  "whydoiprocrastinate.com": {
-  "checked": "2026-10-30T06:23:26Z",
+  "checked": "2026-11-30T06:34:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4610,7 +4602,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:23:26Z",
+   "checked": "2026-11-30T06:34:32Z",
    "title": "Quiz by Boss as a Service: Why Do I Procrastinate? (And How to Stop Right Away)",
    "generator": null,
    "feeds": [],
@@ -4620,7 +4612,7 @@
   }
  },
  "whytheluckystiff.net": {
-  "checked": "2026-10-30T06:23:44Z",
+  "checked": "2026-11-30T06:34:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4644,7 +4636,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:23:44Z",
+   "checked": "2026-11-30T06:34:49Z",
    "title": "_why's Estate",
    "generator": null,
    "feeds": [],
@@ -4654,7 +4646,7 @@
   }
  },
  "wiby.me": {
-  "checked": "2026-10-30T06:23:46Z",
+  "checked": "2026-11-30T06:34:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4676,7 +4668,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:23:46Z",
+   "checked": "2026-11-30T06:34:52Z",
    "title": "Wiby - Search Engine for the Classic Web",
    "generator": null,
    "feeds": [],
@@ -4686,7 +4678,7 @@
   }
  },
  "wickedbackgrounds.com": {
-  "checked": "2026-10-30T06:23:48Z",
+  "checked": "2026-11-30T06:34:53Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4708,7 +4700,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:23:48Z",
+   "checked": "2026-11-30T06:34:53Z",
    "title": "stylish SVG Backgrounds for your websites and designs | Wicked Backgrounds",
    "generator": null,
    "feeds": [],
@@ -4718,7 +4710,7 @@
   }
  },
  "wickedlasers.com": {
-  "checked": "2026-10-30T06:23:52Z",
+  "checked": "2026-11-30T06:34:58Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4743,7 +4735,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:23:52Z",
+   "checked": "2026-11-30T06:34:58Z",
    "title": "Laser Show | RGB Laser Show and Laser Light Show | Wicked Lasers",
    "generator": null,
    "feeds": [],
@@ -4753,7 +4745,7 @@
   }
  },
  "widgets.yahoo.net": {
-  "checked": "2026-10-30T06:23:55Z",
+  "checked": "2026-11-30T06:35:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4772,7 +4764,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:23:55Z",
+   "checked": "2026-11-30T06:35:01Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4783,7 +4775,7 @@
   }
  },
  "wifi.dev.bdw.to": {
-  "checked": "2026-10-30T06:23:55Z",
+  "checked": "2026-11-30T06:35:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4802,7 +4794,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:23:55Z",
+   "checked": "2026-11-30T06:35:01Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4813,7 +4805,7 @@
   }
  },
  "wiili.org": {
-  "checked": "2026-10-30T06:23:57Z",
+  "checked": "2026-11-30T06:35:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4839,7 +4831,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:23:57Z",
+   "checked": "2026-11-30T06:35:02Z",
    "title": "Annuaire des cabinets infirmiers",
    "generator": null,
    "feeds": [],
@@ -4849,7 +4841,7 @@
   }
  },
  "wiisfi.com": {
-  "checked": "2026-10-30T06:24:00Z",
+  "checked": "2026-11-30T06:35:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4875,7 +4867,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:24:00Z",
+   "checked": "2026-11-30T06:35:05Z",
    "title": "Understanding Wi-Fi 4/5/6/6E/7/8 (802.11 n/ac/ax/be/bn)",
    "generator": null,
    "feeds": [],
@@ -4885,7 +4877,7 @@
   }
  },
  "wiki-pr.com": {
-  "checked": "2026-10-30T06:24:02Z",
+  "checked": "2026-11-30T06:35:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4908,7 +4900,7 @@
    "error": "tls: certificate has expired"
   },
   "home": {
-   "checked": "2026-10-30T06:24:02Z",
+   "checked": "2026-11-30T06:35:07Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4919,7 +4911,7 @@
   }
  },
  "wiki-timeline.com": {
-  "checked": "2026-10-30T06:24:05Z",
+  "checked": "2026-11-30T06:35:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4942,7 +4934,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:24:05Z",
+   "checked": "2026-11-30T06:35:10Z",
    "title": "WikiTimeline - Generate Interactive Historical Timelines from Wikipedia | WikiTimeline",
    "generator": null,
    "feeds": [],
@@ -4952,7 +4944,7 @@
   }
  },
  "wiki-wise.com": {
-  "checked": "2026-10-30T06:24:08Z",
+  "checked": "2026-11-30T06:35:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4980,7 +4972,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:24:08Z",
+   "checked": "2026-11-30T06:35:12Z",
    "title": "Wikiwise — Build your own Wikipedia",
    "generator": null,
    "feeds": [],
@@ -4990,7 +4982,7 @@
   }
  },
  "wiki.coworking.org": {
-  "checked": "2026-10-30T06:24:10Z",
+  "checked": "2026-11-30T06:35:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5010,26 +5002,21 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-10-30T06:24:10Z",
-   "title": "Coworking wiki / FrontPage",
+   "checked": "2026-11-30T06:35:14Z",
+   "title": null,
    "generator": null,
-   "feeds": [
-    {
-     "type": "rss",
-     "url": "https://wiki.coworking.org/rss.xml",
-     "title": "Coworking wiki Recent Changes"
-    }
-   ],
+   "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   }
  },
  "wiki.daviddarts.com": {
-  "checked": "2026-10-30T06:24:19Z",
+  "checked": "2026-11-30T06:35:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5050,7 +5037,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'wiki.daviddarts.com'"
   },
   "home": {
-   "checked": "2026-10-30T06:24:19Z",
+   "checked": "2026-11-30T06:35:16Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5061,7 +5048,7 @@
   }
  },
  "wiki.debian.org": {
-  "checked": "2026-10-30T06:24:20Z",
+  "checked": "2026-11-30T06:35:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5082,7 +5069,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:24:20Z",
+   "checked": "2026-11-30T06:35:18Z",
    "title": "FrontPage - Debian Wiki",
    "generator": null,
    "feeds": [
@@ -5098,7 +5085,7 @@
   }
  },
  "wiki.jenkins-ci.org": {
-  "checked": "2026-10-30T06:24:23Z",
+  "checked": "2026-11-30T06:35:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5119,7 +5106,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-10-30T06:24:23Z",
+   "checked": "2026-11-30T06:35:21Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5130,7 +5117,7 @@
   }
  },
  "wiki.mozilla.org": {
-  "checked": "2026-10-30T06:24:26Z",
+  "checked": "2026-11-30T06:35:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5157,7 +5144,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:24:26Z",
+   "checked": "2026-11-30T06:35:23Z",
    "title": "MozillaWiki",
    "generator": "MediaWiki 1.39.17",
    "feeds": [
@@ -5173,7 +5160,7 @@
   }
  },
  "wiki.mysqltuner.com": {
-  "checked": "2026-10-30T06:24:31Z",
+  "checked": "2026-11-30T06:35:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5196,7 +5183,7 @@
    "status": 301
   },
   "home": {
-   "checked": "2026-10-30T06:24:31Z",
+   "checked": "2026-11-30T06:35:29Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5207,7 +5194,7 @@
   }
  },
  "wiki.openstack.org": {
-  "checked": "2026-10-30T06:24:36Z",
+  "checked": "2026-11-30T06:35:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5229,7 +5216,7 @@
    "error": "network: No route to host"
   },
   "home": {
-   "checked": "2026-10-30T06:24:36Z",
+   "checked": "2026-11-30T06:35:33Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5240,7 +5227,7 @@
   }
  },
  "wiki.requarks.io": {
-  "checked": "2026-10-30T06:24:37Z",
+  "checked": "2026-11-30T06:35:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5265,17 +5252,23 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:24:37Z",
-   "title": "Wiki.js",
-   "generator": null,
-   "feeds": [],
+   "checked": "2026-11-30T06:35:35Z",
+   "title": "Next Generation Open Source Wiki — Wiki.js",
+   "generator": "Astro v7.2.9",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://js.wiki/blog/rss.xml",
+     "title": "Wiki.js Blog"
+    }
+   ],
    "hcard": false,
    "rel_me": [],
    "webmention": null
   }
  },
  "wiki.rubyonrails.org": {
-  "checked": "2026-10-30T06:24:39Z",
+  "checked": "2026-11-30T06:35:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5294,7 +5287,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:24:39Z",
+   "checked": "2026-11-30T06:35:36Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5305,7 +5298,7 @@
   }
  },
  "wiki.slicehost.com": {
-  "checked": "2026-10-30T06:24:39Z",
+  "checked": "2026-11-30T06:35:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5325,7 +5318,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-30T06:24:39Z",
+   "checked": "2026-11-30T06:35:36Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5336,7 +5329,7 @@
   }
  },
  "wiki.spheredev.org": {
-  "checked": "2026-10-30T06:25:11Z",
+  "checked": "2026-11-30T06:36:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5355,7 +5348,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:25:11Z",
+   "checked": "2026-11-30T06:36:08Z",
    "title": "Spherical",
    "generator": "MediaWiki 1.43.9",
    "feeds": [
@@ -5408,7 +5401,7 @@
   }
  },
  "wikiba.se": {
-  "checked": "2026-10-30T06:25:20Z",
+  "checked": "2026-11-30T06:36:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5431,9 +5424,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:25:20Z",
+   "checked": "2026-11-30T06:36:16Z",
    "title": "Wikibase - Open Source Knowledge Graph Software",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -5441,16 +5434,16 @@
   }
  },
  "wikidata.org": {
-  "checked": "2026-10-30T06:25:26Z",
+  "checked": "2026-11-30T06:36:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "208.80.153.224"
+    "208.80.154.224"
    ],
    "aaaa": [
-    "2620:0:860:ed1a::1"
+    "2620:0:861:ed1a::1"
    ],
    "cname": null,
    "ns": [
@@ -5466,9 +5459,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:25:26Z",
+   "checked": "2026-11-30T06:36:21Z",
    "title": "Wikidata",
-   "generator": "MediaWiki 1.48.0-wmf.1",
+   "generator": "MediaWiki 1.48.0-wmf.6",
    "feeds": [
     {
      "type": "atom",
@@ -5484,7 +5477,7 @@
   }
  },
  "wikileaks.org": {
-  "checked": "2026-10-30T06:25:30Z",
+  "checked": "2026-11-30T06:36:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5507,7 +5500,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:25:30Z",
+   "checked": "2026-11-30T06:36:25Z",
    "title": "WikiLeaks",
    "generator": null,
    "feeds": [],
@@ -5517,35 +5510,41 @@
   }
  },
  "wikiloopr.com": {
-  "checked": "2026-10-30T06:25:34Z",
+  "checked": "2026-11-30T06:36:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "103.224.182.253"
+    "44.208.83.180",
+    "54.84.240.235"
    ],
-   "aaaa": [],
+   "aaaa": [
+    "2600:1f18:4ae:c607:5974:bfa8:d54b:7fe5",
+    "2600:1f18:4ae:c608:1ae1:9fc3:6ee2:84dd"
+   ],
    "cname": null,
    "ns": [
-    "ns1.abovedomains.com",
-    "ns2.abovedomains.com"
+    "expired1.namebrightdns.com",
+    "expired2.namebrightdns.com"
    ],
    "mx": true
   },
   "https": {
-   "reachable": true,
+   "reachable": false,
    "redirects_http": false,
-   "status": 200
+   "status": null,
+   "error": "tls: UNEXPECTED_EOF_WHILE_READING"
   },
   "home": {
-   "checked": "2026-10-30T06:25:34Z",
-   "title": "wikiloopr.com",
+   "checked": "2026-11-30T06:36:29Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "tls: UNEXPECTED_EOF_WHILE_READING"
   }
  },
  "wikimediafoundation.org": {
@@ -5592,7 +5591,7 @@
   }
  },
  "wikiriver.org": {
-  "checked": "2026-10-30T06:25:36Z",
+  "checked": "2026-11-30T06:36:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5611,7 +5610,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:25:36Z",
+   "checked": "2026-11-30T06:36:31Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5622,7 +5621,7 @@
   }
  },
  "wikispeedruns.com": {
-  "checked": "2026-10-30T06:25:36Z",
+  "checked": "2026-11-30T06:36:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5646,7 +5645,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:25:36Z",
+   "checked": "2026-11-30T06:36:31Z",
    "title": "Wikipedia Speedruns!",
    "generator": null,
    "feeds": [],
@@ -5656,7 +5655,7 @@
   }
  },
  "wikistats.wmflabs.org": {
-  "checked": "2026-10-30T06:25:40Z",
+  "checked": "2026-11-30T06:36:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5677,7 +5676,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:25:40Z",
+   "checked": "2026-11-30T06:36:35Z",
    "title": "WikiStats - MediaWiki statistics",
    "generator": null,
    "feeds": [],
@@ -5687,7 +5686,7 @@
   }
  },
  "wikistream.wmflabs.org": {
-  "checked": "2026-10-30T06:25:43Z",
+  "checked": "2026-11-30T06:36:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5708,7 +5707,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:25:43Z",
+   "checked": "2026-11-30T06:36:38Z",
    "title": "wikistream",
    "generator": null,
    "feeds": [],
@@ -5718,7 +5717,7 @@
   }
  },
  "wikisum.com": {
-  "checked": "2026-10-30T06:25:46Z",
+  "checked": "2026-11-30T06:36:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5741,7 +5740,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-30T06:25:46Z",
+   "checked": "2026-11-30T06:36:41Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5752,14 +5751,14 @@
   }
  },
  "wikitok.vercel.app": {
-  "checked": "2026-10-30T06:26:18Z",
+  "checked": "2026-11-30T06:37:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "64.29.17.3",
-    "216.198.79.3"
+    "64.29.17.67",
+    "216.198.79.67"
    ],
    "aaaa": [],
    "cname": null,
@@ -5772,7 +5771,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:26:18Z",
+   "checked": "2026-11-30T06:37:12Z",
    "title": "WikiTok",
    "generator": null,
    "feeds": [],
@@ -5782,7 +5781,7 @@
   }
  },
  "wikitravel.org": {
-  "checked": "2026-10-30T06:26:21Z",
+  "checked": "2026-11-30T06:37:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5808,7 +5807,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:26:21Z",
+   "checked": "2026-11-30T06:37:15Z",
    "title": "Wikitravel - The Free Travel Guide",
    "generator": null,
    "feeds": [],
@@ -5818,14 +5817,14 @@
   }
  },
  "wikitree.com": {
-  "checked": "2026-10-30T06:26:26Z",
+  "checked": "2026-11-30T06:37:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "3.217.218.116",
-    "54.88.149.40"
+    "34.205.60.240",
+    "100.48.126.137"
    ],
    "aaaa": [],
    "cname": null,
@@ -5843,7 +5842,7 @@
    "status": 202
   },
   "home": {
-   "checked": "2026-10-30T06:26:26Z",
+   "checked": "2026-11-30T06:37:20Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5887,7 +5886,7 @@
   }
  },
  "wikitrust.net": {
-  "checked": "2026-10-30T06:26:27Z",
+  "checked": "2026-11-30T06:37:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5904,17 +5903,17 @@
    "reachable": false,
    "redirects_http": false,
    "status": null,
-   "error": "tls: TLSV1_ALERT_INTERNAL_ERROR"
+   "error": "connection reset"
   },
   "home": {
-   "checked": "2026-10-30T06:26:27Z",
+   "checked": "2026-11-30T06:37:21Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "tls: TLSV1_ALERT_INTERNAL_ERROR"
+   "error": "connection reset"
   }
  },
  "wikiworks.com": {
@@ -5952,7 +5951,7 @@
   }
  },
  "wildfirelabs.substack.com": {
-  "checked": "2026-10-30T06:26:44Z",
+  "checked": "2026-11-30T06:37:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5975,14 +5974,14 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:26:44Z",
-   "title": "Wildfire Labs Substack | Todd Gagne | Substack",
+   "checked": "2026-11-30T06:37:33Z",
+   "title": "Wildfire Labs | Todd Gagne | Substack",
    "generator": null,
    "feeds": [
     {
      "type": "rss",
      "url": "https://wildfirelabs.substack.com/feed",
-     "title": "Wildfire Labs Substack"
+     "title": "Wildfire Labs"
     }
    ],
    "hcard": false,
@@ -5991,7 +5990,7 @@
   }
  },
  "willd10.substack.com": {
-  "checked": "2026-10-30T06:26:49Z",
+  "checked": "2026-11-30T06:37:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6014,7 +6013,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:26:49Z",
+   "checked": "2026-11-30T06:37:35Z",
    "title": "William Davies | Substack",
    "generator": null,
    "feeds": [
@@ -6030,7 +6029,7 @@
   }
  },
  "willem.com": {
-  "checked": "2026-10-30T06:26:52Z",
+  "checked": "2026-11-30T06:37:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6052,7 +6051,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:26:52Z",
+   "checked": "2026-11-30T06:37:38Z",
    "title": "Willem L. Middelkoop · software & writing",
    "generator": null,
    "feeds": [
@@ -6073,7 +6072,7 @@
   }
  },
  "willempennings.nl": {
-  "checked": "2026-10-30T06:27:00Z",
+  "checked": "2026-11-30T06:37:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6098,9 +6097,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:00Z",
+   "checked": "2026-11-30T06:37:45Z",
    "title": "Willem Pennings – Personal projects",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -6119,7 +6118,7 @@
   }
  },
  "willett.io": {
-  "checked": "2026-10-30T06:27:05Z",
+  "checked": "2026-11-30T06:37:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6142,7 +6141,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-30T06:27:05Z",
+   "checked": "2026-11-30T06:37:50Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -6153,7 +6152,7 @@
   }
  },
  "williamhertling.com": {
-  "checked": "2026-10-30T06:27:22Z",
+  "checked": "2026-11-30T06:38:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6176,7 +6175,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:22Z",
+   "checked": "2026-11-30T06:38:07Z",
    "title": "William Hertling's Thoughtstream - A writer musing about science fiction, A.I., and the Internet.",
    "generator": null,
    "feeds": [
@@ -6202,7 +6201,7 @@
   }
  },
  "willllliam.com": {
-  "checked": "2026-10-30T06:27:25Z",
+  "checked": "2026-11-30T06:38:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6228,7 +6227,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:25Z",
+   "checked": "2026-11-30T06:38:09Z",
    "title": "willllliam",
    "generator": null,
    "feeds": [],
@@ -6238,7 +6237,7 @@
   }
  },
  "willpatrick.co.uk": {
-  "checked": "2026-10-30T06:27:28Z",
+  "checked": "2026-11-30T06:38:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6264,7 +6263,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:28Z",
+   "checked": "2026-11-30T06:38:12Z",
    "title": "Will Patrick - Articles on Marketing, Culture & Ideas",
    "generator": "Hugo 0.161.1",
    "feeds": [
@@ -6282,7 +6281,7 @@
   }
  },
  "willymaps.github.io": {
-  "checked": "2026-10-30T06:27:31Z",
+  "checked": "2026-11-30T06:38:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6309,7 +6308,7 @@
    "status": 404
   },
   "home": {
-   "checked": "2026-10-30T06:27:31Z",
+   "checked": "2026-11-30T06:38:15Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -6320,7 +6319,7 @@
   }
  },
  "wilsonquarterly.com": {
-  "checked": "2026-10-30T06:27:32Z",
+  "checked": "2026-11-30T06:38:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6342,7 +6341,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:32Z",
+   "checked": "2026-11-30T06:38:16Z",
    "title": "In Search of Our Narratives | Wilson Quarterly",
    "generator": null,
    "feeds": [],
@@ -6352,7 +6351,7 @@
   }
  },
  "wilwheaton.net": {
-  "checked": "2026-10-30T06:27:37Z",
+  "checked": "2026-11-30T06:38:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6380,9 +6379,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:37Z",
+   "checked": "2026-11-30T06:38:20Z",
    "title": "WIL WHEATON dot NET",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -6401,7 +6400,7 @@
   }
  },
  "wimp.com": {
-  "checked": "2026-10-30T06:27:39Z",
+  "checked": "2026-11-30T06:38:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6423,9 +6422,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:39Z",
+   "checked": "2026-11-30T06:38:23Z",
    "title": "Wimp.com - Amazing Videos, Funny Clips. Watch amazing videos and funny clips. Updated daily.",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -6444,7 +6443,7 @@
   }
  },
  "wind-sail.com": {
-  "checked": "2026-10-30T06:27:42Z",
+  "checked": "2026-11-30T06:38:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6459,30 +6458,28 @@
    ],
    "cname": null,
    "ns": [
-    "expired1.namebrightdns.com",
-    "expired2.namebrightdns.com"
+    "ns1.namebrightdns.com",
+    "ns2.namebrightdns.com"
    ],
-   "mx": true
+   "mx": false
   },
   "https": {
-   "reachable": false,
-   "redirects_http": false,
-   "status": null,
-   "error": "tls: UNEXPECTED_EOF_WHILE_READING"
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:42Z",
-   "title": null,
+   "checked": "2026-11-30T06:38:26Z",
+   "title": "DropCatch.com",
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "tls: UNEXPECTED_EOF_WHILE_READING"
+   "webmention": null
   }
  },
  "windley.com": {
-  "checked": "2026-10-30T06:27:44Z",
+  "checked": "2026-11-30T06:38:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6509,7 +6506,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:44Z",
+   "checked": "2026-11-30T06:38:28Z",
    "title": "Phil Windley's Technometria",
    "generator": null,
    "feeds": [],
@@ -6523,7 +6520,7 @@
   }
  },
  "window-swap.com": {
-  "checked": "2026-10-30T06:27:48Z",
+  "checked": "2026-11-30T06:38:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6545,7 +6542,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:48Z",
+   "checked": "2026-11-30T06:38:31Z",
    "title": "WindowSwap - the calmest place on the internet",
    "generator": null,
    "feeds": [],
@@ -6555,7 +6552,7 @@
   }
  },
  "windowslivewriter.spaces.live.com": {
-  "checked": "2026-10-30T06:27:50Z",
+  "checked": "2026-11-30T06:38:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6573,7 +6570,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:27:50Z",
+   "checked": "2026-11-30T06:38:33Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -6584,7 +6581,7 @@
   }
  },
  "windycitizen.com": {
-  "checked": "2026-10-30T06:27:50Z",
+  "checked": "2026-11-30T06:38:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6606,9 +6603,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:50Z",
+   "checked": "2026-11-30T06:38:33Z",
    "title": "Windy Citizen - Business Tech, Investment, and Management",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -6627,7 +6624,7 @@
   }
  },
  "winglang.io": {
-  "checked": "2026-10-30T06:27:55Z",
+  "checked": "2026-11-30T06:38:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6659,7 +6656,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:55Z",
+   "checked": "2026-11-30T06:38:37Z",
    "title": "Wing Programming Language for the Cloud",
    "generator": null,
    "feeds": [],
@@ -6669,7 +6666,7 @@
   }
  },
  "winnielim.org": {
-  "checked": "2026-10-30T06:27:58Z",
+  "checked": "2026-11-30T06:38:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6692,9 +6689,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:27:58Z",
+   "checked": "2026-11-30T06:38:40Z",
    "title": "Winnie Lim",
-   "generator": "WordPress 6.9.10",
+   "generator": "WordPress 6.9.12",
    "feeds": [
     {
      "type": "rss",
@@ -6715,7 +6712,7 @@
   }
  },
  "winnipegfreepress.com": {
-  "checked": "2026-10-30T06:28:06Z",
+  "checked": "2026-11-30T06:38:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6737,9 +6734,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:06Z",
+   "checked": "2026-11-30T06:38:48Z",
    "title": "Winnipeg Free Press – Breaking News, Sports, Manitoba, Canada",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -6760,7 +6757,7 @@
   }
  },
  "winsupersite.com": {
-  "checked": "2026-10-30T06:28:09Z",
+  "checked": "2026-11-30T06:38:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6786,7 +6783,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:09Z",
+   "checked": "2026-11-30T06:38:51Z",
    "title": "ITPro Today, Network Computing, IoT World Today combine with TechTarget | TechTarget",
    "generator": null,
    "feeds": [
@@ -6865,7 +6862,7 @@
   }
  },
  "wiremock.org": {
-  "checked": "2026-10-30T06:28:15Z",
+  "checked": "2026-11-30T06:38:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6877,14 +6874,14 @@
     "3.170.103.114"
    ],
    "aaaa": [
-    "2600:9000:210b:1a00:19:1e39:9e00:93a1",
-    "2600:9000:210b:2200:19:1e39:9e00:93a1",
-    "2600:9000:210b:3200:19:1e39:9e00:93a1",
-    "2600:9000:210b:7a00:19:1e39:9e00:93a1",
-    "2600:9000:210b:9c00:19:1e39:9e00:93a1",
-    "2600:9000:210b:ac00:19:1e39:9e00:93a1",
-    "2600:9000:210b:ec00:19:1e39:9e00:93a1",
-    "2600:9000:210b:f800:19:1e39:9e00:93a1"
+    "2600:9000:287c:800:19:1e39:9e00:93a1",
+    "2600:9000:287c:2a00:19:1e39:9e00:93a1",
+    "2600:9000:287c:4800:19:1e39:9e00:93a1",
+    "2600:9000:287c:5400:19:1e39:9e00:93a1",
+    "2600:9000:287c:6000:19:1e39:9e00:93a1",
+    "2600:9000:287c:9e00:19:1e39:9e00:93a1",
+    "2600:9000:287c:a400:19:1e39:9e00:93a1",
+    "2600:9000:287c:aa00:19:1e39:9e00:93a1"
    ],
    "cname": null,
    "ns": [
@@ -6901,7 +6898,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:15Z",
+   "checked": "2026-11-30T06:38:57Z",
    "title": "WireMock - flexible, open source API mocking | WireMock",
    "generator": null,
    "feeds": [
@@ -6917,7 +6914,7 @@
   }
  },
  "wisconsinkubb.com": {
-  "checked": "2026-10-30T06:28:18Z",
+  "checked": "2026-11-30T06:39:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6943,7 +6940,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:18Z",
+   "checked": "2026-11-30T06:39:00Z",
    "title": "NAGA303 – Situs Slot Judi Online Asia, Login & Link Alternatif",
    "generator": null,
    "feeds": [],
@@ -6953,7 +6950,7 @@
   }
  },
  "withings.com": {
-  "checked": "2026-10-30T06:28:20Z",
+  "checked": "2026-11-30T06:39:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6979,7 +6976,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:20Z",
+   "checked": "2026-11-30T06:39:03Z",
    "title": "Smart devices to improve your health | Withings",
    "generator": null,
    "feeds": [],
@@ -7052,7 +7049,7 @@
   }
  },
  "wittwincities.com": {
-  "checked": "2026-10-30T06:28:26Z",
+  "checked": "2026-11-30T06:39:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7075,7 +7072,7 @@
    "error": "connection refused"
   },
   "home": {
-   "checked": "2026-10-30T06:28:26Z",
+   "checked": "2026-11-30T06:39:08Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7086,7 +7083,7 @@
   }
  },
  "wizardzines.com": {
-  "checked": "2026-10-30T06:28:31Z",
+  "checked": "2026-11-30T06:39:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7110,7 +7107,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:31Z",
+   "checked": "2026-11-30T06:39:14Z",
    "title": "wizard zines",
    "generator": "Hugo 0.145.0",
    "feeds": [
@@ -7129,7 +7126,7 @@
   }
  },
  "wjh.harvard.edu": {
-  "checked": "2026-10-30T06:28:34Z",
+  "checked": "2026-11-30T06:39:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7154,7 +7151,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:28:34Z",
+   "checked": "2026-11-30T06:39:17Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7202,7 +7199,7 @@
   }
  },
  "wolfoliver.medium.com": {
-  "checked": "2026-10-30T06:28:34Z",
+  "checked": "2026-11-30T06:39:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7225,7 +7222,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:34Z",
+   "checked": "2026-11-30T06:39:17Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -7243,7 +7240,7 @@
   }
  },
  "wolfram.com": {
-  "checked": "2026-10-30T06:28:40Z",
+  "checked": "2026-11-30T06:39:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7265,7 +7262,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:40Z",
+   "checked": "2026-11-30T06:39:25Z",
    "title": "Wolfram: Delivering the Computational Future",
    "generator": null,
    "feeds": [],
@@ -7275,7 +7272,7 @@
   }
  },
  "wolfstreet.com": {
-  "checked": "2026-10-30T06:28:42Z",
+  "checked": "2026-11-30T06:39:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7301,7 +7298,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:42Z",
+   "checked": "2026-11-30T06:39:27Z",
    "title": "Wolf Street | The stories behind business, finance, and money",
    "generator": null,
    "feeds": [
@@ -7322,7 +7319,7 @@
   }
  },
  "wongmjane.com": {
-  "checked": "2026-10-30T06:28:46Z",
+  "checked": "2026-11-30T06:39:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7348,7 +7345,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:46Z",
+   "checked": "2026-11-30T06:39:30Z",
    "title": "Jane Manchun Wong",
    "generator": null,
    "feeds": [
@@ -7367,23 +7364,23 @@
   }
  },
  "woodandfaulk.com": {
-  "checked": "2026-10-30T06:28:50Z",
+  "checked": "2026-11-30T06:39:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "44.208.83.180",
-    "54.84.240.235"
+    "52.44.244.98",
+    "54.165.131.183"
    ],
    "aaaa": [
-    "2600:1f18:4ae:c607:5974:bfa8:d54b:7fe5",
-    "2600:1f18:4ae:c608:1ae1:9fc3:6ee2:84dd"
+    "2600:1f18:4ae:c607:d1d9:565f:b122:bfdb",
+    "2600:1f18:4ae:c608:83f8:2f9c:4a61:7b6a"
    ],
    "cname": null,
    "ns": [
-    "expired1.namebrightdns.com",
-    "expired2.namebrightdns.com"
+    "ns1.namebrightdns.com",
+    "ns2.namebrightdns.com"
    ],
    "mx": true
   },
@@ -7391,17 +7388,17 @@
    "reachable": false,
    "redirects_http": false,
    "status": null,
-   "error": "tls: UNEXPECTED_EOF_WHILE_READING"
+   "error": "network: No route to host"
   },
   "home": {
-   "checked": "2026-10-30T06:28:50Z",
+   "checked": "2026-11-30T06:39:33Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "tls: UNEXPECTED_EOF_WHILE_READING"
+   "error": "network: No route to host"
   }
  },
  "woothemes.com": {
@@ -7455,7 +7452,7 @@
   }
  },
  "wordius.com": {
-  "checked": "2026-10-30T06:28:51Z",
+  "checked": "2026-11-30T06:40:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7479,7 +7476,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:51Z",
+   "checked": "2026-11-30T06:40:05Z",
    "title": "Wordius",
    "generator": null,
    "feeds": [
@@ -7498,7 +7495,7 @@
   }
  },
  "wordpress.com": {
-  "checked": "2026-10-30T06:28:55Z",
+  "checked": "2026-11-30T06:40:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7523,9 +7520,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:55Z",
+   "checked": "2026-11-30T06:40:09Z",
    "title": "WordPress.com: Everything You Need to Build Your Website",
-   "generator": "WordPress.com",
+   "generator": null,
    "feeds": [
     {
      "type": "rss",
@@ -7606,7 +7603,7 @@
   }
  },
  "wordpress.tv": {
-  "checked": "2026-10-30T06:28:58Z",
+  "checked": "2026-11-30T06:40:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7630,7 +7627,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:28:58Z",
+   "checked": "2026-11-30T06:40:12Z",
    "title": "WordPress.tv – WordPress-related videos curated and moderated by the WordPress.org community",
    "generator": "WordPress.com",
    "feeds": [
@@ -7651,7 +7648,7 @@
   }
  },
  "words.zip": {
-  "checked": "2026-10-30T06:29:00Z",
+  "checked": "2026-11-30T06:40:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7675,7 +7672,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:00Z",
+   "checked": "2026-11-30T06:40:14Z",
    "title": "WORDS.ZIP - Infinite Collaborative Word Search Game Online",
    "generator": null,
    "feeds": [],
@@ -7685,7 +7682,7 @@
   }
  },
  "wordwarriors.wayne.edu": {
-  "checked": "2026-10-30T06:29:03Z",
+  "checked": "2026-11-30T06:40:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7706,7 +7703,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:03Z",
+   "checked": "2026-11-30T06:40:17Z",
    "title": "Word Warriors - Wayne State University",
    "generator": null,
    "feeds": [],
@@ -7751,7 +7748,7 @@
   }
  },
  "work.thaslwanter.at": {
-  "checked": "2026-10-30T06:29:07Z",
+  "checked": "2026-11-30T06:40:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7770,7 +7767,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:07Z",
+   "checked": "2026-11-30T06:40:20Z",
    "title": "Haslwanter: Homepage",
    "generator": null,
    "feeds": [],
@@ -7780,13 +7777,13 @@
   }
  },
  "workaguide.com": {
-  "checked": "2026-10-30T06:29:09Z",
+  "checked": "2026-11-30T06:40:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "185.53.179.128"
+    "185.53.179.149"
    ],
    "aaaa": [],
    "cname": null,
@@ -7802,7 +7799,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:09Z",
+   "checked": "2026-11-30T06:40:22Z",
    "title": "workaguide.com",
    "generator": null,
    "feeds": [],
@@ -7812,7 +7809,7 @@
   }
  },
  "workato.com": {
-  "checked": "2026-10-30T06:29:11Z",
+  "checked": "2026-11-30T06:40:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7839,7 +7836,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:11Z",
+   "checked": "2026-11-30T06:40:24Z",
    "title": "Govern & Scale Enterprise AI on the #1 iPaaS | Workato",
    "generator": null,
    "feeds": [],
@@ -7849,7 +7846,7 @@
   }
  },
  "workflow.directory": {
-  "checked": "2026-10-30T06:29:14Z",
+  "checked": "2026-11-30T06:40:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7875,9 +7872,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:14Z",
+   "checked": "2026-11-30T06:40:27Z",
    "title": "workflow directory – Technology matters",
-   "generator": "WordPress 5.3.27",
+   "generator": "WordPress 5.3.28",
    "feeds": [
     {
      "type": "rss",
@@ -7896,7 +7893,7 @@
   }
  },
  "workingtheorys.com": {
-  "checked": "2026-10-30T06:29:16Z",
+  "checked": "2026-11-30T06:40:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7919,7 +7916,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:16Z",
+   "checked": "2026-11-30T06:40:28Z",
    "title": "Working Theorys | Anu | Substack",
    "generator": null,
    "feeds": [
@@ -7935,7 +7932,7 @@
   }
  },
  "workingwithmediawiki.com": {
-  "checked": "2026-10-30T06:29:20Z",
+  "checked": "2026-11-30T06:40:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7959,7 +7956,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:20Z",
+   "checked": "2026-11-30T06:40:32Z",
    "title": "Working with MediaWiki",
    "generator": null,
    "feeds": [],
@@ -7969,7 +7966,7 @@
   }
  },
  "worksonmymachine.substack.com": {
-  "checked": "2026-10-30T06:29:22Z",
+  "checked": "2026-11-30T06:40:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7992,7 +7989,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:22Z",
+   "checked": "2026-11-30T06:40:33Z",
    "title": "Works on My Machine | Scott Werner | Substack",
    "generator": null,
    "feeds": [
@@ -8060,7 +8057,7 @@
   }
  },
  "world.std.com": {
-  "checked": "2026-10-30T06:29:24Z",
+  "checked": "2026-11-30T06:40:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8079,7 +8076,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:24Z",
+   "checked": "2026-11-30T06:40:36Z",
    "title": "The World | d01",
    "generator": "Drupal 7 (http://drupal.org)",
    "feeds": [],
@@ -8089,7 +8086,7 @@
   }
  },
  "worldcat.org": {
-  "checked": "2026-10-30T06:29:26Z",
+  "checked": "2026-11-30T06:40:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8112,7 +8109,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:26Z",
+   "checked": "2026-11-30T06:40:39Z",
    "title": "WorldCat.org",
    "generator": null,
    "feeds": [],
@@ -8122,7 +8119,7 @@
   }
  },
  "worldemojiday.com": {
-  "checked": "2026-10-30T06:29:29Z",
+  "checked": "2026-11-30T06:40:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8147,7 +8144,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:29Z",
+   "checked": "2026-11-30T06:40:41Z",
    "title": "📅 World Emoji Day — July 17, 2027",
    "generator": null,
    "feeds": [
@@ -8163,7 +8160,7 @@
   }
  },
  "worldindots.com": {
-  "checked": "2026-10-30T06:29:32Z",
+  "checked": "2026-11-30T06:40:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8188,7 +8185,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:32Z",
+   "checked": "2026-11-30T06:40:44Z",
    "title": "World in Dots | Dotted Maps Generator",
    "generator": null,
    "feeds": [],
@@ -8198,7 +8195,7 @@
   }
  },
  "worldipv6launch.org": {
-  "checked": "2026-10-30T06:29:35Z",
+  "checked": "2026-11-30T06:40:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8224,9 +8221,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:35Z",
+   "checked": "2026-11-30T06:40:47Z",
    "title": "World IPv6 Launch",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -8245,7 +8242,7 @@
   }
  },
  "worldlabs.ai": {
-  "checked": "2026-10-30T06:29:38Z",
+  "checked": "2026-11-30T06:40:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8269,7 +8266,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:29:38Z",
+   "checked": "2026-11-30T06:40:50Z",
    "title": "World Labs",
    "generator": null,
    "feeds": [],
@@ -8279,7 +8276,7 @@
   }
  },
  "worldofends.com": {
-  "checked": "2026-10-30T06:29:41Z",
+  "checked": "2026-11-30T06:40:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8302,7 +8299,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-30T06:29:41Z",
+   "checked": "2026-11-30T06:40:52Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -8313,7 +8310,7 @@
   }
  },
  "worldsensorium.com": {
-  "checked": "2026-10-30T06:30:12Z",
+  "checked": "2026-11-30T06:41:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8336,9 +8333,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:12Z",
+   "checked": "2026-11-30T06:41:24Z",
    "title": "World Sensorium / Conservancy",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -8346,7 +8343,7 @@
   }
  },
  "worldsradio.com": {
-  "checked": "2026-10-30T06:30:15Z",
+  "checked": "2026-11-30T06:41:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8372,7 +8369,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:15Z",
+   "checked": "2026-11-30T06:41:27Z",
    "title": "World Radio Map - Listen to Live Radio Stations Around the World | World's Radio",
    "generator": null,
    "feeds": [],
@@ -8382,7 +8379,7 @@
   }
  },
  "worldwideweb.cern.ch": {
-  "checked": "2026-10-30T06:30:18Z",
+  "checked": "2026-11-30T06:41:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8407,7 +8404,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:18Z",
+   "checked": "2026-11-30T06:41:29Z",
    "title": "CERN 2019 WorldWideWeb Rebuild",
    "generator": null,
    "feeds": [],
@@ -8417,7 +8414,7 @@
   }
  },
  "wornandwound.com": {
-  "checked": "2026-10-30T06:30:22Z",
+  "checked": "2026-11-30T06:41:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8443,7 +8440,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:22Z",
+   "checked": "2026-11-30T06:41:33Z",
    "title": "Worn & Wound - Watch Reviews, News, and Guides",
    "generator": null,
    "feeds": [],
@@ -8507,7 +8504,7 @@
   }
  },
  "worthe-it.co.za": {
-  "checked": "2026-10-30T06:30:25Z",
+  "checked": "2026-11-30T06:41:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8529,7 +8526,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:25Z",
+   "checked": "2026-11-30T06:41:36Z",
    "title": "Curly Tail, Curly Braces",
    "generator": null,
    "feeds": [
@@ -8550,7 +8547,7 @@
   }
  },
  "wppmedia.com": {
-  "checked": "2026-10-30T06:30:29Z",
+  "checked": "2026-11-30T06:41:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8577,7 +8574,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:29Z",
+   "checked": "2026-11-30T06:41:40Z",
    "title": "Intelligent growth for the AI era. We are WPP Media",
    "generator": null,
    "feeds": [],
@@ -8587,7 +8584,7 @@
   }
  },
  "wprssaggregator.com": {
-  "checked": "2026-10-30T06:30:30Z",
+  "checked": "2026-11-30T06:41:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8615,9 +8612,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:30Z",
-   "title": "WP RSS Aggregator - A Comprehensive RSS Import Solution for WordPress",
-   "generator": "Easy Digital Downloads v3.7.2",
+   "checked": "2026-11-30T06:41:42Z",
+   "title": "WP RSS Aggregator: RSS Import Plugin for WordPress",
+   "generator": "Easy Digital Downloads v3.7.3",
    "feeds": [
     {
      "type": "rss",
@@ -8636,7 +8633,7 @@
   }
  },
  "wpshower.com": {
-  "checked": "2026-10-30T06:30:33Z",
+  "checked": "2026-11-30T06:41:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8660,7 +8657,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:33Z",
+   "checked": "2026-11-30T06:41:44Z",
    "title": "The Best WordPress Web Hosting Services for 2025 ⋆ Wpshower",
    "generator": "Site Kit by Google 1.188.0",
    "feeds": [],
@@ -8670,18 +8667,20 @@
   }
  },
  "wpzoom.com": {
-  "checked": "2026-10-30T06:30:38Z",
+  "checked": "2026-11-30T06:41:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "172.66.40.89",
-    "172.66.43.167"
+    "104.26.2.223",
+    "104.26.3.223",
+    "172.67.70.188"
    ],
    "aaaa": [
-    "2606:4700:3108::ac42:2859",
-    "2606:4700:3108::ac42:2ba7"
+    "2606:4700:20::681a:2df",
+    "2606:4700:20::681a:3df",
+    "2606:4700:20::ac43:46bc"
    ],
    "cname": null,
    "ns": [
@@ -8696,9 +8695,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:38Z",
+   "checked": "2026-11-30T06:41:49Z",
    "title": "High-Quality WordPress Themes and Plugins - WPZOOM",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -8712,20 +8711,18 @@
   }
  },
  "wrapbootstrap.com": {
-  "checked": "2026-10-30T06:30:41Z",
+  "checked": "2026-11-30T06:41:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.26.0.31",
-    "104.26.1.31",
-    "172.67.75.107"
+    "104.21.44.203",
+    "172.67.203.173"
    ],
    "aaaa": [
-    "2606:4700:20::681a:1f",
-    "2606:4700:20::681a:11f",
-    "2606:4700:20::ac43:4b6b"
+    "2606:4700:3033::ac43:cbad",
+    "2606:4700:3034::6815:2ccb"
    ],
    "cname": null,
    "ns": [
@@ -8740,7 +8737,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:41Z",
+   "checked": "2026-11-30T06:41:51Z",
    "title": "Wrapmarket: Starting points for real projects",
    "generator": null,
    "feeds": [],
@@ -8750,7 +8747,7 @@
   }
  },
  "wren.io": {
-  "checked": "2026-10-30T06:30:43Z",
+  "checked": "2026-11-30T06:41:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8775,7 +8772,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:43Z",
+   "checked": "2026-11-30T06:41:54Z",
    "title": "– Wren",
    "generator": null,
    "feeds": [],
@@ -8785,7 +8782,7 @@
   }
  },
  "write-it-down.com": {
-  "checked": "2026-10-30T06:30:46Z",
+  "checked": "2026-11-30T06:41:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8807,7 +8804,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:46Z",
+   "checked": "2026-11-30T06:41:57Z",
    "title": "Personal Finance Tracker | Write It Down",
    "generator": null,
    "feeds": [],
@@ -8817,7 +8814,7 @@
   }
  },
  "writeincolor.com": {
-  "checked": "2026-10-30T06:30:49Z",
+  "checked": "2026-11-30T06:41:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8840,7 +8837,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:49Z",
+   "checked": "2026-11-30T06:41:59Z",
    "title": "Melody Godfred: Author, Poet, Speaker",
    "generator": null,
    "feeds": [
@@ -8856,7 +8853,7 @@
   }
  },
  "writelatex.com": {
-  "checked": "2026-10-30T06:30:53Z",
+  "checked": "2026-11-30T06:42:04Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8882,7 +8879,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:53Z",
+   "checked": "2026-11-30T06:42:04Z",
    "title": "Overleaf, Online LaTeX Editor",
    "generator": null,
    "feeds": [],
@@ -8892,7 +8889,7 @@
   }
  },
  "writeordie.com": {
-  "checked": "2026-10-30T06:30:55Z",
+  "checked": "2026-11-30T06:42:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8916,7 +8913,7 @@
    "error": "tls: unable to get local issuer certificate"
   },
   "home": {
-   "checked": "2026-10-30T06:30:55Z",
+   "checked": "2026-11-30T06:42:05Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -8927,7 +8924,7 @@
   }
  },
  "writeout.ai": {
-  "checked": "2026-10-30T06:30:59Z",
+  "checked": "2026-11-30T06:42:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8953,7 +8950,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:30:59Z",
+   "checked": "2026-11-30T06:42:07Z",
    "title": "writeout.ai – Transcribe and translate any audio file",
    "generator": null,
    "feeds": [],
@@ -8963,7 +8960,7 @@
   }
  },
  "writesonic.com": {
-  "checked": "2026-10-30T06:31:02Z",
+  "checked": "2026-11-30T06:42:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8991,8 +8988,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:31:02Z",
-   "title": "Writesonic | The AI Search Growth Engine. Win Customers.",
+   "checked": "2026-11-30T06:42:10Z",
+   "title": "Writesonic: AI Search Visibility Platform for GEO & AEO",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -9001,7 +8998,7 @@
   }
  },
  "writewithharper.com": {
-  "checked": "2026-10-30T06:31:04Z",
+  "checked": "2026-11-30T06:42:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9027,8 +9024,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:31:04Z",
-   "title": "Harper | Privacy-First Offline Grammar Checker for Developers & Writers",
+   "checked": "2026-11-30T06:42:12Z",
+   "title": "Free Grammar & Spell Checker — Private, No AI",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -9037,16 +9034,16 @@
   }
  },
  "writing.wisc.edu": {
-  "checked": "2026-10-30T06:31:07Z",
+  "checked": "2026-11-30T06:42:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "18.154.185.33",
-    "18.154.185.82",
-    "18.154.185.86",
-    "18.154.185.110"
+    "3.171.22.29",
+    "3.171.22.64",
+    "3.171.22.71",
+    "3.171.22.72"
    ],
    "aaaa": [],
    "cname": null,
@@ -9064,9 +9061,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:31:07Z",
+   "checked": "2026-11-30T06:42:15Z",
    "title": "The Writing Center – University of Wisconsin–Madison – UW–Madison",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -9185,7 +9182,7 @@
   }
  },
  "wtcs.org": {
-  "checked": "2026-10-30T06:31:11Z",
+  "checked": "2026-11-30T06:42:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9208,7 +9205,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:31:11Z",
+   "checked": "2026-11-30T06:42:17Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9219,7 +9216,7 @@
   }
  },
  "wtip.org": {
-  "checked": "2026-10-30T06:31:11Z",
+  "checked": "2026-11-30T06:42:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9241,7 +9238,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:31:11Z",
+   "checked": "2026-11-30T06:42:18Z",
    "title": "Home | WTIP",
    "generator": null,
    "feeds": [],
@@ -9251,7 +9248,7 @@
   }
  },
  "wunder.schoenaberselten.com": {
-  "checked": "2026-10-30T06:31:18Z",
+  "checked": "2026-11-30T06:42:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9270,9 +9267,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:31:18Z",
+   "checked": "2026-11-30T06:42:25Z",
    "title": "wunderschoen aber selten – very much alive. tales of time, tenderness, and trees",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -9291,7 +9288,7 @@
   }
  },
  "wuphf.team": {
-  "checked": "2026-10-30T06:31:22Z",
+  "checked": "2026-11-30T06:42:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9321,7 +9318,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:31:22Z",
+   "checked": "2026-11-30T06:42:29Z",
    "title": "WUPHF is now gawkbot",
    "generator": null,
    "feeds": [],
@@ -9331,7 +9328,7 @@
   }
  },
  "ww2.mwusers.com": {
-  "checked": "2026-10-30T06:31:25Z",
+  "checked": "2026-11-30T06:42:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9348,21 +9345,21 @@
    "reachable": false,
    "redirects_http": false,
    "status": null,
-   "error": "timeout"
+   "error": "tls: Hostname mismatch, certificate is not valid for 'ww2.mwusers.com'"
   },
   "home": {
-   "checked": "2026-10-30T06:31:25Z",
+   "checked": "2026-11-30T06:42:31Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "timeout"
+   "error": "tls: Hostname mismatch, certificate is not valid for 'ww2.mwusers.com'"
   }
  },
  "ww35.appletvsource.com": {
-  "checked": "2026-10-30T06:31:56Z",
+  "checked": "2026-11-30T06:42:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9381,7 +9378,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:31:56Z",
+   "checked": "2026-11-30T06:42:49Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9392,7 +9389,7 @@
   }
  },
  "wwd.com": {
-  "checked": "2026-10-30T06:31:56Z",
+  "checked": "2026-11-30T06:42:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9416,7 +9413,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:31:56Z",
+   "checked": "2026-11-30T06:42:49Z",
    "title": "WWD – Women's Wear Daily brings you breaking news about the fashion industry, designers, celebrity trend setters, and extensive coverage of fashion week.",
    "generator": null,
    "feeds": [],
@@ -9426,16 +9423,16 @@
   }
  },
  "www-collectifencore-com.translate.goog": {
-  "checked": "2026-10-30T06:32:00Z",
+  "checked": "2026-11-30T06:42:53Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.214.193"
+    "142.251.41.129"
    ],
    "aaaa": [
-    "2607:f8b0:4009:81f::2001"
+    "2607:f8b0:4009:812::2001"
    ],
    "cname": null,
    "ns": [],
@@ -9447,7 +9444,7 @@
    "status": 400
   },
   "home": {
-   "checked": "2026-10-30T06:32:00Z",
+   "checked": "2026-11-30T06:42:53Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9458,7 +9455,7 @@
   }
  },
  "www-users.cs.umn.edu": {
-  "checked": "2026-10-30T06:32:02Z",
+  "checked": "2026-11-30T06:42:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9477,7 +9474,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:32:02Z",
+   "checked": "2026-11-30T06:42:54Z",
    "title": "College of Science and Engineering",
    "generator": null,
    "feeds": [],
@@ -9487,7 +9484,7 @@
   }
  },
  "www16.co.hennepin.mn.us": {
-  "checked": "2026-10-30T06:32:03Z",
+  "checked": "2026-11-30T06:42:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9506,7 +9503,7 @@
    "status": 404
   },
   "home": {
-   "checked": "2026-10-30T06:32:03Z",
+   "checked": "2026-11-30T06:42:56Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9517,7 +9514,7 @@
   }
  },
  "www2.dmst.aueb.gr": {
-  "checked": "2026-10-30T06:32:14Z",
+  "checked": "2026-11-30T06:43:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9533,20 +9530,21 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-10-30T06:32:14Z",
+   "checked": "2026-11-30T06:43:06Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   }
  },
  "www2.macleans.ca": {
-  "checked": "2026-10-30T06:32:19Z",
+  "checked": "2026-11-30T06:43:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9566,7 +9564,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-30T06:32:19Z",
+   "checked": "2026-11-30T06:43:11Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9577,7 +9575,7 @@
   }
  },
  "www2.math.ou.edu": {
-  "checked": "2026-10-30T06:32:50Z",
+  "checked": "2026-11-30T06:43:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9597,7 +9595,7 @@
    "error": "connection refused"
   },
   "home": {
-   "checked": "2026-10-30T06:32:50Z",
+   "checked": "2026-11-30T06:43:42Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9608,7 +9606,7 @@
   }
  },
  "www4.uwm.edu": {
-  "checked": "2026-10-30T06:32:51Z",
+  "checked": "2026-11-30T06:43:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9627,7 +9625,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-10-30T06:32:51Z",
+   "checked": "2026-11-30T06:43:43Z",
    "title": null,
    "generator": null,
    "feeds": [],
