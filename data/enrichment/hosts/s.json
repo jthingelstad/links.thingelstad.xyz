@@ -3312,20 +3312,20 @@
   }
  },
  "scripting.com": {
-  "checked": "2026-10-31T05:33:27Z",
+  "checked": "2026-12-01T06:34:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "16.15.160.228",
-    "16.15.161.254",
-    "16.15.165.64",
-    "16.15.236.206",
-    "16.182.96.181",
-    "52.216.60.157",
-    "54.231.165.189",
-    "54.231.169.213"
+    "16.15.173.226",
+    "16.15.183.90",
+    "16.15.213.48",
+    "16.15.213.185",
+    "16.15.238.43",
+    "16.182.104.117",
+    "52.216.43.5",
+    "52.217.67.35"
    ],
    "aaaa": [],
    "cname": null,
@@ -3344,7 +3344,7 @@
    "error": "connection reset"
   },
   "home": {
-   "checked": "2026-10-31T05:33:27Z",
+   "checked": "2026-12-01T06:34:30Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -6030,7 +6030,7 @@
   }
  },
  "seths.blog": {
-  "checked": "2026-10-31T05:30:28Z",
+  "checked": "2026-12-01T06:31:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6054,7 +6054,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:30:28Z",
+   "checked": "2026-12-01T06:31:42Z",
    "title": "Seth's Blog",
    "generator": null,
    "feeds": [],
@@ -9589,7 +9589,7 @@
   }
  },
  "simonwillison.net": {
-  "checked": "2026-10-31T05:30:22Z",
+  "checked": "2026-12-01T06:31:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9615,7 +9615,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:30:22Z",
+   "checked": "2026-12-01T06:31:36Z",
    "title": "Simon Willison’s Weblog",
    "generator": null,
    "feeds": [
@@ -10803,7 +10803,7 @@
   }
  },
  "sixcolors.com": {
-  "checked": "2026-10-31T05:31:04Z",
+  "checked": "2026-12-01T06:32:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10829,7 +10829,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:31:04Z",
+   "checked": "2026-12-01T06:32:11Z",
    "title": "Six Colors – Apple, technology, and other stuff",
    "generator": null,
    "feeds": [
@@ -11531,7 +11531,7 @@
   }
  },
  "slate.com": {
-  "checked": "2026-10-31T05:33:23Z",
+  "checked": "2026-12-01T06:34:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -11558,7 +11558,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:33:23Z",
+   "checked": "2026-12-01T06:34:26Z",
    "title": "Slate Magazine - Politics, Business, Technology, and the Arts",
    "generator": null,
    "feeds": [],
@@ -18101,7 +18101,7 @@
   }
  },
  "startribune.com": {
-  "checked": "2026-10-30T06:38:13Z",
+  "checked": "2026-12-01T06:31:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -18125,7 +18125,7 @@
    "status": 429
   },
   "home": {
-   "checked": "2026-10-30T06:38:13Z",
+   "checked": "2026-12-01T06:31:16Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -20470,7 +20470,7 @@
   }
  },
  "stratechery.com": {
-  "checked": "2026-10-31T05:30:24Z",
+  "checked": "2026-12-01T06:31:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -20482,9 +20482,9 @@
    "aaaa": [],
    "cname": null,
    "ns": [
-    "a.dns.gandi.net",
-    "b.dns.gandi.net",
-    "c.dns.gandi.net"
+    "ns-10-c.gandi.net",
+    "ns-15-a.gandi.net",
+    "ns-78-b.gandi.net"
    ],
    "mx": true
   },
@@ -20494,9 +20494,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:30:24Z",
+   "checked": "2026-12-01T06:31:40Z",
    "title": "Stratechery by Ben Thompson – On the business, strategy, and impact of technology.",
-   "generator": "Site Kit by Google 1.190.0",
+   "generator": "Site Kit by Google 1.192.0",
    "feeds": [],
    "hcard": false,
    "rel_me": [],

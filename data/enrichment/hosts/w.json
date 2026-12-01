@@ -903,16 +903,14 @@
   }
  },
  "washingtonpost.com": {
-  "checked": "2026-10-31T05:31:34Z",
+  "checked": "2026-12-01T06:32:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "13.32.164.9",
-    "13.32.164.18",
-    "13.32.164.28",
-    "13.32.164.111"
+    "23.33.29.140",
+    "23.33.29.149"
    ],
    "aaaa": [],
    "cname": null,
@@ -935,7 +933,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-31T05:31:34Z",
+   "checked": "2026-12-01T06:32:40Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -6799,7 +6797,7 @@
   }
  },
  "wired.com": {
-  "checked": "2026-10-30T06:38:24Z",
+  "checked": "2026-12-01T06:31:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6827,7 +6825,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:38:24Z",
+   "checked": "2026-12-01T06:31:27Z",
    "title": "WIRED - The Latest in Technology, Science, Culture and Business | WIRED",
    "generator": null,
    "feeds": [
@@ -6986,7 +6984,7 @@
   }
  },
  "withoutbullshit.com": {
-  "checked": "2026-10-31T05:32:23Z",
+  "checked": "2026-12-01T06:33:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7009,7 +7007,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:32:23Z",
+   "checked": "2026-12-01T06:33:28Z",
    "title": "Home - Josh Bernoff",
    "generator": null,
    "feeds": [

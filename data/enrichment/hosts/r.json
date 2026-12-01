@@ -1969,18 +1969,18 @@
   }
  },
  "readwrite.com": {
-  "checked": "2026-10-31T05:30:30Z",
+  "checked": "2026-12-01T06:31:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.20.19.73",
-    "172.66.154.141"
+    "104.21.83.80",
+    "172.67.217.156"
    ],
    "aaaa": [
-    "2606:4700:10::6814:1349",
-    "2606:4700:10::ac42:9a8d"
+    "2606:4700:3031::6815:5350",
+    "2606:4700:3037::ac43:d99c"
    ],
    "cname": null,
    "ns": [
@@ -1995,9 +1995,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:30:30Z",
+   "checked": "2026-12-01T06:31:44Z",
    "title": "ReadWrite - iGaming News, Reviews & Strategy Guides",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",

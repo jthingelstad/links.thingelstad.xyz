@@ -8944,7 +8944,7 @@
   }
  },
  "anthropic.com": {
-  "checked": "2026-10-31T05:32:29Z",
+  "checked": "2026-12-01T06:33:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8968,7 +8968,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:32:29Z",
+   "checked": "2026-12-01T06:33:34Z",
    "title": "Home \\ Anthropic",
    "generator": null,
    "feeds": [],
@@ -10061,7 +10061,7 @@
   }
  },
  "apple.com": {
-  "checked": "2026-10-31T05:32:10Z",
+  "checked": "2026-12-01T06:33:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10087,7 +10087,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:32:10Z",
+   "checked": "2026-12-01T06:33:16Z",
    "title": "Apple",
    "generator": null,
    "feeds": [],
@@ -12006,14 +12006,14 @@
   }
  },
  "arstechnica.com": {
-  "checked": "2026-10-30T06:37:53Z",
+  "checked": "2026-12-01T06:30:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "3.13.112.100",
-    "18.119.211.17"
+    "3.13.254.3",
+    "3.135.132.229"
    ],
    "aaaa": [],
    "cname": null,
@@ -12031,7 +12031,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:37:53Z",
+   "checked": "2026-12-01T06:30:56Z",
    "title": "Ars Technica - Serving the Technologist since 1998. News, reviews, and analysis.",
    "generator": null,
    "feeds": [],
@@ -14638,7 +14638,7 @@
   }
  },
  "avc.com": {
-  "checked": "2026-10-31T05:31:08Z",
+  "checked": "2026-12-01T06:32:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -14666,7 +14666,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:31:08Z",
+   "checked": "2026-12-01T06:32:15Z",
    "title": "AVC - Musings of a VC in NYC",
    "generator": "WordPress 7.1.3",
    "feeds": [
@@ -14959,26 +14959,26 @@
   }
  },
  "aws.amazon.com": {
-  "checked": "2026-10-30T06:38:10Z",
+  "checked": "2026-12-01T06:31:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "18.160.102.66",
-    "18.160.102.71",
-    "18.160.102.90",
-    "18.160.102.95"
+    "13.249.141.2",
+    "13.249.141.17",
+    "13.249.141.42",
+    "13.249.141.115"
    ],
    "aaaa": [
-    "2600:9000:254b:400:1c:a813:8500:93a1",
-    "2600:9000:254b:800:1c:a813:8500:93a1",
-    "2600:9000:254b:c00:1c:a813:8500:93a1",
-    "2600:9000:254b:7c00:1c:a813:8500:93a1",
-    "2600:9000:254b:7e00:1c:a813:8500:93a1",
-    "2600:9000:254b:a800:1c:a813:8500:93a1",
-    "2600:9000:254b:c800:1c:a813:8500:93a1",
-    "2600:9000:254b:fa00:1c:a813:8500:93a1"
+    "2600:9000:212f:1c00:1c:a813:8500:93a1",
+    "2600:9000:212f:3c00:1c:a813:8500:93a1",
+    "2600:9000:212f:6000:1c:a813:8500:93a1",
+    "2600:9000:212f:9800:1c:a813:8500:93a1",
+    "2600:9000:212f:a800:1c:a813:8500:93a1",
+    "2600:9000:212f:be00:1c:a813:8500:93a1",
+    "2600:9000:212f:e400:1c:a813:8500:93a1",
+    "2600:9000:212f:fa00:1c:a813:8500:93a1"
    ],
    "cname": "tp.8e49140c2-frontier.amazon.com",
    "ns": [],
@@ -14990,7 +14990,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:38:10Z",
+   "checked": "2026-12-01T06:31:13Z",
    "title": "Cloud Computing Services - Amazon Web Services (AWS)",
    "generator": null,
    "feeds": [],

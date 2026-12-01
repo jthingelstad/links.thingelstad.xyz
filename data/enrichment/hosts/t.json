@@ -1313,7 +1313,7 @@
   }
  },
  "tbray.org": {
-  "checked": "2026-10-31T05:30:36Z",
+  "checked": "2026-12-01T06:31:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1335,7 +1335,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:30:36Z",
+   "checked": "2026-12-01T06:31:50Z",
    "title": "tbray.org",
    "generator": null,
    "feeds": [],
@@ -1429,7 +1429,7 @@
   }
  },
  "tcbmag.com": {
-  "checked": "2026-10-31T05:32:44Z",
+  "checked": "2026-12-01T06:33:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1454,9 +1454,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:32:44Z",
+   "checked": "2026-12-01T06:33:48Z",
    "title": "Homepage | Twin Cities Business",
-   "generator": "WordPress 6.8.12",
+   "generator": "WordPress 6.8.13",
    "feeds": [
     {
      "type": "rss",
@@ -1987,14 +1987,14 @@
   }
  },
  "tech.mn": {
-  "checked": "2026-10-31T05:33:25Z",
+  "checked": "2026-12-01T06:34:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "54.158.97.79",
-    "100.62.190.180"
+    "3.229.65.4",
+    "184.196.40.62"
    ],
    "aaaa": [],
    "cname": "park.io",
@@ -2008,7 +2008,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'tech.mn'"
   },
   "home": {
-   "checked": "2026-10-31T05:33:25Z",
+   "checked": "2026-12-01T06:34:28Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2417,7 +2417,7 @@
   }
  },
  "techcrunch.com": {
-  "checked": "2026-10-30T06:37:55Z",
+  "checked": "2026-12-01T06:30:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2443,9 +2443,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:37:55Z",
+   "checked": "2026-12-01T06:30:59Z",
    "title": "TechCrunch | Startup and Technology News",
-   "generator": "WordPress 6.9.11",
+   "generator": "WordPress 6.9.12",
    "feeds": [
     {
      "type": "rss",
@@ -3371,14 +3371,16 @@
   }
  },
  "ted.com": {
-  "checked": "2026-10-31T05:32:33Z",
+  "checked": "2026-12-01T06:33:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "34.236.199.38",
-    "54.158.136.236"
+    "151.101.2.132",
+    "151.101.66.132",
+    "151.101.130.132",
+    "151.101.194.132"
    ],
    "aaaa": [],
    "cname": null,
@@ -3396,7 +3398,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:32:33Z",
+   "checked": "2026-12-01T06:33:38Z",
    "title": "TED: Ideas change everything",
    "generator": null,
    "feeds": [],
@@ -5598,7 +5600,7 @@
   }
  },
  "theatlantic.com": {
-  "checked": "2026-10-30T06:38:19Z",
+  "checked": "2026-12-01T06:31:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5629,7 +5631,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:38:19Z",
+   "checked": "2026-12-01T06:31:22Z",
    "title": "The Atlantic",
    "generator": null,
    "feeds": [
@@ -7407,7 +7409,7 @@
   }
  },
  "theguardian.com": {
-  "checked": "2026-10-30T06:38:15Z",
+  "checked": "2026-12-01T06:31:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7443,7 +7445,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:38:15Z",
+   "checked": "2026-12-01T06:31:18Z",
    "title": "Latest news, sport and opinion from the Guardian",
    "generator": null,
    "feeds": [],
@@ -10578,7 +10580,7 @@
   }
  },
  "thesweetsetup.com": {
-  "checked": "2026-10-31T05:31:18Z",
+  "checked": "2026-12-01T06:32:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10604,9 +10606,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:31:18Z",
+   "checked": "2026-12-01T06:32:25Z",
    "title": "Discover the best apps and workflows for your iPhone, Mac, and iPad — The Sweet Setup",
-   "generator": "WordPress 6.6.11",
+   "generator": "WordPress 6.6.12",
    "feeds": [
     {
      "type": "rss",
@@ -11066,7 +11068,7 @@
   }
  },
  "theverge.com": {
-  "checked": "2026-10-30T06:38:03Z",
+  "checked": "2026-12-01T06:31:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -11093,7 +11095,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:38:03Z",
+   "checked": "2026-12-01T06:31:06Z",
    "title": "The Verge",
    "generator": null,
    "feeds": [
@@ -13246,7 +13248,7 @@
   }
  },
  "tidbits.com": {
-  "checked": "2026-10-31T05:32:21Z",
+  "checked": "2026-12-01T06:33:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13272,7 +13274,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:32:21Z",
+   "checked": "2026-12-01T06:33:26Z",
    "title": "TidBITS - Thoughtful, detailed coverage of everything Apple for 36 years",
    "generator": null,
    "feeds": [
@@ -16870,7 +16872,7 @@
   }
  },
  "toolsandtoys.net": {
-  "checked": "2026-10-31T05:32:15Z",
+  "checked": "2026-12-01T06:33:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16896,9 +16898,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:32:15Z",
+   "checked": "2026-12-01T06:33:20Z",
    "title": "Tools and Toys — Hand-Picked for Work and Play",
-   "generator": "WordPress 6.6.10",
+   "generator": "WordPress 6.6.12",
    "feeds": [
     {
      "type": "rss",
@@ -19530,7 +19532,7 @@
   }
  },
  "tuaw.com": {
-  "checked": "2026-10-30T06:38:01Z",
+  "checked": "2026-12-01T06:31:04Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -19554,7 +19556,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:38:01Z",
+   "checked": "2026-12-01T06:31:04Z",
    "title": "TUAW: Apple News, Reviews and How-To Guides",
    "generator": null,
    "feeds": [

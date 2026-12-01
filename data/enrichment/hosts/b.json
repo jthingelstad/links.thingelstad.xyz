@@ -6245,14 +6245,14 @@
   }
  },
  "bizjournals.com": {
-  "checked": "2026-10-31T05:31:07Z",
+  "checked": "2026-12-01T06:32:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "3.222.11.79",
-    "54.226.201.195"
+    "32.200.204.170",
+    "34.235.198.12"
    ],
    "aaaa": [],
    "cname": null,
@@ -6270,7 +6270,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:31:07Z",
+   "checked": "2026-12-01T06:32:14Z",
    "title": "The Business Journals",
    "generator": null,
    "feeds": [
@@ -9045,7 +9045,7 @@
   }
  },
  "blog.cloudflare.com": {
-  "checked": "2026-10-31T05:30:46Z",
+  "checked": "2026-12-01T06:31:58Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9072,7 +9072,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:30:46Z",
+   "checked": "2026-12-01T06:31:58Z",
    "title": "Cloudflare Blog",
    "generator": null,
    "feeds": [
@@ -11816,7 +11816,7 @@
   }
  },
  "blog.google": {
-  "checked": "2026-10-31T05:32:12Z",
+  "checked": "2026-12-01T06:33:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -11848,7 +11848,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:32:12Z",
+   "checked": "2026-12-01T06:33:17Z",
    "title": "News from Google | Google Product and Technology News and Stories",
    "generator": null,
    "feeds": [],
@@ -20035,7 +20035,7 @@
   }
  },
  "bloomberg.com": {
-  "checked": "2026-10-31T05:30:51Z",
+  "checked": "2026-12-01T06:32:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -20060,16 +20060,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-10-31T05:30:51Z",
-   "title": "Bloomberg - Business News, Stock Markets, Finance, Breaking & World News",
+   "checked": "2026-12-01T06:32:03Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   },
   "rdap": {
    "domain": "bloomberg.com",
@@ -25407,7 +25408,7 @@
   }
  },
  "businessinsider.com": {
-  "checked": "2026-10-30T06:38:26Z",
+  "checked": "2026-12-01T06:31:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25440,7 +25441,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:38:26Z",
+   "checked": "2026-12-01T06:31:29Z",
    "title": "Business Insider - Latest News in Tech, Markets, Economy & Innovation",
    "generator": null,
    "feeds": [

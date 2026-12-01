@@ -779,7 +779,7 @@
   }
  },
  "economist.com": {
-  "checked": "2026-10-31T05:31:11Z",
+  "checked": "2026-12-01T06:32:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -804,7 +804,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-10-31T05:31:11Z",
+   "checked": "2026-12-01T06:32:18Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1647,7 +1647,7 @@
   }
  },
  "eff.org": {
-  "checked": "2026-10-30T06:38:07Z",
+  "checked": "2026-12-01T06:31:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1658,8 +1658,9 @@
    "aaaa": [],
    "cname": null,
    "ns": [
+    "ns1.eff.org",
     "ns2.eff.org",
-    "ns3.eff.org"
+    "ns4.eff.org"
    ],
    "mx": true
   },
@@ -1669,7 +1670,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:38:07Z",
+   "checked": "2026-12-01T06:31:10Z",
    "title": "Electronic Frontier Foundation | Defending your rights in the digital world",
    "generator": null,
    "feeds": [],
@@ -4134,16 +4135,16 @@
   }
  },
  "en.wikipedia.org": {
-  "checked": "2026-10-31T05:30:38Z",
+  "checked": "2026-12-01T06:31:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "208.80.153.224"
+    "208.80.154.224"
    ],
    "aaaa": [
-    "2620:0:860:ed1a::1"
+    "2620:0:861:ed1a::1"
    ],
    "cname": "dyna.wikimedia.org",
    "ns": [],
@@ -4155,9 +4156,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:30:38Z",
+   "checked": "2026-12-01T06:31:51Z",
    "title": "Wikipedia, the free encyclopedia",
-   "generator": "MediaWiki 1.48.0-wmf.1",
+   "generator": "MediaWiki 1.48.0-wmf.6",
    "feeds": [
     {
      "type": "atom",

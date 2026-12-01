@@ -706,7 +706,7 @@
   }
  },
  "zenhabits.net": {
-  "checked": "2026-10-31T05:32:07Z",
+  "checked": "2026-12-01T06:33:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -732,7 +732,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:32:07Z",
+   "checked": "2026-12-01T06:33:13Z",
    "title": "Welcome to Zen Habits - Zen Habits Website",
    "generator": "Hugo 0.118.2",
    "feeds": [
@@ -1331,7 +1331,7 @@
   }
  },
  "zserge.com": {
-  "checked": "2026-10-30T06:36:56Z",
+  "checked": "2026-12-01T06:30:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1361,7 +1361,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:36:56Z",
+   "checked": "2026-12-01T06:30:16Z",
    "title": "zserge's blog",
    "generator": "Hugo 0.80.0",
    "feeds": [
@@ -1381,7 +1381,7 @@
   }
  },
  "zsh.org": {
-  "checked": "2026-10-30T06:36:59Z",
+  "checked": "2026-12-01T06:30:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1405,7 +1405,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:36:59Z",
+   "checked": "2026-12-01T06:30:19Z",
    "title": "Zsh",
    "generator": null,
    "feeds": [],
@@ -1415,34 +1415,31 @@
   }
  },
  "zsolt.blog": {
-  "checked": "2026-10-30T06:37:03Z",
+  "checked": "2026-12-01T06:30:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "192.64.119.129",
-    "216.239.32.21",
-    "216.239.34.21",
-    "216.239.36.21",
-    "216.239.38.21"
+    "104.219.250.37",
+    "203.161.32.252"
    ],
    "aaaa": [],
    "cname": null,
    "ns": [
-    "dns1.registrar-servers.com",
-    "dns2.registrar-servers.com"
+    "ns1.lander.d.parity.domains",
+    "ns2.lander.d.parity.domains"
    ],
-   "mx": true
+   "mx": false
   },
   "https": {
    "reachable": false,
-   "redirects_http": true,
+   "redirects_http": false,
    "status": null,
    "error": "tls: UNEXPECTED_EOF_WHILE_READING"
   },
   "home": {
-   "checked": "2026-10-30T06:37:03Z",
+   "checked": "2026-12-01T06:30:21Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1453,7 +1450,7 @@
   }
  },
  "zsync.moria.org.uk": {
-  "checked": "2026-10-30T06:37:06Z",
+  "checked": "2026-12-01T06:30:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1474,7 +1471,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:37:06Z",
+   "checked": "2026-12-01T06:30:23Z",
    "title": "zsync",
    "generator": null,
    "feeds": [],
@@ -1484,26 +1481,26 @@
   }
  },
  "zulipchat.com": {
-  "checked": "2026-10-30T06:37:10Z",
+  "checked": "2026-12-01T06:30:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "3.93.122.129",
-    "3.228.80.189",
-    "52.20.200.111",
-    "54.243.251.47",
-    "100.58.80.60",
-    "184.193.53.146"
+    "34.197.243.106",
+    "34.235.186.73",
+    "52.54.51.30",
+    "52.200.210.56",
+    "52.207.65.118",
+    "100.60.160.28"
    ],
    "aaaa": [
-    "2600:1f18:414:db00:a37a:21cd:b3d5:ce6e",
-    "2600:1f18:414:db16:91f1:b5c2:7a1a:ceed",
-    "2600:1f18:414:db32:723c:22e5:66b4:d43",
-    "2600:1f18:414:db48:762c:eec0:b101:6b43",
-    "2600:1f18:414:db64:14de:1b0c:8246:2734",
-    "2600:1f18:414:db80:5c91:ca39:d39e:10b5"
+    "2600:1f18:414:db00:4f10:a328:f337:4c4d",
+    "2600:1f18:414:db16:d1b4:3e2:439c:5c9e",
+    "2600:1f18:414:db32:d745:9a91:492a:1578",
+    "2600:1f18:414:db48:7618:dbbe:d30a:fe23",
+    "2600:1f18:414:db64:e73e:a7bd:a668:9454",
+    "2600:1f18:414:db80:fa6:5882:95ee:c846"
    ],
    "cname": null,
    "ns": [
@@ -1520,7 +1517,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:37:10Z",
+   "checked": "2026-12-01T06:30:27Z",
    "title": "Zulip — organized team chat",
    "generator": null,
    "feeds": [],
@@ -1530,15 +1527,15 @@
   }
  },
  "zuora.com": {
-  "checked": "2026-10-30T06:37:13Z",
+  "checked": "2026-12-01T06:30:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "32.184.163.61",
-    "34.210.13.8",
-    "54.189.119.242"
+    "32.187.114.229",
+    "44.235.29.51",
+    "54.201.244.147"
    ],
    "aaaa": [],
    "cname": null,
@@ -1556,7 +1553,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:37:13Z",
+   "checked": "2026-12-01T06:30:30Z",
    "title": "The Leading Quote to Cash & Subscription Management Platform | Zuora",
    "generator": "WPML ver:4.9.7 stt:1,4,3,27,28;",
    "feeds": [],
@@ -1604,7 +1601,7 @@
   }
  },
  "zverok.space": {
-  "checked": "2026-10-30T06:37:17Z",
+  "checked": "2026-12-01T06:30:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1630,7 +1627,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:37:17Z",
+   "checked": "2026-12-01T06:30:33Z",
    "title": "zverok's space",
    "generator": null,
    "feeds": [
@@ -1646,7 +1643,7 @@
   }
  },
  "zwbetz.com": {
-  "checked": "2026-10-30T06:37:20Z",
+  "checked": "2026-12-01T06:30:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1669,7 +1666,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:37:20Z",
+   "checked": "2026-12-01T06:30:36Z",
    "title": "Home | Zachary Betz",
    "generator": "Hugo 0.131.0",
    "feeds": [],
@@ -1679,7 +1676,7 @@
   }
  },
  "zwischenzugs.com": {
-  "checked": "2026-10-30T06:37:22Z",
+  "checked": "2026-12-01T06:30:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1694,7 +1691,7 @@
     "ns2.wordpress.com",
     "ns3.wordpress.com"
    ],
-   "mx": false
+   "mx": true
   },
   "https": {
    "reachable": true,
@@ -1702,9 +1699,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:37:22Z",
+   "checked": "2026-12-01T06:30:39Z",
    "title": "zwischenzugs.com",
-   "generator": "WordPress 7.1.4",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -1723,7 +1720,7 @@
   }
  },
  "zyan.scripts.mit.edu": {
-  "checked": "2026-10-30T06:37:28Z",
+  "checked": "2026-12-01T06:30:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1742,7 +1739,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:37:28Z",
+   "checked": "2026-12-01T06:30:43Z",
    "title": null,
    "generator": null,
    "feeds": [],

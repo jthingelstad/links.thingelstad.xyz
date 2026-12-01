@@ -4581,7 +4581,7 @@
   }
  },
  "newyorker.com": {
-  "checked": "2026-10-31T05:32:06Z",
+  "checked": "2026-12-01T06:33:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4609,7 +4609,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-31T05:32:06Z",
+   "checked": "2026-12-01T06:33:12Z",
    "title": "The New Yorker",
    "generator": null,
    "feeds": [
@@ -8974,16 +8974,16 @@
   }
  },
  "npr.org": {
-  "checked": "2026-10-31T05:32:49Z",
+  "checked": "2026-12-01T06:33:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "3.166.118.19",
-    "3.166.118.41",
-    "3.166.118.71",
-    "3.166.118.105"
+    "13.226.53.13",
+    "13.226.53.28",
+    "13.226.53.40",
+    "13.226.53.56"
    ],
    "aaaa": [],
    "cname": null,
@@ -9002,7 +9002,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-10-31T05:32:49Z",
+   "checked": "2026-12-01T06:33:52Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9925,7 +9925,7 @@
   }
  },
  "nytimes.com": {
-  "checked": "2026-10-30T06:37:50Z",
+  "checked": "2026-12-01T06:30:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9956,7 +9956,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-10-30T06:37:50Z",
+   "checked": "2026-12-01T06:30:54Z",
    "title": "The New York Times - Breaking News, US News, World News and Videos",
    "generator": null,
    "feeds": [
