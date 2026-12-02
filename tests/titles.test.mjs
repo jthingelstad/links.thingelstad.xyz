@@ -61,9 +61,17 @@ test('anything else is left as saved', () => {
 
 test('every link keeps its saved title, and a shown one', () => {
   for (const link of data.links) {
-    assert.ok(link.shown.length > 0 || link.title.trim() === '', link.id);
-    assert.ok(link.title.trim().startsWith(link.shown.trim()), link.id);
+    assert.notEqual(link.shown.trim(), '', link.id);
+    // A link saved with no title is shown by its address: a record page with
+    // no words in its body is left out of the search index, which failed the
+    // build on 2026-12-02, the first night one was saved.
+    if (link.title.trim() === '')
+      assert.equal(link.shown, data.displayUrl(link.url), link.id);
+    else assert.ok(link.title.trim().startsWith(link.shown.trim()), link.id);
   }
+  const untitled = data.linkById.get('e1ac3ecb59b2');
+  if (untitled?.title === '')
+    assert.equal(untitled.shown, 'www.berkshirehathaway.com/dec0126.pdf');
 });
 
 test('a made-up clock is shown as the date alone', () => {

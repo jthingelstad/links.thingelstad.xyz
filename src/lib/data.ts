@@ -265,6 +265,10 @@ const endings = titleEndings(
   mirror.map((link) => ({ host: hostOf(link.url), title: link.title })),
 );
 
+// The URL as a reader would type it: no scheme, no trailing slash.
+export const displayUrl = (url: string) =>
+  url.replace(/^[a-z][a-z0-9+.-]*:\/\//i, '').replace(/\/$/, '');
+
 // Every public link, oldest first.
 export const links: Link[] = mirror
   .map((link) => {
@@ -281,7 +285,12 @@ export const links: Link[] = mirror
       hasNote: link.note.trim() !== '',
       voice: voiceOf(link.note, link.tags),
       kind: kindOf(link.url),
-      shown: shownTitle(link.title, host, endings, isHome(link.url)),
+      // A link saved with no title (a PDF shared from a phone has none) is
+      // shown by its address: its page, rows, feeds and card need a name, and
+      // Pagefind indexes no page whose body has no words (2026-12-02).
+      shown:
+        shownTitle(link.title, host, endings, isHome(link.url)).trim() ||
+        displayUrl(link.url),
       clock: realClock(link.saved),
     };
   })
@@ -494,10 +503,6 @@ export const noteResolver =
 export const noteHtml = (link: Link, full = false) =>
   renderNote(link.note, noteResolver(link, full));
 export const noteText = (link: Link, max?: number) => plainNote(link.note, max);
-
-// The URL as a reader would type it: no scheme, no trailing slash.
-export const displayUrl = (url: string) =>
-  url.replace(/^[a-z][a-z0-9+.-]*:\/\//i, '').replace(/\/$/, '');
 
 // Pages search engines may index (Jamie, 2026-10-24: "there isn't enough for
 // a crawler to get any value" in the rest). A record is indexed when it holds
