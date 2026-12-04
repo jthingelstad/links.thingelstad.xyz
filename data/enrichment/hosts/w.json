@@ -7645,6 +7645,46 @@
    "webmention": null
   }
  },
+ "words.filippo.io": {
+  "checked": "2026-12-04T06:30:35Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "66.241.124.52"
+   ],
+   "aaaa": [
+    "2a09:8280:1::6:867"
+   ],
+   "cname": "filippo.fly.dev",
+   "ns": [],
+   "mx": false
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-04T06:30:35Z",
+   "title": "Filippo Valsorda",
+   "generator": null,
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://words.filippo.io/rss/",
+     "title": null
+    }
+   ],
+   "hcard": false,
+   "rel_me": [
+    "https://abyssdomain.expert/@filippo",
+    "https://bsky.app/profile/filippo.abyssdomain.expert"
+   ],
+   "webmention": null
+  }
+ },
  "words.zip": {
   "checked": "2026-11-30T06:40:14Z",
   "method": "enrich_hosts",

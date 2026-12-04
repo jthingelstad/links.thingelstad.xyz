@@ -14801,6 +14801,42 @@
    "webmention": null
   }
  },
+ "tinysfo.com": {
+  "checked": "2026-12-04T06:30:34Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "104.21.32.150",
+    "172.67.186.236"
+   ],
+   "aaaa": [
+    "2606:4700:3031::6815:2096",
+    "2606:4700:3035::ac43:baec"
+   ],
+   "cname": null,
+   "ns": [
+    "meg.ns.cloudflare.com",
+    "seamus.ns.cloudflare.com"
+   ],
+   "mx": false
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": false,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-04T06:30:34Z",
+   "title": "Tiny SFO",
+   "generator": null,
+   "feeds": [],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "tipcards.io": {
   "checked": "2026-11-29T07:17:31Z",
   "method": "enrich_hosts",

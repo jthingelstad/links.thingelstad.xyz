@@ -2977,6 +2977,42 @@
    "webmention": null
   }
  },
+ "infinitemac.org": {
+  "checked": "2026-12-04T06:30:26Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "104.21.41.3",
+    "172.67.141.16"
+   ],
+   "aaaa": [
+    "2606:4700:3034::ac43:8d10",
+    "2606:4700:3037::6815:2903"
+   ],
+   "cname": null,
+   "ns": [
+    "greg.ns.cloudflare.com",
+    "sonia.ns.cloudflare.com"
+   ],
+   "mx": false
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-04T06:30:26Z",
+   "title": "Infinite Mac",
+   "generator": null,
+   "feeds": [],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "infinitenil.com": {
   "checked": "2026-11-26T07:32:40Z",
   "method": "enrich_hosts",

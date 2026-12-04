@@ -4280,6 +4280,42 @@
    "webmention": null
   }
  },
+ "jogostraw.com": {
+  "checked": "2026-12-04T06:30:29Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "23.227.38.70"
+   ],
+   "aaaa": [
+    "2620:127:f00f:a::"
+   ],
+   "cname": null,
+   "ns": [
+    "ns-cloud-b1.googledomains.com",
+    "ns-cloud-b2.googledomains.com",
+    "ns-cloud-b3.googledomains.com",
+    "ns-cloud-b4.googledomains.com"
+   ],
+   "mx": true
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-04T06:30:29Z",
+   "title": "JoGo® - Ultra Portable Coffee Brewing Straw – JoGo Straw",
+   "generator": null,
+   "feeds": [],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "john.onolan.org": {
   "checked": "2026-11-27T06:35:04Z",
   "method": "enrich_hosts",

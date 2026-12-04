@@ -1440,6 +1440,39 @@
    "error": "does not resolve"
   }
  },
+ "fat16.asciitweezers.com": {
+  "checked": "2026-12-04T06:30:24Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "104.21.0.186",
+    "172.67.128.50"
+   ],
+   "aaaa": [
+    "2606:4700:3035::6815:ba",
+    "2606:4700:3035::ac43:8032"
+   ],
+   "cname": null,
+   "ns": [],
+   "mx": false
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": false,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-04T06:30:24Z",
+   "title": "Understanding FAT16",
+   "generator": null,
+   "feeds": [],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "fatalerror.wordpress.com": {
   "checked": "2026-11-26T06:47:42Z",
   "method": "enrich_hosts",

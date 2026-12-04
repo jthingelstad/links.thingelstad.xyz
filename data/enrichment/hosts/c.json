@@ -7563,6 +7563,42 @@
    "webmention": null
   }
  },
+ "cisa.gov": {
+  "checked": "2026-12-04T06:30:19Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "184.86.150.141"
+   ],
+   "aaaa": [
+    "2600:1418:1000:491::3ff9",
+    "2600:1418:1000:496::3ff9"
+   ],
+   "cname": null,
+   "ns": [
+    "blue.foundationdns.com",
+    "blue.foundationdns.net",
+    "blue.foundationdns.org"
+   ],
+   "mx": true
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-04T06:30:19Z",
+   "title": "Home Page | CISA",
+   "generator": "Drupal 11 (https://www.drupal.org)",
+   "feeds": [],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "citationneeded.news": {
   "checked": "2026-11-23T07:06:20Z",
   "method": "enrich_hosts",
