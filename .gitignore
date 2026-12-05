@@ -16,7 +16,7 @@ playwright-report/
 public/links.db
 public/links.db.tmp
 
-# The packaged MCP server (npm run mcp:package).
+# Build scratch (the bookmark inbox copy, release packages).
 .build/
 
 # Present only inside an approved AWS build package.

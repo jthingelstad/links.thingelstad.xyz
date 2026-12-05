@@ -63,8 +63,6 @@ run('npm', ['run', 'validate:site']);
 run('npm', ['run', 'revision']);
 await context.assertCurrent();
 run('npm', ['run', 'deploy']);
-run('npm', ['run', 'mcp:package']);
-run('npm', ['run', 'mcp:deploy']);
 await context.assertCurrent();
 await s3.send(
   new PutObjectCommand({

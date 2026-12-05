@@ -17,13 +17,13 @@ nightly mirror and enrichment. Feedbin discovery remains a half-hour poll.
 3. An EventBridge rule in `links-publisher` starts one CodeBuild project with
    concurrent build limit one. It drains the durable inbox, imports into a
    build-local `data/derived/bookmarks.json`, validates data, builds Astro and
-   Pagefind, validates every public output, and publishes the site and MCP.
+   Pagefind, validates every public output, and publishes the site.
    Content arrivals make no Git commits and trigger no GitHub workflow.
 4. The public fact carries processed capture hashes and star identities of
    records currently present. A known previous 404, matching served fact and
    exact public JSON twin permit a `links/received` event for that star.
    Existing pages are baselines, never fabricated arrival measurements.
-5. Only after public verification and the MCP step succeed does the publisher
+5. Only after public verification succeeds does the publisher
    write its private success marker. Duplicate wake-ups then do nothing.
    A partially published build has no success marker and must finish on retry.
 
@@ -31,7 +31,8 @@ The inbox and versioned approved source packages share the existing private
 `links-storage-inbox-<account>` bucket with separate IAM prefixes. Sync
 can write only `bookmarks/*`. GitHub main can write only `releases/current.zip`
 and start/watch this one project. Only the CodeBuild role can publish site
-objects, invalidate this distribution and update the existing MCP code revision.
+objects and invalidate this distribution. (It also updated the Linking Things
+MCP's code revision until that MCP was retired on 2026-12-05.)
 No GitHub personal access token, new source connection or always-on server is
 required. `tools/publication-context.mjs` checks the real AWS identity, project,
 release manifest and current package metadata before publication groups.
@@ -97,6 +98,4 @@ Sync's current star journey records the exact destination report at
 `2026-10-27T18:19:06Z` (`via: site-deploy`), and both star hops are fresh.
 The source star has no timestamp, so this creates no star-to-arrival lag.
 The global full-mirror stamp remains `2026-10-26T17:31:17Z` and the newest
-joined issue remains 353. The MCP reader retains its existing ten-minute
-revalidation interval; public static arrival and cached MCP refresh are
-separate observations.
+joined issue remains 353.

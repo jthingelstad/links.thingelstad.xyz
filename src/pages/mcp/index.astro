@@ -1,0 +1,46 @@
+---
+// /mcp/: the Linking Things MCP was retired on 2026-12-05 (Jamie: "Yep.
+// Let's do that and see if can point any docs on linking things to the
+// librarian mcp"). Every link is in the thingelstad.com MCP, the Librarian's
+// server, so this page says where to go. Nothing answers a POST here now:
+// CloudFront sends /mcp to the site bucket, which takes GET and HEAD only.
+import Layout from '../../layouts/Layout.astro';
+import { links } from '../../lib/data';
+import {
+  THINGELSTAD_MCP,
+  THINGELSTAD_MCP_CONNECT,
+  linkPath,
+} from '../../lib/paths';
+// The first link saved, the example /llms.txt uses too.
+const example = links[0].id;
+---
+
+<Layout
+  title="The Linking Things MCP is retired"
+  description="Every link on Linking Things is in the thingelstad.com MCP."
+>
+  <h1 class="page-title">The Linking Things MCP is retired</h1>
+  <p class="lede">
+    Linking Things had its own MCP server at this address until December 2026.
+    Every link on this site is in the thingelstad.com MCP, beside Jamie's blog,
+    The Weekly Thing, his podcast and the things he has built.
+  </p>
+  <p>
+    Add <code>{THINGELSTAD_MCP}</code> to your client as a remote MCP server. It
+    asks you to sign in; <a href={THINGELSTAD_MCP_CONNECT}>Connect</a> has the
+    steps.
+  </p>
+  <p>
+    It reads saved links only when a call asks for them: name
+    <code>source_kind: link</code> (in <code>search_archive</code>,
+    <code>list_content</code>, <code>on_this_day</code> and the others that take
+    it). A link's id there is <code>link-</code> and the same twelve characters
+    as its page here, so <code>{linkPath(example)}</code> is
+    <code>link-{example}</code>.
+  </p>
+  <p>
+    The data files are still here for anything that reads them:
+    <a href="/links.json">links.json</a>, <a href="/llms.txt">llms.txt</a> and
+    each link's JSON and Markdown twins.
+  </p>
+</Layout>

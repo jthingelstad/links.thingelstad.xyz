@@ -10,7 +10,7 @@ import { GetCallerIdentityCommand, STSClient } from '@aws-sdk/client-sts';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs/promises';
-import { zip } from './package-mcp.mjs';
+import { zip } from './zip.mjs';
 import { RELEASE_KEY, validateRelease } from './publication-context.mjs';
 
 const config = JSON.parse(await fs.readFile('infra/deployment.json', 'utf8'));

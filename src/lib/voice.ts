@@ -10,9 +10,7 @@
 // it writes (~/.openclaw/workspace/skills/pinboard-enrichment), and the label
 // is read from that tag alone, never from the text.
 //
-// data.ts labels every link with it at build; the MCP server (src/mcp/)
-// labels the rows of /links.json the same way, since links.json does not
-// carry it.
+// data.ts labels every link with it at build.
 import { prepare } from './markdown.ts';
 
 export type Voice = 'jamie' | 'mixed' | 'excerpt' | 'agent';

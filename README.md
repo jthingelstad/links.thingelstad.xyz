@@ -1,8 +1,8 @@
 # Linking Things
 
 Every link Jamie Thingelstad has saved to Pinboard since 2005, as a database: one page
-per link, and what connects them. Astro, TypeScript and Pagefind, static, with a
-small read-only MCP server at `/mcp` for agents.
+per link, and what connects them. Astro, TypeScript and Pagefind, static. Agents
+read every link through the thingelstad.com MCP (`https://librarian.thingelstad.com/mcp`).
 
 ```sh
 npm install
@@ -10,9 +10,6 @@ npm run dev            # http://127.0.0.1:4321 (no search index in dev)
 npm run build          # dist/, then the Pagefind index
 npm run validate:site  # checks dist/ (pages, links, sitemap, feeds, data files)
 npm run preview
-PAGEFIND_MODULE=dist/pagefind/pagefind.js npm run mcp:serve   # the MCP server, 127.0.0.1:8790, reads the live site's data
-npm run mcp:package    # .build/mcp/: the server zipped for Lambda, keyed by its contents
-npm run mcp:plan       # what a deploy of that package would do; needs AWS credentials, writes nothing
 ```
 
 `npm run infra:plan`, `infra:apply` and `infra:attach` manage the CloudFormation stacks
@@ -38,16 +35,12 @@ Everything a page shows is also data, built with the pages:
 - `/sky/` is every link as a star, placed by what it says, its ten nearest in meaning a
   click away; `/sky/#<id>` opens on one link. On a phone, or without WebGL, it is one
   link at a time with its neighbours as doors.
-- `/mcp` is a read-only MCP server with no authentication: add
-  `https://links.thingelstad.xyz/mcp` to a client as a remote (Streamable HTTP) server.
-  Seven tools: `links_search` (the site's own grammar and index: words, `site:`,
-  `year:`, `wt:`, `kind:`), `links_get` (one link by id or URL), `links_list` (a year,
-  host, kind or tag), `links_issue` (the links a Weekly Thing issue carried),
-  `links_stats` (the collection's shape), `links_on_this_day` and `links_random`. Two
-  resources: `links://llms.txt` and `links://link/{id}`, a record as Markdown.
-  `/mcp/health` reports what the server holds. A browser visiting `/mcp` gets a page
-  that lists the tools. The server's code is `src/mcp/`; `docs/deployment.md` has how
-  it is hosted and deployed.
+- `/mcp/` says the Linking Things MCP is retired (2026-12-05) and points to the
+  thingelstad.com MCP, `https://librarian.thingelstad.com/mcp`, which holds every link
+  beside the blog, The Weekly Thing and the podcast. It signs readers in
+  (https://thingy.thingelstad.com/connect/ has the steps). A call reads saved links
+  when it names `source_kind: link`; a link's id there is `link-` and the same twelve
+  characters as its page here (`/links/<id>/`).
 
 ## Analytics
 

@@ -4,7 +4,7 @@
 //
 // The grammar (site:, year:, wt:, kind:, "phrases", -word), the term sent to
 // Pagefind and the exact check on each result live in
-// src/lib/search-grammar.ts, which the MCP server's links_search shares.
+// src/lib/search-grammar.ts.
 // The box suggests sites, years, issues and kinds as an operator is typed
 // (src/scripts/suggest.ts), and a half-typed operator waits for its value
 // before the results follow it.
