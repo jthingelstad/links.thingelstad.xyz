@@ -103,7 +103,8 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   of the dataset); `validate:site` checks it against `/hosts.json` and `/issues.json`.
 - **The Linking Things MCP is retired** (2026-12-05; Jamie: "Yep. Let's do that"). The
   thingelstad.com MCP, the Librarian's server at `https://librarian.thingelstad.com/mcp`,
-  holds every link (`source_kind: link`, ids `link-<id>`), so the site's own server, its
+  holds every link (`source_kind: link`, ids `link-<id>`; `get_source` takes that id, the
+  link's page URL or the saved page's own address), so the site's own server, its
   `links-mcp` stack and the `/mcp*` behaviour went. `/mcp/` is a static page that says
   so (`src/pages/mcp/index.astro`); a POST to `/mcp` reaches the site bucket, which
   takes GET and HEAD only, and gets the 404 page. The code is in git history before
