@@ -829,6 +829,19 @@ For links:
   (Jamie: "add kind to the links.json rows"); it comes after the Pinboard fields, which
   stay exactly as saved. Whether phase 4 adds the other richer fields to these rows or
   publishes them in a file of their own, so the Pinboard shape never drifts, is open.
+- **The collection in parts** (2026-12-05, Jamie: "I think links.json should be split
+  into multiples files with an index. It is too much data."). `/links.json` had reached
+  11.2 MB, past the 10 MB CloudFront compresses. One part a Central year,
+  `/years/<yyyy>/links.json` (`version`, `site`, `year`, `count`, then `links` with
+  `/links.json`'s rows for that year, newest first), and the index,
+  `/years/links.json`: `version` 2, `site`, `generated`, `count`, `first_saved`,
+  `last_saved`, and per part, newest year first, `year`, `url`, `count`, `bytes`,
+  `first_saved`, `last_saved` and `sha256`. A part carries no build time, so its hash
+  moves only when its links do, and a reader fetches only the parts that changed. The
+  parts read in the index's order are `/links.json`'s rows in its order
+  (`tests/links-parts.test.mjs`, `tools/validate-site.py`). The parts are the way to
+  read the collection; `/links.json` is to become the index once the Librarian reads
+  the parts.
 - **One source per link**, `link-<id>`, `source_kind: "link"`, dated by the saved date.
   Things are undated; links are not, so the date-anchored tools (`on_this_day`,
   `archive_lens`, `compare_eras`) reach twenty-one years of links. The chunk text is
@@ -886,7 +899,8 @@ and it costs nothing to serve:
 - The feeds, per site and per host, are the "what is new" interface.
 - CORS is open for GET and HEAD, so a browser-based agent can fetch all of it.
 
-The walk is: read `llms.txt`, then a year file or `links.json`, then record twins.
+The walk is: read `llms.txt`, then a year file or the parts in `/years/links.json`, then
+record twins.
 What it lacks is a word index: Pagefind's index is static files too, but shaped for
 its own client. If agents turn out to struggle, a static term index (`/index/<two
 letters>.json`, words to ids, built with the site) is the next step and still no
