@@ -203,9 +203,10 @@ git history before that date.
 
 What went: the `/mcp*` behaviour, its origin access control and policies on
 `links-site`; the publisher's `McpDelivery` grant; the `links-mcp` stack (the function,
-its endpoint, the execution role and logs). Its code bucket,
-`links-mcp-code-<account>`, is retained on delete and stays until someone empties and
-removes it. `/mcp/` is now a static page (`src/pages/mcp/index.astro`) pointing to the
+its endpoint, the execution role and logs), deleted at 2:15pm Central; and its code
+bucket, `links-mcp-code-<account>`, which the stack retained, emptied of its eight
+October deploy packages and deleted at about 4:25pm the same day (Jamie's choice).
+`/mcp/` is now a static page (`src/pages/mcp/index.astro`) pointing to the
 thingelstad.com MCP. A POST to `/mcp` reaches the site bucket's behaviour, which allows
 GET and HEAD only; CloudFront answers 403, which the distribution's error responses turn
 into the 404 page.
