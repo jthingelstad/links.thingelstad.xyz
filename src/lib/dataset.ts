@@ -141,7 +141,7 @@ export function linksIndex(generated = builtAt) {
     first_saved: counts.first ?? null,
     last_saved: counts.last ?? null,
     about:
-      'Every public link in parts, one per Central year saved, newest year first. Each part is {version, site, year, count, links}, its links newest first, each with the Pinboard fields (id, hash, url, title, note, saved, tags, toread, meta), then permalink and kind. Until December 2026 /links.json held every link in one file; it is this index now. Read the parts in this order for every link newest first; keep each sha256 and fetch only the parts whose hash changed.',
+      'Every public link in parts, one per Central year saved, newest year first. Each part is {version, site, year, count, links}, its links newest first, each with the saved fields (id, hash, url, title, note, saved, tags, toread, meta), then permalink and kind. Until December 2026 /links.json held every link in one file; it is this index now. Read the parts in this order for every link newest first; keep each sha256 and fetch only the parts whose hash changed.',
     parts: list.map((part) => ({
       year: part.year,
       url: absolute(part.path),
