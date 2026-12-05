@@ -9,8 +9,7 @@ Adapted from poap.thingelstad.xyz's validator. It checks:
   what the card shows: p-kicker, p-headline, u-sky the sky's card map, and
   p-link-count on an issue and a finished year only), and the one share
   image (tools/share-image.mjs) on every other;
-- every internal href and src resolves to a built file (or to /mcp, which
-  CloudFront sends to the MCP server), and every #fragment on an internal
+- every internal href and src resolves to a built file, and every #fragment on an internal
   link names an id on the target page, or on /sky/ a star;
 - nothing is fetched at serve time from another host (scripts, styles, fonts,
   images, frames, and URLs inside inline scripts), except owner.avatar from
@@ -329,8 +328,9 @@ def target_file(path):
 
 
 # Routes CloudFront sends to another origin, so no built file stands behind
-# them: /mcp is the MCP server (infra/site.json, src/mcp/).
-ROUTED_ELSEWHERE = {"/mcp"}
+# them. None since the Linking Things MCP (/mcp) was retired on 2026-12-05;
+# /mcp/ is a page now.
+ROUTED_ELSEWHERE = set()
 
 
 def built(path):

@@ -1,7 +1,7 @@
 // A title as the site shows it: the page's own title without the site's name
 // on the end ("Social RSS | Seth's Blog" is shown "Social RSS"), since the
-// host sits right under it (Jamie, 2026-10-24). The data, the twins and the
-// MCP server keep the title exactly as saved; only pages and feeds trim it.
+// host sits right under it (Jamie, 2026-10-24). The data and the twins keep
+// the title exactly as saved; only pages and feeds trim it.
 //
 // The last part after a separator is a site's name when its letters are in
 // the host's ("Seth's Blog" on seths.blog), or when two or more links from the

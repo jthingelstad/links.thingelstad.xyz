@@ -3,8 +3,8 @@ import { test } from 'node:test';
 
 import { plainNote } from '../src/lib/markdown.ts';
 
-// plainNote is the note as one line: note_text in the MCP, descriptions and
-// snippets on the site. An inline element leaves no space behind, a quotation
+// plainNote is the note as one line: descriptions and snippets on the
+// site. An inline element leaves no space behind, a quotation
 // keeps its boundary.
 test('an inline link, bold or code leaves no space before the punctuation', () => {
   assert.equal(

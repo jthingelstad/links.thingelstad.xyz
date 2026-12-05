@@ -1,6 +1,6 @@
-// The search grammar, shared by /search/ (src/scripts/search.ts, in the
-// browser) and the MCP server's links_search (src/mcp/search.ts), so the two
-// read a query the same way and keep the same results.
+// The search grammar of /search/ (src/scripts/search.ts, in the browser) and
+// the suggestions' counts. The Linking Things MCP's links_search shared it
+// until the MCP was retired on 2026-12-05.
 //
 // The grammar: site:host, year:yyyy, wt:n (an issue), kind:video (one of
 // src/lib/kinds.ts), "phrases" (passed to Pagefind) and -word (excluded
@@ -14,7 +14,7 @@
 // title, host or text. A "quoted" word must appear whole, every word of a
 // phrase (Pagefind's own phrase matching lapses when a phrase is mixed with
 // bare words), so "EDI" finds EDI and never Editor. wholeWords says whether
-// every typed word, quoted or not, appears whole: the MCP server ranks by it.
+// every typed word, quoted or not, appears whole.
 //
 // The search box's suggestions (src/lib/suggest.ts) read the word at the
 // cursor with tokenAt, so they name the operators the same way.
@@ -36,7 +36,7 @@ export const siteName = (value: string) =>
     .replace(/\/.*$/, '');
 
 // The host itself or a host under it (m.youtube.com is youtube.com): what
-// site: keeps, here, in the MCP server and in the suggestions' counts.
+// site: keeps, here and in the suggestions' counts.
 export const onHost = (host: string, site: string) =>
   host === site || host.endsWith(`.${site}`);
 

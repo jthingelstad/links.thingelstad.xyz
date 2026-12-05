@@ -853,6 +853,18 @@ For links:
 
 ## Agents and the MCP
 
+**Retired 2026-12-05.** The Librarian came to hold every public link (16,614 of
+16,637 that day), so its server, the thingelstad.com MCP at
+`https://librarian.thingelstad.com/mcp`, answers for them beside the blog, the
+newsletter and the podcast: a call names `source_kind: link`, and a link's id there
+is `link-<id>`, the same twelve characters as its page here. The links MCP's own
+traffic was nearly all Sync's half-hourly probe (1,733 of 1,777 tool calls in the 30
+days before), each one starting an instance that fetched all of `/links.json`. Jamie:
+"Yep. Let's do that and see if can point any docs on linking things to the librarian
+mcp." `/mcp/` is a page that says where to go; `docs/deployment.md`, "The retired MCP
+server", has what was removed. The rest of this section is the record of why it was
+built.
+
 Jamie asked on 2026-10-23 whether "a static read-only MCP structure for this data set
 with no authentication" is possible: "a set of static URLs that would allow Claude to
 navigate this database in an effective way", and said "an MCP server is for sure going
@@ -962,7 +974,7 @@ the mirror is kept lossless and Pinboard-shaped, not merely sufficient for pages
   year pages: about 25,000 pages, minutes to build.
 - **Pagefind** after the build, record pages only.
 - **Infrastructure** on the POAP pattern: five CloudFormation stacks (certificate,
-  storage, site, delivery, and mcp for the MCP server at `/mcp`), S3 and CloudFront,
+  storage, site, delivery, and mcp for the MCP server at `/mcp`, retired 2026-12-05), S3 and CloudFront,
   directory-index function, 5xx alarm on the family topic, GitHub Actions deploying
   `main` through OIDC. `npm run infra:plan` change sets with the `cloud-engineer`
   identity, applied on Jamie's go. The DNS records (the `links` CNAME and the ACM
@@ -1104,7 +1116,8 @@ named by a model) and their pages, and the sky, the walk through the graph (sect
 **4. The Librarian.** The SQLite download, `links.json` in its final shape, and the
 Librarian ingesting it (section "The Librarian"), and a links MCP of its own (built
 ahead of the rest on 2026-10-24, section "Agents and the MCP"). The site itself stays
-static; `/mcp` is a separate server on one path of its distribution.
+static; `/mcp` was a separate server on one path of its distribution until the
+MCP was retired on 2026-12-05 for the thingelstad.com MCP.
 
 ## Decisions
 

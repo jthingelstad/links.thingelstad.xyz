@@ -1,8 +1,6 @@
 // Pin the parts of infra/*.json that the site's privacy, security and
 // delivery depend on, so a template edit that weakens one fails CI before any
 // change set is made. cfn-lint checks the schema; this checks the intent.
-// tests/mcp-infra.test.mjs runs validate() on edited copies to prove the MCP
-// pins bite.
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
@@ -17,7 +15,6 @@ export const NAMES = [
   'delivery',
   'certificate',
   'deployment',
-  'mcp',
   'publisher',
 ];
 
@@ -36,7 +33,6 @@ export function validate({
   delivery,
   certificate,
   deployment,
-  mcp,
   publisher,
 }) {
   // One private, retained, versioned, encrypted web bucket.
@@ -234,7 +230,7 @@ export function validate({
     `${SUBJECT}:ref:refs/heads/main`,
   );
   // GitHub can promote one package and start/watch one publisher. It cannot
-  // write the website, read captures, or deploy the MCP server.
+  // write the website or read captures.
   assert.equal(role.Policies.length, 1);
   assert.equal(role.Policies[0].PolicyName, 'PromotePublisher');
   assert.deepEqual(role.Policies[0].PolicyDocument.Statement, [
@@ -323,260 +319,18 @@ export function validate({
     deployment.stackTags.Repository,
     'jthingelstad/links.thingelstad.xyz',
   );
-  validateMcp({ site, publisher, deployment, mcp });
-}
-
-// The MCP server: a Lambda Web Function whose endpoint answers only signed
-// requests (IamAuth), from the site's distribution, at /mcp. Its role writes
-// its logs and nothing else; the deploy can upload a bundle, swap the revision
-// on the links-mcp stack and pass that one role, and nothing else.
-export function validateMcp({ site, publisher, deployment, mcp }) {
-  const STACK = deployment.stacks.mcp;
-  assert.equal(STACK, 'links-mcp');
-  assert.equal(deployment.mcpCodeBucket, `${STACK}-code-${deployment.account}`);
-  const r = mcp.Resources;
-  const active = 'NativeWebActive';
-
-  // One private, retained, versioned, encrypted code bucket that only this
-  // function's revisions read, over TLS.
-  assert.deepEqual(
-    Object.entries(r)
-      .filter(([, x]) => x.Type === 'AWS::S3::Bucket')
-      .map(([name]) => name),
-    ['CodeBucket'],
-  );
-  const code = r.CodeBucket;
-  assert.equal(code.DeletionPolicy, 'Retain');
-  assert.equal(code.UpdateReplacePolicy, 'Retain');
-  assert.equal(
-    code.Properties.BucketName['Fn::Sub'],
-    '${AWS::StackName}-code-${AWS::AccountId}',
-  );
-  assert.deepEqual(code.Properties.PublicAccessBlockConfiguration, {
-    BlockPublicAcls: true,
-    IgnorePublicAcls: true,
-    BlockPublicPolicy: true,
-    RestrictPublicBuckets: true,
-  });
-  assert.equal(code.Properties.VersioningConfiguration.Status, 'Enabled');
-  assert.equal(
-    code.Properties.BucketEncryption.ServerSideEncryptionConfiguration[0]
-      .ServerSideEncryptionByDefault.SSEAlgorithm,
-    'AES256',
-  );
-  const statements = r.CodeBucketPolicy.Properties.PolicyDocument.Statement;
-  assert.equal(statements.length, 2, 'a read grant and the TLS rule');
-  const [read, tls] = statements;
-  assert.deepEqual(read.Principal, { Service: 'lambda.amazonaws.com' });
-  assert.deepEqual(read.Action, ['s3:GetObject', 's3:GetObjectVersion']);
-  assert.equal(read.Resource['Fn::Sub'], '${CodeBucket.Arn}/mcp/*');
-  assert.deepEqual(read.Condition.StringEquals, {
-    'aws:SourceAccount': { Ref: 'AWS::AccountId' },
-  });
-  assert.match(
-    read.Condition.ArnLike['aws:SourceArn']['Fn::Sub'],
-    /:web-function\/\$\{AWS::StackName\}\/\*$/,
-  );
-  assert.equal(tls.Effect, 'Deny');
-  assert.equal(tls.Condition.Bool['aws:SecureTransport'], 'false');
-
-  // The execution role writes its two log groups and nothing else.
-  const exec = r.ExecutionRole.Properties;
-  assert.deepEqual(exec.AssumeRolePolicyDocument.Statement, [
-    {
-      Effect: 'Allow',
-      Principal: { Service: 'lambda.amazonaws.com' },
-      Action: 'sts:AssumeRole',
-    },
-  ]);
-  assert.ok(!exec.ManagedPolicyArns, 'no managed policies');
-  assert.equal(exec.Policies.length, 1);
-  assert.deepEqual(exec.Policies[0].PolicyDocument.Statement, [
-    {
-      Effect: 'Allow',
-      Action: ['logs:CreateLogStream', 'logs:PutLogEvents'],
-      Resource: [
-        { 'Fn::GetAtt': ['Logs', 'Arn'] },
-        { 'Fn::GetAtt': ['LocalLogs', 'Arn'] },
-      ],
-    },
-  ]);
-  for (const [name, suffix] of [
-    ['Logs', ''],
-    ['LocalLogs', '.local'],
-  ]) {
-    assert.equal(
-      r[name].Properties.LogGroupName['Fn::Sub'],
-      `/aws/lambda-web/\${AWS::StackName}${suffix}`,
-    );
-    assert.equal(r[name].Properties.RetentionInDays, 30);
-  }
-
-  // Compute exists only with code: an empty CodeKey is phase one.
-  for (const name of ['Function', 'Revision', 'Endpoint'])
-    assert.equal(r[name].Condition, active, `${name} waits for code`);
-  assert.equal(
-    mcp.Parameters.CodeKey.AllowedPattern,
-    '^$|^mcp/[0-9a-f]{64}\\.zip$',
-  );
-  const revision = r.Revision;
-  assert.equal(revision.DeletionPolicy, 'Retain');
-  assert.equal(revision.UpdateReplacePolicy, 'Retain');
-  const build = revision.Properties.BuildConfig;
-  assert.deepEqual(build.CodeConfig.S3Object, {
-    Bucket: { Ref: 'CodeBucket' },
-    Key: { Ref: 'CodeKey' },
-    VersionId: { Ref: 'CodeVersion' },
-  });
-  assert.equal(build.RuntimeConfig.Runtime, 'nodejs24.x');
-  const service = revision.Properties.ServiceConfig;
-  assert.deepEqual(service.ExecutionRoleArn, {
-    'Fn::GetAtt': ['ExecutionRole', 'Arn'],
-  });
-  assert.ok(service.TimeoutSeconds <= 28, 'inside the 30 second origin wait');
-  assert.equal(service.MaxConcurrencyPerEnvironment, 8);
-  assert.deepEqual(service.EnvironmentVariables, {
-    LINKS_SITE: `https://${DOMAIN}`,
-    LINKS_MCP_CODE: { Ref: 'CodeKey' },
-  });
-  assert.deepEqual(revision.Properties.Description, { Ref: 'CodeKey' });
+  // The Linking Things MCP was retired on 2026-12-05 (the thingelstad.com
+  // MCP holds every link): nothing routes /mcp away from the site bucket,
+  // and the publisher holds no Lambda or links-mcp grant.
   assert.ok(
-    !service.EgressNetworkConnectorArn,
-    'the server reaches the public site only',
+    !site.Resources.Distribution.Properties.DistributionConfig.CacheBehaviors,
+    'the distribution has one behaviour, the site bucket',
   );
-
-  // The endpoint answers signed requests only, at a small rate and scale.
-  const endpoint = r.Endpoint.Properties;
-  assert.equal(endpoint.AuthType, 'IamAuth');
-  assert.equal(endpoint.EndpointType, 'HomeRegion');
-  assert.equal(endpoint.EndpointName, 'live');
-  assert.deepEqual(endpoint.RevisionWeights, [
-    { RevisionId: { 'Fn::GetAtt': ['Revision', 'RevisionId'] }, Weight: 100 },
-  ]);
-  // The smallest of each the endpoint accepts: a rate limit is 0 (closed),
-  // 100 to 1000 by hundreds or 2000 to 10000 by thousands, and at least two
-  // environments (the WebFunctionEndpoint template reference).
-  assert.deepEqual(endpoint.ThrottleConfig, { RateLimit: 100 });
-  assert.deepEqual(endpoint.ScalingConfig, { MaxEnvironments: 2 });
-  // The links-mcp-5xx alarm was retired November 3, 2026 too.
-  assert.deepEqual(
-    Object.values(r).filter((x) => x.Type === 'AWS::CloudWatch::Alarm'),
-    [],
-  );
-
-  // The site reaches it at /mcp* through a lambda OAC that signs every
-  // request, with nothing cached and no cookie or query string forwarded.
-  const oac = site.Resources.McpOriginAccess;
-  assert.equal(oac.Condition, 'HasMcp');
-  assert.deepEqual(oac.Properties.OriginAccessControlConfig, {
-    Name: { 'Fn::Sub': '${AWS::StackName}-mcp' },
-    OriginAccessControlOriginType: 'lambda',
-    SigningBehavior: 'always-amz-auth',
-    SigningProtocol: 'sigv4',
-  });
-  const dist = site.Resources.Distribution.Properties.DistributionConfig;
-  const [originIf, origin, none] = dist.Origins.find((o) => o['Fn::If'])[
-    'Fn::If'
-  ];
-  assert.equal(originIf, 'HasMcp');
-  assert.deepEqual(none, { Ref: 'AWS::NoValue' });
-  assert.equal(origin.Id, 'mcp');
-  assert.deepEqual(origin.DomainName, { Ref: 'McpOriginDomain' });
-  assert.deepEqual(origin.OriginAccessControlId, { Ref: 'McpOriginAccess' });
-  assert.equal(origin.CustomOriginConfig.OriginProtocolPolicy, 'https-only');
-  assert.deepEqual(origin.CustomOriginConfig.OriginSSLProtocols, ['TLSv1.2']);
-  const [behaviorIf, behaviors, noBehaviors] = dist.CacheBehaviors['Fn::If'];
-  assert.equal(behaviorIf, 'HasMcp');
-  assert.deepEqual(noBehaviors, { Ref: 'AWS::NoValue' });
-  assert.equal(behaviors.length, 1, 'one extra behaviour, /mcp*');
-  const [behavior] = behaviors;
-  assert.equal(behavior.PathPattern, '/mcp*');
-  assert.equal(behavior.TargetOriginId, 'mcp');
-  assert.ok(!behavior.FunctionAssociations, 'no edge function on /mcp');
-  assert.deepEqual(behavior.CachedMethods, ['GET', 'HEAD']);
-  assert.ok(behavior.AllowedMethods.includes('POST'));
-  const cache =
-    site.Resources[behavior.CachePolicyId.Ref].Properties.CachePolicyConfig;
-  assert.equal(cache.MinTTL, 0);
-  assert.equal(cache.DefaultTTL, 0);
-  assert.ok(cache.MaxTTL <= 1, 'nothing from /mcp is cached');
-  const key = cache.ParametersInCacheKeyAndForwardedToOrigin;
-  assert.equal(key.CookiesConfig.CookieBehavior, 'none');
-  assert.equal(key.QueryStringsConfig.QueryStringBehavior, 'none');
-  assert.equal(key.HeadersConfig.HeaderBehavior, 'none');
-  const forwarded =
-    site.Resources[behavior.OriginRequestPolicyId.Ref].Properties
-      .OriginRequestPolicyConfig;
-  assert.equal(forwarded.CookiesConfig.CookieBehavior, 'none');
-  assert.equal(forwarded.QueryStringsConfig.QueryStringBehavior, 'none');
-  assert.deepEqual(forwarded.HeadersConfig.Headers, [
-    'Origin',
-    'Content-Type',
-    'Accept',
-    'User-Agent',
-    'MCP-Protocol-Version',
-    'Mcp-Session-Id',
-  ]);
-
-  // The deploy's MCP actions, exactly, and only once the mcp stack exists.
-  const role = publisher.Resources.PublisherRole.Properties;
   assert.ok(
-    Array.isArray(role.Policies[1]['Fn::If']),
-    'the MCP grants wait for the mcp stack',
+    !/mcp|lambda/i.test(JSON.stringify(publisher)),
+    'the publisher has no MCP or Lambda grant',
   );
-  const [condition, policy, absent] = role.Policies[1]['Fn::If'];
-  assert.equal(condition, 'HasMcp');
-  assert.deepEqual(absent, { Ref: 'AWS::NoValue' });
-  assert.equal(policy.PolicyName, 'McpDelivery');
-  const lambda = `arn:\${AWS::Partition}:lambda:\${AWS::Region}:\${AWS::AccountId}:web-function/${STACK}`;
-  const granted = policy.PolicyDocument.Statement.map((s) => {
-    assert.equal(s.Effect, 'Allow');
-    return [s.Action, s.Resource['Fn::Sub'] ?? s.Resource, s.Condition];
-  });
-  assert.deepEqual(granted, [
-    [
-      ['s3:PutObject', 's3:GetObject', 's3:GetObjectVersion'],
-      'arn:${AWS::Partition}:s3:::${McpCodeBucket}/mcp/*',
-      undefined,
-    ],
-    [
-      [
-        'cloudformation:DescribeStacks',
-        'cloudformation:DescribeStackEvents',
-        'cloudformation:CreateChangeSet',
-        'cloudformation:DescribeChangeSet',
-        'cloudformation:ExecuteChangeSet',
-        'cloudformation:DeleteChangeSet',
-      ],
-      `arn:\${AWS::Partition}:cloudformation:\${AWS::Region}:\${AWS::AccountId}:stack/${STACK}/*`,
-      undefined,
-    ],
-    [
-      ['lambda:CreateWebFunctionRevision', 'lambda:GetWebFunction'],
-      lambda,
-      undefined,
-    ],
-    [['lambda:GetWebFunctionRevision'], `${lambda}/revision/*`, undefined],
-    [
-      ['lambda:GetWebFunctionEndpoint', 'lambda:UpdateWebFunctionEndpoint'],
-      `${lambda}/endpoint/*`,
-      undefined,
-    ],
-    [
-      ['iam:PassRole'],
-      { Ref: 'McpExecutionRoleArn' },
-      { StringEquals: { 'iam:PassedToService': 'lambda.amazonaws.com' } },
-    ],
-    // CloudFormation resolves the revision's ExecutionRoleArn (a GetAtt on the
-    // role) with the deploy's own credentials, so the deploy may read that
-    // one role. Without it a revision swap fails at "Unable to retrieve Arn
-    // attribute for AWS::IAM::Role" (2026-10-24).
-    [['iam:GetRole'], { Ref: 'McpExecutionRoleArn' }, undefined],
-  ]);
-  assert.ok(
-    !JSON.stringify(policy).match(/DeleteObject|PutResourcePolicy|:\*"/),
-    'the deploy cannot delete code or change who may invoke the endpoint',
-  );
+  assert.ok(!deployment.stacks.mcp, 'there is no links-mcp stack');
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -590,6 +344,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     );
   validate(await readInfra());
   console.log(
-    'One private retained versioned bucket, HTTPS through OAC, a path-only cache key, a log without client addresses, a main-only OIDC role, and an IAM-only MCP endpoint behind the distribution validated.',
+    'One private retained versioned bucket, HTTPS through OAC, a path-only cache key, a log without client addresses, and a main-only OIDC role validated.',
   );
 }

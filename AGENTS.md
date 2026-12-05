@@ -2,7 +2,9 @@
 
 **Linking Things.** Every link Jamie Thingelstad has saved to Pinboard since 2005, as a
 database: one page per link, and what connects them. It lives at
-https://links.thingelstad.xyz/, the MCP server at `/mcp`. The design is `docs/DIRECTION.md` and the data contract
+https://links.thingelstad.xyz/. Agents read every link through the thingelstad.com MCP
+(`https://librarian.thingelstad.com/mcp`); the Linking Things MCP was retired on
+2026-12-05 and `/mcp/` is a page that says so. The design is `docs/DIRECTION.md` and the data contract
 is `docs/DATA.md`; read them before changing structure, URLs or data.
 
 - Built with Astro and TypeScript on the POAP pattern (`poap.thingelstad.xyz`): static
@@ -18,7 +20,7 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   `tools/README.md`). Never edit it by hand. `src/lib/data.ts` is the only module that reads `data/links` and
   `data/derived`, and everything derived (hosts, years, weeks, appearances, mentions,
   saved twice, kinds) is derived there, in memory.
-- **Public bookmark path.** `docs/BOOKMARKS.md` and hop 23 cover Feedbin-confirmed public captures and the private S3 inbox. The single `links-publisher` CodeBuild job combines the approved canonical snapshot with the full durable inbox into a build-local `data/derived/bookmarks.json`. Content arrivals make no Git commits. Canonical records and newer full snapshots control edits, privacy and deletion. This path never runs enrichment or the issue join. GitHub main promotes tested versioned source packages using OIDC; only the AWS publisher deploys the website and MCP. `tools/publication-context.mjs` verifies its role, project and current approved release before writes.
+- **Public bookmark path.** `docs/BOOKMARKS.md` and hop 23 cover Feedbin-confirmed public captures and the private S3 inbox. The single `links-publisher` CodeBuild job combines the approved canonical snapshot with the full durable inbox into a build-local `data/derived/bookmarks.json`. Content arrivals make no Git commits. Canonical records and newer full snapshots control edits, privacy and deletion. This path never runs enrichment or the issue join. GitHub main promotes tested versioned source packages using OIDC; only the AWS publisher deploys the website. `tools/publication-context.mjs` verifies its role, project and current approved release before writes.
 - **Issue source and bounded repair.** The default `join_issues.py` fetches Weekly main once into a temporary repository, resolves a full revision and reads only that exported tree. A failed source fetch leaves the derived join untouched; a successful process exit alone is not freshness. Explicit `--archive` remains for offline fixtures and isolated CI checkouts. The nightly uses this same default. Jamie lifted WT354's worked-example hold on 2026-10-28: "the hold repair was to use it as a test which we are now ready to do...". The bounded repair adds only derived issue associations through normal PR/CI/publication, with public issue/search evidence and a destination receipt. Bookmarks and unrelated data stay unchanged.
 - **Bus join, off.** `sync-join.yml` still defaults to a credential-free rehearsal; real work additionally requires `SYNC_JOIN_APPROVED=true`. The bounded manual repair above does not enable that workflow, a bus subscriber or any credential. The sync stack removed its subscriber scaffolding on 2026-10-27, so nothing on the bus starts the workflow. Do not run a publishing replay to verify the issue source.
 - **Enrichment.** `src/lib/enrichment.ts` is the only module that reads
@@ -53,7 +55,7 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   `~/Library/Application Support/links.thingelstad.xyz/vectors/`. Topic names are
   `content/topics.md`.
 - **Kinds** (`src/lib/kinds.ts`): every link has one, from its host and path alone,
-  first rule wins, "page" is the rest. The browser search and the MCP server import
+  first rule wins, "page" is the rest. The browser search imports
   the same file, so it takes no Node imports. Adding a kind adds a `/kinds/<kind>/`
   URL.
 - **Voice** (`src/lib/voice.ts`): who a note speaks for, read from the note's form
@@ -62,7 +64,7 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   the page excerpts the bookmarklet saved before 2017 were quoted at the source on
   2026-10-24. `agent` is provenance, read from the `_agent` tag the OpenClaw
   `pinboard-enrichment` skill adds to every note it writes, never from the text. The
-  site, the twins, the llms files and the MCP label with it.
+  site, the twins and the llms files label with it.
 - **The database.** `npm run db` (`tools/build_db.py`, stdlib only) writes
   `public/links.db` from the JSON; `npm run build` runs it first. It is gitignored,
   deterministic, and facts only like the pages. The site never reads it.
@@ -81,10 +83,10 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   `/surprise/` (a noindex door to a random
   record), `/about/`, the feeds (`feed.xml` and
   `feed.json` at the root and under each host, kind and topic page) and `/links.json`,
-  `/hosts.json`, `/issues.json`, `/links.db`, `/llms.txt`, `/mcp` and `/mcp/health`. Kudos,
-  feed readers, the Librarian, WT Builder and MCP clients depend on them.
+  `/hosts.json`, `/issues.json`, `/links.db`, `/llms.txt` and `/mcp/` (the retired MCP's
+  page). Kudos, feed readers, the Librarian and WT Builder depend on them.
   `src/lib/paths.ts` is the one place they are formed; `src/lib/data.ts` re-exports
-  it for the pages and the MCP server imports it directly.
+  it for the pages.
 - **`/llms.txt`** (`llmsTxt()` in `src/lib/dataset.ts`) keeps the shape llmstxt.org's
   reference parser reads: prose only above the first `##`, then every line under a
   heading (`###` too) is one `- [name](url): notes` item, one link, no brackets in the
@@ -93,38 +95,26 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
 - **Search grammar** (`src/lib/search-grammar.ts`): parsing a query (words,
   "phrases", -exclusions, `site:`, `year:`, `wt:`, `kind:`), the rule that keeps
   only real matches (a bare word by its first three letters, a "quoted" word whole),
-  and `onHost`, what `site:` takes in (the host and the hosts under it), which the MCP
-  server and the suggestions' counts use too. The browser search and the MCP server's
-  `links_search` both import it, and both search the same Pagefind index, so the site
-  and the MCP find the same links; the MCP alone puts whole-word matches first
-  (`wholeWords`), the browser shows the index's order. Change the grammar there, never
+  and `onHost`, what `site:` takes in (the host and the hosts under it), which the
+  suggestions' counts use too. The browser search shows the index's order. Change the grammar there, never
   in either caller. No Node imports. The box's suggestions (`src/lib/suggest.ts`, shown by
   `src/scripts/suggest.ts`) read the word at the cursor with its `tokenAt` and suggest
   from `/search/suggest.json`, the search page's own file (not a fixed URL, not part
   of the dataset); `validate:site` checks it against `/hosts.json` and `/issues.json`.
-- **The MCP server** (`src/mcp/`; DIRECTION.md, "Agents and the MCP";
-  `docs/deployment.md`, "The MCP server") is read-only, with no authentication, no
-  model, no state and no keys. It reads only what the site publishes, over HTTPS: the
-  three data files (`/links.json`, `/issues.json`, `/hosts.json`, revalidated by ETag
-  every ten minutes), the Pagefind index, and for `resources/read` a link's Markdown
-  twin or `/llms.txt`: never `data/`, never enrichment, never a bucket.
-  Its answers carry what the JSON twins carry and nothing more (no `hash`, `meta` or
-  enrichment field, nothing about whether a link works), and its reader-facing text
-  (tool names and descriptions, notes, the `/mcp` page) follows the Pinboard rule
-  below; `tests/mcp-server.test.mjs` checks both on every answer. A change to a tool's
-  name, arguments or result shape bumps `SERVER_VERSION` in `src/mcp/tools.ts`.
-  `npm run mcp:package` writes `.build/mcp/` (ignored); main deploys it after the site
-  only when the bundle's contents change (the key hashes the entries' names and
-  contents, so the same files key the same on any machine; `npm run mcp:plan` shows
-  what a deploy would do). That deploy swaps the revision and nothing else: a change to
-  `infra/mcp.json`, or to any `infra/*.json`, never goes live from a merge. It needs
+- **The Linking Things MCP is retired** (2026-12-05; Jamie: "Yep. Let's do that"). The
+  thingelstad.com MCP, the Librarian's server at `https://librarian.thingelstad.com/mcp`,
+  holds every link (`source_kind: link`, ids `link-<id>`), so the site's own server, its
+  `links-mcp` stack and the `/mcp*` behaviour went. `/mcp/` is a static page that says
+  so (`src/pages/mcp/index.astro`); a POST to `/mcp` reaches the site bucket, which
+  takes GET and HEAD only, and gets the 404 page. The code is in git history before
+  that date. `docs/DIRECTION.md`, "Agents and the MCP", has why it was built and why it
+  went. Any `infra/*.json` change never goes live from a merge: it needs
   `npm run infra:plan`, a review, and `npm run infra:apply` on Jamie's go (below).
 - **Times** are stored in UTC and shown in US Central, and years, months, weeks and
   the quote of the day turn over in Central too. Feed dates are Central with the real offset
   (RFC 822 in RSS, RFC 3339 in JSON Feed).
 - **Reader-facing text never names Pinboard** (Jamie, 2026-10-23: "nobody needs to
-  know pinboard exists"): pages, twins, feeds, llms files and the MCP server's tools,
-  notes and page. Code comments and the docs may. Nor does any page say whether a
+  know pinboard exists"): pages, twins, feeds and llms files. Code comments and the docs may. Nor does any page say whether a
   link still works; links are not checked.
 - **Prose is content.** The front page's quotes are `content/quotes.md` (format at the
   top of the file); a malformed entry fails the build with its line number. `/about/`
@@ -171,10 +161,9 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   `npm run sites:check`, `npm run validate:infra`, `npm run validate:data`,
   `npm run build`, `npm run validate:site` and `npm run test:ci-browser` before
   pushing. Chromium for screenshots: `npx playwright install chromium`.
-- **Hosting** is S3 and CloudFront in four stacks plus `links-mcp`, the MCP server's
-  Lambda Web Function behind the same distribution (`infra/`), plus `links-publisher`,
+- **Hosting** is S3 and CloudFront in four stacks (`infra/`), plus `links-publisher`,
   the single AWS CodeBuild publisher. GitHub main promotes tested source packages
-  through its OIDC role; only CodeBuild deploys the site and MCP; `docs/deployment.md` has the stacks, the
+  through its OIDC role; only CodeBuild deploys the site; `docs/deployment.md` has the stacks, the
   bootstrap, the DNS records and what a deploy uploads, removes and invalidates. The
   `links-site` distribution uses the shared `edge` web ACL (projects-sysadmin `edge-waf`
   stack; rules count only until tuned). A new

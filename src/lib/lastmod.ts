@@ -15,6 +15,7 @@
 // link was saved is not seen here, only in the collection's change stamp.
 import {
   aboutPath,
+  mcpPath,
   absolute,
   appearances,
   hostPath,
@@ -96,6 +97,8 @@ const pages = new Map<string, number>([
   ['/issues/', newest(issues.map((issue) => issue.date))],
   ['/stats/', collection],
   [aboutPath, collection],
+  // The retired MCP's page (src/pages/mcp/index.astro), written that day.
+  [mcpPath, Date.parse('2026-12-05T18:00:00Z')],
 ]);
 for (const link of links) pages.set(linkPath(link.id), linkDate.get(link.id)!);
 for (const [host, list] of linksByHost)
