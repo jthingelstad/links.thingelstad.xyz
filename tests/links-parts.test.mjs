@@ -1,21 +1,23 @@
 // The collection in parts (src/lib/dataset.ts): one part a Central year and
 // the index that lists them. The parts read in the index's order are
-// /links.json's rows, record for record. Run: npm test.
+// every link newest first, record for record. /links.json is the index.
+// Run: npm test.
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { test } from 'node:test';
+import * as data from '../src/lib/data.ts';
 import {
-  linksDocument,
+  linkRow,
   linksIndex,
   linksIndexDocument,
   linksParts,
 } from '../src/lib/dataset.ts';
 
 const generated = '2026-12-05T20:00:00.000Z';
-const full = JSON.parse(linksDocument(generated));
+const full = { count: data.newest.length, links: data.newest.map(linkRow) };
 const index = linksIndex(generated);
 
-test('the parts in the index order are every row of /links.json, in order', () => {
+test('the parts in the index order are every link, newest first', () => {
   const joined = linksParts().flatMap((part) => JSON.parse(part.text).links);
   assert.equal(joined.length, full.links.length);
   assert.deepEqual(joined, full.links);
