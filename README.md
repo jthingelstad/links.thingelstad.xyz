@@ -40,7 +40,8 @@ Everything a page shows is also data, built with the pages:
   beside the blog, The Weekly Thing and the podcast. It signs readers in
   (https://thingy.thingelstad.com/connect/ has the steps). A call reads saved links
   when it names `source_kind: link`; a link's id there is `link-` and the same twelve
-  characters as its page here (`/links/<id>/`).
+  characters as its page here (`/links/<id>/`). `get_source` takes that id, the link's
+  page here, or the saved page's own address.
 
 ## Analytics
 
