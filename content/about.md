@@ -57,8 +57,8 @@ tracking tags, would feel almost subversive now."
 Static pages, built with [Astro](https://astro.build/) and searched with
 [Pagefind](https://pagefind.app/). Every link's page has a JSON twin and a
 Markdown twin. There are feeds for the newest links and for every host and every
-kind, [llms.txt](/llms.txt) files for language models, every link in
-[links.json](/links.json), and the same public data as one SQLite file,
+kind, [llms.txt](/llms.txt) files for language models, every link as JSON in a
+file per year listed in [an index](/years/links.json), and the same public data as one SQLite file,
 [links.db](/links.db). Agents find every link in the
 [thingelstad.com MCP](/mcp/), beside the blog, the newsletter and the podcast.
 

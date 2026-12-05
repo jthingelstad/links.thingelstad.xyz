@@ -88,6 +88,7 @@ Adapted from poap.thingelstad.xyz's validator. It checks:
   names the shards the build read, as it does for the build.
 """
 
+import hashlib
 import json
 import math
 import os
@@ -602,6 +603,72 @@ def load_json(name, problems):
         return {}
 
 
+# A part past this is too big to read in one go and to compress (CloudFront
+# compresses up to 10 MB); the largest, 2008, was under 1 MB on 2026-12-05.
+PART_LIMIT = 4_000_000
+PART_KEYS = ["version", "site", "year", "count", "links"]
+INDEX_PART_KEYS = ["year", "url", "count", "bytes", "first_saved", "last_saved", "sha256"]
+
+
+def check_parts(everything, rows, problems):
+    """/years/links.json lists the parts newest year first; each part's bytes
+    and sha256 are the built file's, and the parts read in the index's order
+    are /links.json's rows, record for record, in its order."""
+    index = load_json("years/links.json", problems)
+    if not index:
+        return
+    if (
+        index.get("version") != 2
+        or index.get("site") != SITE
+        or index.get("generated") != everything.get("generated")
+        or index.get("count") != len(rows)
+    ):
+        problems.append("years/links.json: version, site, generated or count wrong")
+    saved = [row.get("saved") for row in rows]
+    if index.get("first_saved") != min(saved, default=None) or index.get(
+        "last_saved"
+    ) != max(saved, default=None):
+        problems.append("years/links.json: first_saved or last_saved wrong")
+    joined, years = [], []
+    for entry in index.get("parts", []):
+        year = entry.get("year")
+        years.append(year)
+        name = f"years/{year}/links.json"
+        if list(entry) != INDEX_PART_KEYS or entry.get("url") != f"{SITE}/{name}":
+            problems.append(f"years/links.json: the entry for {year} is not in shape")
+            continue
+        try:
+            raw = (DIST / name).read_bytes()
+        except OSError:
+            problems.append(f"{name}: missing")
+            continue
+        if entry["bytes"] != len(raw) or entry["sha256"] != hashlib.sha256(raw).hexdigest():
+            problems.append(f"{name}: bytes or sha256 is not the index's")
+        if len(raw) > PART_LIMIT:
+            problems.append(f"{name}: {len(raw)} bytes, past {PART_LIMIT}")
+        part = json.loads(raw)
+        links = part.get("links", [])
+        if (
+            list(part) != PART_KEYS
+            or part["version"] != 2
+            or part["site"] != SITE
+            or part["year"] != year
+            or part["count"] != len(links)
+            or len(links) != entry["count"]
+        ):
+            problems.append(f"{name}: not in shape, or its count is not the index's")
+        if links and (
+            entry["first_saved"] != links[-1].get("saved")
+            or entry["last_saved"] != links[0].get("saved")
+        ):
+            problems.append(f"{name}: first or last save is not the index's")
+        joined.extend(links)
+    if years != sorted(years, reverse=True) or len(set(years)) != len(years):
+        problems.append("years/links.json: the parts are not one per year, newest first")
+    if joined != rows:
+        problems.append("years/<yyyy>/links.json: the parts are not /links.json's rows in order")
+
+
 def check_dataset(data_links, newest, host_pages, twin_kinds, problems):
     """links.json is lossless and Pinboard-shaped, then permalink and kind;
     hosts and issues match."""
@@ -624,6 +691,8 @@ def check_dataset(data_links, newest, host_pages, twin_kinds, problems):
                 f"links.json: {row['id']} has kind {row['kind']!r},"
                 f" its twin {twin_kinds.get(row['id'])!r}"
             )
+
+    check_parts(everything, rows, problems)
 
     # /sync-fact.json's collection facts, which Sync reads, are /links.json's.
     fact = load_json("sync-fact.json", problems).get("links") or {}

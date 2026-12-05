@@ -72,6 +72,11 @@ export const aboutPath = '/about/';
 // Every record for language models, a file per year beside the year's page
 // (dataset.ts).
 export const yearLlmsPath = (year: number) => `${yearPath(year)}llms.txt`;
+// The collection as JSON in parts (src/lib/dataset.ts, "The collection in
+// parts"): every link saved in one Central year, /years/<yyyy>/links.json,
+// and the index that lists the parts, /years/links.json.
+export const yearLinksPath = (year: number) => `${yearPath(year)}links.json`;
+export const linksIndexPath = '/years/links.json';
 // The newest links as a page, the site feed's links.
 export const newestPath = '/newest/';
 // The sky (DIRECTION.md, "The sky"): every link a star, on the front page

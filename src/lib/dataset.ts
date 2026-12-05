@@ -8,6 +8,7 @@
 // Pinboard's fields in Pinboard's order, plus its permalink, so the site is a
 // lossless, Pinboard-shaped copy of every public bookmark. Then its kind
 // (kinds.ts), for the Librarian, after the Pinboard fields so they never move.
+import { createHash } from 'node:crypto';
 import {
   type Link,
   type MirrorLink,
@@ -31,6 +32,7 @@ import {
   linkMarkdownPath,
   linkPath,
   links,
+  linksIndexPath,
   linksByKind,
   mcpPath,
   THINGELSTAD_MCP,
@@ -39,6 +41,7 @@ import {
   number,
   plural,
   site,
+  yearLinksPath,
   yearLlmsPath,
   years,
 } from './data.ts';
@@ -78,15 +81,86 @@ const envelope = (generated: string, count: number) => ({
   count,
 });
 
+// One link's row, in /links.json and in the parts alike.
+export const linkRow = (link: Link) => ({
+  ...Object.fromEntries(mirrorFields.map((field) => [field, link[field]])),
+  permalink: absolute(linkPath(link.id)),
+  kind: link.kind,
+});
+
 // Newest first, as Pinboard's own posts/all returns them.
 export function linksDocument(generated = builtAt) {
-  const rows = newest.map((link) => ({
-    ...Object.fromEntries(mirrorFields.map((field) => [field, link[field]])),
-    permalink: absolute(linkPath(link.id)),
-    kind: link.kind,
-  }));
+  const rows = newest.map(linkRow);
   return rowsDocument(envelope(generated, rows.length), 'links', rows);
 }
+
+// The collection in parts (Jamie, 2026-12-05: "I think links.json should be
+// split into multiples files with an index. It is too much data."). One part
+// a Central year, /years/<yyyy>/links.json, holding that year's rows exactly
+// as /links.json has them, newest first; and the index, /years/links.json,
+// listing the parts newest year first, so the parts read in the index's order
+// are /links.json's rows in its order. A part carries no build time, so its
+// bytes, and the sha256 the index gives for it, change only when its links
+// do: a reader keeps the hashes it last read and fetches only the parts whose
+// hash moved. Measured 2026-12-05, the largest part (2008) is under 1 MB and
+// /links.json was 11.2 MB, past the 10 MB CloudFront compresses.
+export const LINKS_INDEX_VERSION = 2;
+
+export interface LinksPart {
+  year: number;
+  path: string;
+  links: Link[]; // newest first
+  text: string;
+  bytes: number;
+  sha256: string;
+}
+
+let parts: LinksPart[] | undefined;
+export function linksParts(): LinksPart[] {
+  parts ??= [...years].reverse().map((year) => {
+    const list = newest.filter((link) => link.year === year);
+    const text = rowsDocument(
+      { version: LINKS_INDEX_VERSION, site, year, count: list.length },
+      'links',
+      list.map(linkRow),
+    );
+    return {
+      year,
+      path: yearLinksPath(year),
+      links: list,
+      text,
+      bytes: Buffer.byteLength(text),
+      sha256: createHash('sha256').update(text).digest('hex'),
+    };
+  });
+  return parts;
+}
+
+export function linksIndex(generated = builtAt) {
+  const list = linksParts();
+  return {
+    version: LINKS_INDEX_VERSION,
+    site,
+    generated,
+    count: newest.length,
+    first_saved: counts.first ?? null,
+    last_saved: counts.last ?? null,
+    about:
+      'Every public link in parts, one per Central year saved, newest year first. Each part is {version, site, year, count, links}, its links newest first with the fields /links.json gives. Read the parts in this order for every link newest first; keep each sha256 and fetch only the parts whose hash changed.',
+    parts: list.map((part) => ({
+      year: part.year,
+      url: absolute(part.path),
+      count: part.links.length,
+      bytes: part.bytes,
+      first_saved: part.links.at(-1)?.saved ?? null,
+      last_saved: part.links[0]?.saved ?? null,
+      sha256: part.sha256,
+    })),
+  };
+}
+
+export const linksIndexDocument = (generated = builtAt) =>
+  `${JSON.stringify(linksIndex(generated), null, 2)}\n`;
 
 // Most links first, as /hosts/ lists them.
 export function hostsDocument(generated = builtAt) {
@@ -230,7 +304,8 @@ export function llmsTxt() {
     '',
     '## Data',
     '',
-    `- [Every link](${a(datasetPath.links)}): ${number(counts.links)} public links, newest first, with every field as saved (id, hash, url, title, note, saved, tags, toread, meta), then the permalink and the kind`,
+    `- [Every link, in parts](${a(linksIndexPath)}): the index of the collection as JSON in parts, one a year, ${number(counts.links)} public links; each part holds a year's links newest first with every field as saved (id, hash, url, title, note, saved, tags, toread, meta), then the permalink and the kind, and the index gives each part's address, count, size, first and last save and sha256. The way to read the whole collection`,
+    `- [Every link](${a(datasetPath.links)}): ${number(counts.links)} public links in one file, newest first, the same rows as the parts; it is over 11 MB, so read the parts`,
     `- [Hosts](${a(datasetPath.hosts)}): every host with its number of links, the first and latest saved, and its page`,
     `- [Weekly Thing issues](${a(datasetPath.issues)}): the links each of ${number(counts.issues)} issues of The Weekly Thing carried, joined to the saved links`,
     `- [JSON Feed](${a(feedPath('json'))}): the newest ${FEED_SIZE} links; every host page and every kind page has its own at \`feed.json\` under its path, as in \`/hosts/<host>/feed.json\` and \`/kinds/video/feed.json\``,

@@ -82,7 +82,8 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   twin (`/on/MM-DD.json`, which thingelstad.xyz's Linking Things gadget reads),
   `/surprise/` (a noindex door to a random
   record), `/about/`, the feeds (`feed.xml` and
-  `feed.json` at the root and under each host, kind and topic page) and `/links.json`,
+  `feed.json` at the root and under each host, kind and topic page) `/years/links.json` and
+  `/years/<yyyy>/links.json` (the collection in parts), `/links.json`,
   `/hosts.json`, `/issues.json`, `/links.db`, `/llms.txt` and `/mcp/` (the retired MCP's
   page). Kudos, feed readers, the Librarian and WT Builder depend on them.
   `src/lib/paths.ts` is the one place they are formed; `src/lib/data.ts` re-exports
