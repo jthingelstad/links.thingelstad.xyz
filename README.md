@@ -23,16 +23,15 @@ Everything a page shows is also data, built with the pages:
 - `/feed.xml` (RSS 2.0) and `/feed.json` (JSON Feed 1.1): the newest 50 links. Every
   host page has its own pair, `/hosts/<host>/feed.xml` and `/hosts/<host>/feed.json`.
   Dates are US Central with the real offset.
-- `/years/links.json` and `/years/<yyyy>/links.json`: the collection in parts, the way
-  to read it. Each part holds one Central year's records exactly as `/links.json` has
-  them, newest first; the index (`version` 2) lists the parts newest year first with
+- `/links.json` (and `/years/links.json`, the same file) and `/years/<yyyy>/links.json`:
+  the collection in parts. Each part holds one Central year's records, newest first,
+  with Pinboard's fields in Pinboard's order (`id, hash, url, title, note, saved, tags,
+toread, meta`) plus its `permalink` and its `kind` (`src/lib/kinds.ts`); the index
+  (`version` 2) lists the parts newest year first with
   each one's url, count, bytes, first and last save and sha256, so a reader fetches only
   the parts whose hash changed (Jamie, 2026-12-05: "I think links.json should be split
   into multiples files with an index. It is too much data.").
-- `/links.json`: every public record in one file (11.2 MB, past the 10 MB CloudFront
-  compresses; read the parts instead), newest first, with Pinboard's fields in
-  Pinboard's order (`id, hash, url, title, note, saved, tags, toread, meta`) plus its
-  `permalink` and its `kind` (`src/lib/kinds.ts`). `/hosts.json` (host, count, first,
+- `/hosts.json` (host, count, first,
   last, url) and `/issues.json` (the Weekly Thing join, with each issue's page here).
 - `/links.db`: the same public data as one SQLite file (`tools/build_db.py`).
 - `/llms.txt` (llmstxt.org), which lists `/years/<yyyy>/llms.txt`: every record saved

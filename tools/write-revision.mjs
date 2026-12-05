@@ -15,7 +15,8 @@ try {
 } catch (error) {
   if (error.code !== 'ENOENT') throw error;
 }
-const records = JSON.parse(await fs.readFile('dist/links.json', 'utf8'));
+// /links.json is the index of the parts; its count is every link.
+const index = JSON.parse(await fs.readFile('dist/links.json', 'utf8'));
 await fs.writeFile(
   'dist/revision.json',
   JSON.stringify({
@@ -23,7 +24,7 @@ await fs.writeFile(
     ...(release ? { release: release.id } : {}),
     builtAt: new Date().toISOString(),
     pinboardUpdated: sync.updated,
-    links: records.links.length,
+    links: index.count,
     headers: headersFingerprint,
   }) + '\n',
 );
