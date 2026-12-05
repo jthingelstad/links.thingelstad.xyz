@@ -625,6 +625,16 @@ def check_dataset(data_links, newest, host_pages, twin_kinds, problems):
                 f" its twin {twin_kinds.get(row['id'])!r}"
             )
 
+    # /sync-fact.json's collection facts, which Sync reads, are /links.json's.
+    fact = load_json("sync-fact.json", problems).get("links") or {}
+    last_saved = max((row.get("saved", "") for row in rows), default=None)
+    if fact != {
+        "count": len(rows),
+        "last_saved": last_saved,
+        "generated": everything.get("generated"),
+    }:
+        problems.append("sync-fact.json: links is not /links.json's count, newest save and time")
+
     hosts = load_json("hosts.json", problems).get("hosts", [])
     if len(hosts) != len(host_pages) or sum(h.get("count", 0) for h in hosts) != len(by_id):
         problems.append(f"hosts.json: {len(hosts)} hosts for {len(host_pages)} host pages")

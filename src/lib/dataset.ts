@@ -69,8 +69,8 @@ function rowsDocument(
   return `${opening},${JSON.stringify(key)}:[\n${body}\n]}\n`;
 }
 
-// One build time for the three files.
-const builtAt = new Date().toISOString();
+// One build time for the three files (and /sync-fact.json's links.generated).
+export const builtAt = new Date().toISOString();
 const envelope = (generated: string, count: number) => ({
   site,
   generated,
