@@ -4,20 +4,22 @@ import {
   bookmarkStars,
   importedChange,
   issues,
+  links,
 } from '../lib/data';
+import { builtAt } from '../lib/dataset';
+import { syncFact } from '../lib/sync-fact';
 
-export const GET: APIRoute = () => {
-  const latest = issues
-    .filter((issue) => Number.isSafeInteger(issue.number))
-    .toSorted((a, b) => (b.number ?? 0) - (a.number ?? 0))[0];
-  return new Response(
-    JSON.stringify({
-      version: 1,
-      link: importedChange ? { id: importedChange, at: importedChange } : null,
-      issue: latest ? { id: String(latest.number), at: latest.date } : null,
-      stars: bookmarkStars,
-      bookmark_captures: bookmarkCaptureIds,
-    }) + '\n',
+export const GET: APIRoute = () =>
+  new Response(
+    JSON.stringify(
+      syncFact({
+        importedChange,
+        issues,
+        links,
+        generated: builtAt,
+        stars: bookmarkStars,
+        captures: bookmarkCaptureIds,
+      }),
+    ) + '\n',
     { headers: { 'content-type': 'application/json; charset=utf-8' } },
   );
-};
