@@ -840,8 +840,8 @@ For links:
   moves only when its links do, and a reader fetches only the parts that changed. The
   parts read in the index's order are `/links.json`'s rows in its order
   (`tests/links-parts.test.mjs`, `tools/validate-site.py`). The parts are the way to
-  read the collection; `/links.json` is to become the index once the Librarian reads
-  the parts.
+  read the collection, and `/links.json` is the same index (until the swap it held every
+  link in one file, 11.2 MB at the end).
 - **One source per link**, `link-<id>`, `source_kind: "link"`, dated by the saved date.
   Things are undated; links are not, so the date-anchored tools (`on_this_day`,
   `archive_lens`, `compare_eras`) reach twenty-one years of links. The chunk text is

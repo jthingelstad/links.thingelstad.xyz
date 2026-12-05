@@ -41,7 +41,9 @@ Adapted from poap.thingelstad.xyz's validator. It checks:
   JSON Feed 1.1, newest first, with Central dates that carry their offset,
   each item a record; the site pair holds the newest 50 links; every host page
   has its pair;
-- /links.json is every record exactly as data/links has it, plus its
+- /links.json and /years/links.json are the same index of the collection in
+  parts; the parts, /years/<yyyy>/links.json, read in the index's order, are
+  every record newest first, exactly as data/links has it, plus its
   permalink and then its kind, the same as its JSON twin's; /hosts.json and
   /issues.json match the pages and the join;
 - /on/MM-DD.json, each of the 366 day pages' JSON twin, lists every link saved
@@ -610,25 +612,18 @@ PART_KEYS = ["version", "site", "year", "count", "links"]
 INDEX_PART_KEYS = ["year", "url", "count", "bytes", "first_saved", "last_saved", "sha256"]
 
 
-def check_parts(everything, rows, problems):
-    """/years/links.json lists the parts newest year first; each part's bytes
-    and sha256 are the built file's, and the parts read in the index's order
-    are /links.json's rows, record for record, in its order."""
+def check_parts(problems):
+    """/years/links.json lists the parts newest year first, and /links.json is
+    the same file; each part's bytes and sha256 are the built file's. Returns
+    the index and the parts' rows joined in the index's order."""
     index = load_json("years/links.json", problems)
+    try:
+        if (DIST / "links.json").read_bytes() != (DIST / "years/links.json").read_bytes():
+            problems.append("links.json: not the same index as years/links.json")
+    except OSError as error:
+        problems.append(f"links.json: missing ({error})")
     if not index:
-        return
-    if (
-        index.get("version") != 2
-        or index.get("site") != SITE
-        or index.get("generated") != everything.get("generated")
-        or index.get("count") != len(rows)
-    ):
-        problems.append("years/links.json: version, site, generated or count wrong")
-    saved = [row.get("saved") for row in rows]
-    if index.get("first_saved") != min(saved, default=None) or index.get(
-        "last_saved"
-    ) != max(saved, default=None):
-        problems.append("years/links.json: first_saved or last_saved wrong")
+        return {}, []
     joined, years = [], []
     for entry in index.get("parts", []):
         year = entry.get("year")
@@ -665,44 +660,47 @@ def check_parts(everything, rows, problems):
         joined.extend(links)
     if years != sorted(years, reverse=True) or len(set(years)) != len(years):
         problems.append("years/links.json: the parts are not one per year, newest first")
-    if joined != rows:
-        problems.append("years/<yyyy>/links.json: the parts are not /links.json's rows in order")
+    if index.get("version") != 2 or index.get("site") != SITE or index.get("count") != len(joined):
+        problems.append("years/links.json: version, site or count wrong")
+    saved = [row.get("saved") for row in joined]
+    if index.get("first_saved") != min(saved, default=None) or index.get(
+        "last_saved"
+    ) != max(saved, default=None):
+        problems.append("years/links.json: first_saved or last_saved wrong")
+    return index, joined
 
 
 def check_dataset(data_links, newest, host_pages, twin_kinds, problems):
-    """links.json is lossless and Pinboard-shaped, then permalink and kind;
+    """The parts are lossless and Pinboard-shaped, then permalink and kind;
     hosts and issues match."""
     by_id = {link["id"]: link for link in data_links}
-    everything = load_json("links.json", problems)
-    rows = everything.get("links", [])
-    if everything.get("site") != SITE or everything.get("count") != len(data_links):
-        problems.append(f"links.json: site or count wrong ({len(rows)} rows)")
+    index, rows = check_parts(problems)
+    if index.get("count") != len(data_links):
+        problems.append(f"years/links.json: count wrong ({len(rows)} rows)")
     if [row.get("id") for row in rows] != newest:
-        problems.append("links.json: not every record, newest first")
+        problems.append("years/<yyyy>/links.json: not every record, newest first")
     for row in rows:
         link = by_id.get(row.get("id"))
         same = link is not None and all(row.get(f) == link[f] for f in MIRROR_FIELDS)
         if not same or list(row) != MIRROR_FIELDS + ["permalink", "kind"] or (
             row["permalink"] != f"{SITE}/links/{row['id']}/"
         ):
-            problems.append(f"links.json: {row.get('id')} is not its record as data/links has it")
+            problems.append(f"parts: {row.get('id')} is not its record as data/links has it")
         elif row["kind"] != twin_kinds.get(row["id"]):
             problems.append(
-                f"links.json: {row['id']} has kind {row['kind']!r},"
+                f"parts: {row['id']} has kind {row['kind']!r},"
                 f" its twin {twin_kinds.get(row['id'])!r}"
             )
 
-    check_parts(everything, rows, problems)
-
-    # /sync-fact.json's collection facts, which Sync reads, are /links.json's.
+    # /sync-fact.json's collection facts, which Sync reads, are the index's.
     fact = load_json("sync-fact.json", problems).get("links") or {}
     last_saved = max((row.get("saved", "") for row in rows), default=None)
     if fact != {
         "count": len(rows),
         "last_saved": last_saved,
-        "generated": everything.get("generated"),
+        "generated": index.get("generated"),
     }:
-        problems.append("sync-fact.json: links is not /links.json's count, newest save and time")
+        problems.append("sync-fact.json: links is not the index's count, newest save and time")
 
     hosts = load_json("hosts.json", problems).get("hosts", [])
     if len(hosts) != len(host_pages) or sum(h.get("count", 0) for h in hosts) != len(by_id):
@@ -1021,7 +1019,12 @@ def check_site_urls(problems):
     files names a built file."""
     names = ("links.json", "hosts.json", "issues.json", "llms.txt")
     inside = set()
-    files = [DIST / name for name in names] + year_llms_files() + sorted(DIST.rglob("feed.*"))
+    files = (
+        [DIST / name for name in names]
+        + sorted(DIST.glob("years/*/links.json"))
+        + year_llms_files()
+        + sorted(DIST.rglob("feed.*"))
+    )
     for file in files:
         if file.exists():
             # A sentence may end just after a URL; no path here ends in . or ,
@@ -1486,7 +1489,7 @@ def main():
         f" links, {len(seen)} sitemap URLs ({len(noindex)} thin pages noindex);"
         f" links, metadata and sitemap valid; {len(records)} record h-entries and"
         f" {feed_pages} list h-feeds;"
-        f" {feeds + 2 * len(kind_counts)} feeds, links.json, hosts.json, issues.json,"
+        f" {feeds + 2 * len(kind_counts)} feeds, links.json and its parts, hosts.json, issues.json,"
         f" {on_days} on-this-day JSON files,"
         f" search/suggest.json ({suggested[0]} hosts, {suggested[1]} issues),"
         f" the sky ({len(stars)} stars, each record's nearest five), llms.txt and"

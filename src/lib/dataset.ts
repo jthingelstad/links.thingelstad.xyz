@@ -1,10 +1,11 @@
 // The whole public dataset as files (DIRECTION.md, "If Pinboard went away"
-// and "The Librarian"): /links.json, /hosts.json and /issues.json, and the
+// and "The Librarian"): the collection in parts with its index (/links.json
+// and /years/links.json), /hosts.json and /issues.json, and the
 // doorway for language models, /llms.txt (https://llmstxt.org), with every
 // record in a file per year, /years/<yyyy>/llms.txt. Every URL comes from
 // data.ts.
 //
-// links.json keeps each record exactly as data/links/<yyyy>.json has it,
+// A part keeps each record exactly as data/links/<yyyy>.json has it,
 // Pinboard's fields in Pinboard's order, plus its permalink, so the site is a
 // lossless, Pinboard-shaped copy of every public bookmark. Then its kind
 // (kinds.ts), for the Librarian, after the Pinboard fields so they never move.
@@ -81,25 +82,19 @@ const envelope = (generated: string, count: number) => ({
   count,
 });
 
-// One link's row, in /links.json and in the parts alike.
+// One link's row in a part: Pinboard's fields, then the permalink and kind.
 export const linkRow = (link: Link) => ({
   ...Object.fromEntries(mirrorFields.map((field) => [field, link[field]])),
   permalink: absolute(linkPath(link.id)),
   kind: link.kind,
 });
 
-// Newest first, as Pinboard's own posts/all returns them.
-export function linksDocument(generated = builtAt) {
-  const rows = newest.map(linkRow);
-  return rowsDocument(envelope(generated, rows.length), 'links', rows);
-}
-
 // The collection in parts (Jamie, 2026-12-05: "I think links.json should be
 // split into multiples files with an index. It is too much data."). One part
-// a Central year, /years/<yyyy>/links.json, holding that year's rows exactly
-// as /links.json has them, newest first; and the index, /years/links.json,
-// listing the parts newest year first, so the parts read in the index's order
-// are /links.json's rows in its order. A part carries no build time, so its
+// a Central year, /years/<yyyy>/links.json, holding that year's rows newest
+// first; and the index, /years/links.json and /links.json alike, listing the
+// parts newest year first, so the parts read in the index's order are every
+// link newest first, as /links.json held them in one file until the swap. A part carries no build time, so its
 // bytes, and the sha256 the index gives for it, change only when its links
 // do: a reader keeps the hashes it last read and fetches only the parts whose
 // hash moved. Measured 2026-12-05, the largest part (2008) is under 1 MB and
@@ -146,7 +141,7 @@ export function linksIndex(generated = builtAt) {
     first_saved: counts.first ?? null,
     last_saved: counts.last ?? null,
     about:
-      'Every public link in parts, one per Central year saved, newest year first. Each part is {version, site, year, count, links}, its links newest first with the fields /links.json gives. Read the parts in this order for every link newest first; keep each sha256 and fetch only the parts whose hash changed.',
+      'Every public link in parts, one per Central year saved, newest year first. Each part is {version, site, year, count, links}, its links newest first, each with the Pinboard fields (id, hash, url, title, note, saved, tags, toread, meta), then permalink and kind. Until December 2026 /links.json held every link in one file; it is this index now. Read the parts in this order for every link newest first; keep each sha256 and fetch only the parts whose hash changed.',
     parts: list.map((part) => ({
       year: part.year,
       url: absolute(part.path),
@@ -305,7 +300,7 @@ export function llmsTxt() {
     '## Data',
     '',
     `- [Every link, in parts](${a(linksIndexPath)}): the index of the collection as JSON in parts, one a year, ${number(counts.links)} public links; each part holds a year's links newest first with every field as saved (id, hash, url, title, note, saved, tags, toread, meta), then the permalink and the kind, and the index gives each part's address, count, size, first and last save and sha256. The way to read the whole collection`,
-    `- [Every link](${a(datasetPath.links)}): ${number(counts.links)} public links in one file, newest first, the same rows as the parts; it is over 11 MB, so read the parts`,
+    `- [Every link](${a(datasetPath.links)}): the same index, at the address that held every link in one file until December 2026`,
     `- [Hosts](${a(datasetPath.hosts)}): every host with its number of links, the first and latest saved, and its page`,
     `- [Weekly Thing issues](${a(datasetPath.issues)}): the links each of ${number(counts.issues)} issues of The Weekly Thing carried, joined to the saved links`,
     `- [JSON Feed](${a(feedPath('json'))}): the newest ${FEED_SIZE} links; every host page and every kind page has its own at \`feed.json\` under its path, as in \`/hosts/<host>/feed.json\` and \`/kinds/video/feed.json\``,

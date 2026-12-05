@@ -147,10 +147,14 @@ test('feed text is escaped for XML', () => {
   assert.ok(rss.includes('a=1&amp;amp;b=2'));
 });
 
-test('links.json is every record exactly as data/links has it, then permalink and kind', () => {
-  const doc = JSON.parse(dataset.linksDocument('2026-10-23T00:00:00.000Z'));
-  assert.deepEqual(Object.keys(doc), ['site', 'generated', 'count', 'links']);
-  assert.equal(doc.count, raw.length);
+test('the parts are every record exactly as data/links has it, then permalink and kind', () => {
+  const doc = {
+    links: dataset.linksParts().flatMap((part) => JSON.parse(part.text).links),
+  };
+  assert.equal(doc.links.length, raw.length);
+  const index = JSON.parse(dataset.linksIndexDocument('x'));
+  assert.equal(index.version, 2);
+  assert.equal(index.count, raw.length);
   const byId = new Map(raw.map((link) => [link.id, link]));
   for (const row of doc.links) {
     const { permalink, kind, ...mirror } = row;
