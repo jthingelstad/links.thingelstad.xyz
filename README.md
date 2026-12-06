@@ -2,7 +2,7 @@
 
 Every link Jamie Thingelstad has saved to Pinboard since 2005, as a database: one page
 per link, and what connects them. Astro, TypeScript and Pagefind, static. Agents
-read every link through the thingelstad.com MCP (`https://librarian.thingelstad.com/mcp`).
+read every link through the thingelstad.com MCP (`https://mcp.thingelstad.com/mcp`).
 
 ```sh
 npm install
@@ -42,9 +42,9 @@ toread, meta`) plus its `permalink` and its `kind` (`src/lib/kinds.ts`); the ind
   click away; `/sky/#<id>` opens on one link. On a phone, or without WebGL, it is one
   link at a time with its neighbours as doors.
 - `/mcp/` says the Linking Things MCP is retired (2026-12-05) and points to the
-  thingelstad.com MCP, `https://librarian.thingelstad.com/mcp`, which holds every link
-  beside the blog, The Weekly Thing and the podcast. It signs readers in
-  (https://thingy.thingelstad.com/connect/ has the steps). A call reads saved links
+  thingelstad.com MCP, `https://mcp.thingelstad.com/mcp`, which holds every link
+  beside the blog, The Weekly Thing and the podcast. It has its own sign-in for
+  Weekly Thing subscribers (https://mcp.thingelstad.com/connect/ has the steps). A call reads saved links
   when it names `source_kind: link`; a link's id there is `link-` and the same twelve
   characters as its page here (`/links/<id>/`). `get_source` takes that id, the link's
   page here, or the saved page's own address.

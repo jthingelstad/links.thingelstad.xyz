@@ -62,12 +62,18 @@ export const datasetPath = {
 // page's own file, shaped for it, not part of the dataset.
 export const suggestPath = '/search/suggest.json';
 // Where the Linking Things MCP was until it was retired on 2026-12-05: a page
-// now (src/pages/mcp/index.astro) that points to the thingelstad.com MCP, the
-// Librarian's server, which holds every link.
+// now (src/pages/mcp/index.astro) that points to the thingelstad.com MCP, which
+// holds every link. The MCP has been its own project at mcp.thingelstad.com
+// since 2026-12-06, with its own sign-in.
 export const mcpPath = '/mcp/';
-export const THINGELSTAD_MCP = 'https://librarian.thingelstad.com/mcp';
+// The server's address, shown for copying into a client, so it never carries a
+// ref. Links to the MCP's pages do (thingelstad.com AGENTS.md, "Links between
+// the sites").
+export const THINGELSTAD_MCP = 'https://mcp.thingelstad.com/mcp';
+export const THINGELSTAD_MCP_HOME =
+  'https://mcp.thingelstad.com/?ref=links-about';
 export const THINGELSTAD_MCP_CONNECT =
-  'https://thingy.thingelstad.com/connect/?ref=links-about';
+  'https://mcp.thingelstad.com/connect/?ref=links-about';
 export const aboutPath = '/about/';
 // Every record for language models, a file per year beside the year's page
 // (dataset.ts).
