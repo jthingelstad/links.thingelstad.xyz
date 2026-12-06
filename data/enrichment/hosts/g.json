@@ -7443,6 +7443,42 @@
    "webmention": null
   }
  },
+ "gotpqc.com": {
+  "checked": "2026-12-06T06:30:30Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "209.126.35.87"
+   ],
+   "aaaa": [
+    "2604:cac0:a104::1"
+   ],
+   "cname": null,
+   "ns": [
+    "ns0.haproxy.com",
+    "ns1.haproxy.com",
+    "ns2.haproxy.com",
+    "ns3.haproxy.com"
+   ],
+   "mx": false
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-06T06:30:30Z",
+   "title": "Got PQC?",
+   "generator": null,
+   "feeds": [],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "gotyourback.space": {
   "checked": "2026-11-26T07:08:21Z",
   "method": "enrich_hosts",

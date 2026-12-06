@@ -1086,6 +1086,38 @@
    "error": "timeout"
   }
  },
+ "unkernel.dev": {
+  "checked": "2026-12-06T06:30:36Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "216.150.1.1"
+   ],
+   "aaaa": [],
+   "cname": null,
+   "ns": [
+    "cris.ns.cloudflare.com",
+    "gracie.ns.cloudflare.com"
+   ],
+   "mx": false
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-06T06:30:36Z",
+   "title": "unkernel",
+   "generator": null,
+   "feeds": [],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "unkey.dev": {
   "checked": "2026-11-29T07:30:20Z",
   "method": "enrich_hosts",

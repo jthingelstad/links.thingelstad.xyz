@@ -8333,26 +8333,39 @@
   "meta": "0871a13cb9751554c5fa9f9fbc8e59eb"
  },
  {
+  "id": "1c6edb5252b8",
+  "hash": "1c6edb5252b8672429146892bb8636c5",
+  "url": "https://sourceforge.net/projects/planetkubbscoringapp/",
+  "title": "PlanetKubb Scoring App download",
+  "note": "I had no idea that Kubb Canada started an Android app in 2013 to score games in the notation [Garrick](https://garrickvanburen.com) and I made for Planet Kubb. It took thirteen more years, but that notation finally has an app: [Kubb: Pitchside](https://throwingwood.com/pitchside/?ref=wt356).",
+  "saved": "2026-11-24T17:43:17Z",
+  "tags": [
+   "_brief"
+  ],
+  "toread": false,
+  "meta": "5e13a510062c3eec976fef60ff7a908a"
+ },
+ {
   "id": "d643a616ab12",
   "hash": "d643a616ab125073b5b4a26e9f178640",
   "url": "https://blog.bambulab.com/easy-in-hand-pro-in-every-scan-bambu-lab-introduces-the-s1-3d-scanner/",
   "title": "Bambu Lab introduces the S1 3D scanner",
-  "note": "",
+  "note": "3D printing is moving quickly and using AI to help create your own models is a big unlock. If Bambu can bring a low-cost and \"good enough\" 3D scanner to market that would be pretty cool.",
   "saved": "2026-11-26T15:34:25Z",
   "tags": [],
   "toread": false,
-  "meta": "192479732512e87e7b06cf543d2755f9"
+  "meta": "dcc49d0272f47f5ffddbc133871bf9a2"
  },
  {
   "id": "659c73568a90",
   "hash": "659c73568a907ee41b211184b7667e09",
   "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
   "title": "Update on a security incident involving 1Password’s backend systems.",
-  "note": "",
+  "note": "I've been a user of 1Password for years. You never want to read about a security incident related to your password manager. However, with the right encryption held with client-controlled keys it is a non-event.",
   "saved": "2026-11-30T22:26:58Z",
   "tags": [],
   "toread": false,
-  "meta": "78c1fbb6fe2151d0d9e7634fe99c79ca"
+  "meta": "c5366891696c20dd0e0c3072ccafec9d"
  },
  {
   "id": "56ea7c97d0f5",
@@ -8372,31 +8385,33 @@
   "title": "Trump Made Up to $15M on Nvidia Stock After Huang’s Return",
   "note": "",
   "saved": "2026-11-30T22:34:25Z",
-  "tags": [],
+  "tags": [
+   "_exclude"
+  ],
   "toread": false,
-  "meta": "b851165693f4dcdcaea05488821355c8"
+  "meta": "a68cafc7064d265b9482c59dee200c11"
  },
  {
   "id": "97524791fcca",
   "hash": "97524791fcca721d1881c1169299e591",
   "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
   "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-  "note": "",
+  "note": "MCP is continuing to mature and advance. In many ways MCP is becoming much more than API ever was and more of the general agentic interface. It isn't just about data, it is much more. MCP is the \"first user experience\" for agents.",
   "saved": "2026-11-30T22:35:12Z",
   "tags": [],
   "toread": false,
-  "meta": "e4c5b0676683e3f45361d926c5e5cb4b"
+  "meta": "f277bf22e184552bb3212a078e488cdd"
  },
  {
   "id": "e1ac3ecb59b2",
   "hash": "e1ac3ecb59b2334e7b312a8ccd70fe38",
   "url": "https://www.berkshirehathaway.com/dec0126.pdf",
   "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
-  "note": "",
+  "note": "Buffett definitely \"left a dent in the universe\".",
   "saved": "2026-12-02T01:40:15Z",
   "tags": [],
   "toread": false,
-  "meta": "0fdb4b34a86069c736d8d521f7a6f6ed"
+  "meta": "a961bd289c9bbd9e1c65fc0c4b7b7288"
  },
  {
   "id": "60776763670f",
@@ -8413,12 +8428,12 @@
   "id": "8d869d22dc4c",
   "hash": "8d869d22dc4ce2ad2e5eb1561a901e70",
   "url": "https://developers.cloudflare.com/agents/model-context-protocol/guides/build-codemode-mcp-server/",
-  "title": "Build a Code Mode MCP server · Cloudflare Agents docs",
-  "note": "",
+  "title": "Build a Code Mode MCP server",
+  "note": "MCP servers can also let their user, the agent, write code to express the problem they are trying to solve.\n\n> A Code Mode MCP server lets any Model Context Protocol (MCP) client use model-written code without providing its own sandbox. Instead of advertising one tool per operation, the server exposes code execution as its tool interface and runs the generated JavaScript in an isolated Worker.\n\nThis is really wild to me.",
   "saved": "2026-12-04T01:50:47Z",
   "tags": [],
   "toread": false,
-  "meta": "3da55945d23bb78c01e9754691666a1c"
+  "meta": "598c7a64b42cc2f5999de302c9e1798c"
  },
  {
   "id": "ff0cf1a532e0",
@@ -8436,55 +8451,57 @@
   "hash": "cb0987e4c264f2fc85743ec47a6a401a",
   "url": "https://vitalik.eth.limo/general/2026/10/31/digital_minimalism.html",
   "title": "Digital minimalism",
-  "note": "",
+  "note": "You could really wrap this article into being more intentional and thoughtful about what we engage with. Vitalik hits on three areas: social media, cell data, and the web. His reasons for each are specific to that thing. My thoughts:\n\n- Few will be surprised that I believe his read on social media is far too charitable. I use no social media and would suggest everyone do the same. Vitalik's approach is to use a 3rd party front-end so that he in effect \"firewalls\" himself from the platforms’ terribleness. In my view this is just smoking a filtered cigarette. The stuff is still poison, wether through a filter, or through your 3rd party front-end.\n- His cell data minimalism I really liked. I find the general \"screen time\" concept to be far too generalized. \"Screen time\" to me feels like \"talking time\". Is there too much talking? Is it helpful talking? I think it is an overly broad concept. But \"connected time\" feels like something more specific. And intentionally disconnecting will change how you use a device. Using my phone for the calculator or to make a journal entry seems fine any time I want it. Using it to access the Internet is a whole different thing. Again being intentional makes sense. \n- Web minimalism is interesting and I think Vitalik's take here specifically around security is interesting. In general his assertion is to get as few steps and intermediaries between you and the thing you are doing. I agree. For a less technical person I think the best answer is that you never want to use the web without a content blocker. Sadly that is just a fact. If you tried to use email today without a spam filter it would be impossible. The Web has now reached the same place. It is still amazing, but I would never just trust a website to only put code and connections on them that I want. \n\nThe New Year is approaching. Perhaps a good time to reflect and think about minimalism patterns to adopt. I've been experimenting myself with some AI minimalism constraints.",
   "saved": "2026-12-04T01:51:36Z",
   "tags": [],
   "toread": false,
-  "meta": "002063ddb21ba381104d5346e6589a34"
+  "meta": "891f9271f0eff93cb589a5f06da1d4f5"
  },
  {
   "id": "b34100d44c84",
   "hash": "b34100d44c848e24c9701ba7e16fdc65",
   "url": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
   "title": "Bambu Lab P3C brings home its H3C technology at half the price",
-  "note": "",
+  "note": "3D printing is moving quickly and bringing these \"tool changing\" printers to the home market could change the market for them pretty meaningfully. They are still big and complicated, but they are getting more and more approachable by the release. It is still really hard to deal with multiple colors and materials. And when you think of the average user this is a big blocker. Tool changers remove a lot of those barriers.",
   "saved": "2026-12-04T01:52:10Z",
   "tags": [],
   "toread": false,
-  "meta": "71fbf9e68a0c6568adb32496ebed6bb7"
+  "meta": "d8bcd4383ba7668bb2a6453cf5b2584b"
  },
  {
   "id": "8aef545c81d1",
   "hash": "8aef545c81d177405d4a985416fd5404",
   "url": "https://futurism.com/space/voyager-1-communication-fails-light-day-from-earth",
   "title": "Voyager 1 Communication Fails Right as It Hits a Full Light-Day From Earth",
-  "note": "",
+  "note": "After an incredible 49 years in space Voyage 1 has gone quiet. The engineering achievement to make Voyager and for it to run this long is incredible. There should be a parade for the engineers that made it. An incredible and truly inspiring achievement. It made it more than **16 billion miles**, achieving a single Light-Day away from earth. 👏",
   "saved": "2026-12-04T01:52:15Z",
   "tags": [],
   "toread": false,
-  "meta": "4fe7080b844e9efc952dfaf8fc41f9da"
+  "meta": "3f7acaec35fa219738ee2dea74250a27"
  },
  {
   "id": "ea6379552d3b",
   "hash": "ea6379552d3ba0173a804c7f8b0ff3f6",
   "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
-  "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities | CISA",
+  "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
   "note": "",
   "saved": "2026-12-04T01:52:20Z",
-  "tags": [],
+  "tags": [
+   "_exclude"
+  ],
   "toread": false,
-  "meta": "95717583305c8ec3e2b8e86d33550ca1"
+  "meta": "f6aabba2b198132eada60223ecba4a24"
  },
  {
   "id": "43d4b9797c3a",
   "hash": "43d4b9797c3ac299308f6e32cf1d9139",
   "url": "https://infinitemac.org/monkey/",
   "title": "Infinite Monkey",
-  "note": "",
+  "note": "An original Macintosh in an emulator with a computer-use model using it. A fun little sandbox. OpenAI API key required to play. Not sure it is such a great idea to be pasting an OpenAI API key into a web browser. ",
   "saved": "2026-12-04T01:52:25Z",
   "tags": [],
   "toread": false,
-  "meta": "4412befa3bc224185f8168af8c18d552"
+  "meta": "fbd7dc1b33b8128a5c269d988aa4beeb"
  },
  {
   "id": "02d82fd4f8c0",
@@ -8493,9 +8510,11 @@
   "title": "Joint statement on transition to post-quantum cryptography",
   "note": "",
   "saved": "2026-12-04T02:34:25Z",
-  "tags": [],
+  "tags": [
+   "_exclude"
+  ],
   "toread": false,
-  "meta": "abc06695b8d384ae0df43d43cd2ff53e"
+  "meta": "11d934ee816bf7435c8d395a66ef3e9b"
  },
  {
   "id": "1fbdff909ede",
@@ -8504,9 +8523,11 @@
   "title": "Quoting Matthew Prince",
   "note": "",
   "saved": "2026-12-04T02:34:25Z",
-  "tags": [],
+  "tags": [
+   "_exclude"
+  ],
   "toread": false,
-  "meta": "7e2c0133fde71efada840bb5447b2dfe"
+  "meta": "cbb7189891855d93d4d28974dea7918c"
  },
  {
   "id": "26a0f4a8f1f7",
@@ -8524,11 +8545,11 @@
   "hash": "390ce2ccc54b80cd2c209deddd288b57",
   "url": "https://words.filippo.io/nsa-advisory/",
   "title": "What to Make of the NSA Advisory",
-  "note": "",
+  "note": "It is a **really big deal** when [CISA makes a joint statement](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) urging everyone to immediately most to [Post-quantum cryptography](https://en.wikipedia.org/wiki/Post-quantum_cryptography). And to add an exclamation point on the end Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle all joined in with their own announcements. [Cloudflare CEO even added more boost](https://simonwillison.net/2026/Dec/3/matthew-prince/).\n\nSo, what does this mean? Everything has to be inferred based on the announcement but this article does a good job \"reading between the lines\" to come to some specifics. As with all things cryptography there is no shallow-end of the pool and acronyms are how this stuff is communicated.\n\n> The summary is:\n> \n> 1. 256-bit elliptic curves (P-256 and Curve25519/X25519/Ed25519) are likely broken or significantly weaker than we thought;\n> 2. RSA and P-384 _might_ be fine as an interim solution, but attacks only get better and quantum computers are still coming, so they can only be a stopgap;\n> 3. ML-DSA and ML-KEM are doing fine and it's what we need to move to ASAP, much quicker than we had planned.\n\nNotably…\n\n> **They are _explicitly_ calling out the P-256 elliptic curve (by exclusion), and Ed25519 (which is the only EdDSA in the NIST specifications).** This implicates X25519/Curve25519/Ed25519 along with P-256.\n> \n> **They are _not_ calling out RSA.**\n\nValsorda ends with the four things that he is specifically taking action on.\n\nThis is not saying that encryption is over. There are tons of post-quantum encryption algorithms, thankfully. It is saying that you need to update and upgrade and as has been the case for a while we need to know what mechanisms are no longer effective. \n\nIt will be interesting to learn what the actual threat is here:\n\n1. Did AI find an attack vector that was previously unknown?\n2. Did AI use quantum computers to actually do this? Quantum machines can be accessed via cloud services so access is easier than one might think.\n3. Did AI find a novel way to use existing technology to shortcut key finding.",
   "saved": "2026-12-04T02:34:25Z",
   "tags": [],
   "toread": false,
-  "meta": "66cb1392c6f454e7bd40132a4e72fe8c"
+  "meta": "9502c33e81df558eaed7150c6422f0f0"
  },
  {
   "id": "67daf3d7b47a",
@@ -8537,9 +8558,11 @@
   "title": "Cryptographic Algorithm Plans and Recommendations",
   "note": "",
   "saved": "2026-12-04T02:34:25Z",
-  "tags": [],
+  "tags": [
+   "_exclude"
+  ],
   "toread": false,
-  "meta": "511724de10415be87be71ca23e4cfac2"
+  "meta": "1fb74ca8f6d5001e1d07f3094646ec50"
  },
  {
   "id": "8d05515c5ba3",
@@ -8556,12 +8579,12 @@
   "id": "7f16483779b4",
   "hash": "7f16483779b4d3b2dad8c536a0271249",
   "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-  "title": "AI is Now Smarter than Me | the singularity is nearer",
+  "title": "AI is Now Smarter than Me",
   "note": "",
   "saved": "2026-12-04T03:34:25Z",
   "tags": [],
   "toread": false,
-  "meta": "404fc3ae8aeafdb66073fb37712a19de"
+  "meta": "37f20d023fd1e26995f14fdd7f2fb2ab"
  },
  {
   "id": "80f2ea2a806a",
@@ -8586,26 +8609,28 @@
   "meta": "ddedb4c3b8d59e68c2632ada445e4080"
  },
  {
-  "id": "3a4528dfb4a9",
-  "hash": "3a4528dfb4a990c5ad3291e0be7d32af",
-  "url": "https://github.com/pithings/unkernel",
+  "id": "20e0bc09d36d",
+  "hash": "20e0bc09d36dd6c663f0a24e7e3126f3",
+  "url": "https://unkernel.dev",
   "title": "unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
-  "note": "",
+  "note": "I've actually been doing some work close to [WebAssembly](https://webassembly.org) for [Throwing Wood](https://throwingwood.com). It is pretty incredible what you can do with it, including running Linux in your browser! The [Github project](https://github.com/pithings/unkernel) has the details.",
   "saved": "2026-12-04T04:34:25Z",
-  "tags": [],
+  "tags": [
+   "_brief"
+  ],
   "toread": false,
-  "meta": "90c287b648e25d9c4f4cd54f10a11141"
+  "meta": "ba8d174ce9f7fc0944f0d1a79280e04d"
  },
  {
   "id": "e4e98e03afb2",
   "hash": "e4e98e03afb29abb81523bfd2dcbfb3f",
   "url": "https://fat16.asciitweezers.com/",
   "title": "Understanding FAT16 – an interactive filesystem explainer",
-  "note": "",
+  "note": "Most folks these days are using solid state disks and barely even know that filesystems are a thing since they just put stuff in the cloud. But for those of us \"of a certain age\" we have memories of running a disk defragmenter and gaining a mild sense of accomplishment when the disk when from a scattered mess to a tightly organized collection of files. I love these kind of interactive walkthroughs that make it easy to understand something esoteric like a filesystem.",
   "saved": "2026-12-04T04:34:25Z",
   "tags": [],
   "toread": false,
-  "meta": "09ace2c00fc79e4a747e54d7a00d10ea"
+  "meta": "50e392aed92f526b20ddac5cc5429b28"
  },
  {
   "id": "10362b327e0b",
@@ -8622,44 +8647,68 @@
   "id": "3b828e0370f2",
   "hash": "3b828e0370f2ddf01ec603861351ba02",
   "url": "https://www.nature.com/articles/d41586-026-03875-6",
-  "title": "Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists | Nature",
+  "title": "Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists",
   "note": "",
   "saved": "2026-12-04T05:04:25Z",
-  "tags": [],
+  "tags": [
+   "_exclude"
+  ],
   "toread": false,
-  "meta": "ac319ad4a5a3313c7fde9afb3151a529"
+  "meta": "c67312dc0caa899209ed3bc147f85b88"
  },
  {
   "id": "57194ca2d7ca",
   "hash": "57194ca2d7ca67cbf3df8057070651a8",
   "url": "https://martincmartin.github.io/slidev-stem/watches/article/1/",
   "title": "How a Mechanical Watch Keeps Time - Piece by piece, in interactive 3D",
-  "note": "",
+  "note": "Another delightful interactive web exploration.",
   "saved": "2026-12-04T05:04:25Z",
   "tags": [],
   "toread": false,
-  "meta": "605237dff4f14ac19d5f810220afd769"
+  "meta": "6b8e1b4ec4dd7893f8d6a725195e8b7a"
  },
  {
   "id": "ccb3f2ca1fd7",
   "hash": "ccb3f2ca1fd7bd0a3c5776e983de6f4e",
   "url": "https://jogostraw.com/collections/jogo/products/jogo-the-coffee-brewing-straw",
-  "title": "Jogo® – The Brew Straw for Coffee and Tea | Jogo Straw – JoGo Straw",
-  "note": "",
+  "title": "Jogo – The Brew Straw for Coffee and Tea",
+  "note": "What a strange little \"filter straw\". Any new coffee thing usually gets my attention. The general approach here is just throw grounds in water and drink through a straw. For camping I suppose, but your going to over extract the coffee with this approach.",
   "saved": "2026-12-04T05:04:25Z",
   "tags": [],
   "toread": false,
-  "meta": "1c5987d857e7af03944ba862e8f6a01e"
+  "meta": "e04e4fa2695cd1e05fc3262494c8b97c"
  },
  {
   "id": "df1f915d7a9a",
   "hash": "df1f915d7a9a2a3ec5670ccf9fc8f338",
   "url": "https://tinysfo.com/",
   "title": "Tiny SFO",
-  "note": "",
+  "note": "This is wild to just sit and watch for a bit. Watching planes move around on the tarmac in what suggests to be near realtime? I'm watching American 402 take off to DFW right now. Its like SimCity but real. 🤯",
   "saved": "2026-12-04T05:04:25Z",
   "tags": [],
   "toread": false,
-  "meta": "5a63ee869271ec600080c725b9115a97"
+  "meta": "b06681cedd93961409178f18308368d0"
+ },
+ {
+  "id": "513e1e9a7be3",
+  "hash": "513e1e9a7be305eeceaa2bba47bcd609",
+  "url": "https://tarides.com/blog/2026-11-26-wax/",
+  "title": "Wax: A User-Friendly Syntax for WebAssembly | Tarides",
+  "note": "",
+  "saved": "2026-12-06T05:13:26Z",
+  "tags": [],
+  "toread": false,
+  "meta": "a6ca7b24725ac911d104ae7cfd13aa4d"
+ },
+ {
+  "id": "5dc844f5a7ad",
+  "hash": "5dc844f5a7ada581361d7297a314a093",
+  "url": "https://www.gotpqc.com/",
+  "title": "Got PQC?",
+  "note": "",
+  "saved": "2026-12-06T05:13:26Z",
+  "tags": [],
+  "toread": false,
+  "meta": "c095680d07d2825f0934fdebb54d9464"
  }
 ]

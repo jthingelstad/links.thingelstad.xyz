@@ -1125,6 +1125,47 @@
    "webmention": null
   }
  },
+ "tarides.com": {
+  "checked": "2026-12-06T06:30:32Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "51.159.177.4"
+   ],
+   "aaaa": [
+    "2001:bc8:1210:2f8e:dc00:ff:fe4f:24bf"
+   ],
+   "cname": null,
+   "ns": [
+    "ns-162-c.gandi.net",
+    "ns-220-b.gandi.net",
+    "ns-224-a.gandi.net"
+   ],
+   "mx": true
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-06T06:30:32Z",
+   "title": "OCaml Development, Consulting and Training | Tarides",
+   "generator": null,
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://tarides.com/feed.xml",
+     "title": "Tarides RSS Feed"
+    }
+   ],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "tarunreddy.bearblog.dev": {
   "checked": "2026-11-29T07:02:02Z",
   "method": "enrich_hosts",
