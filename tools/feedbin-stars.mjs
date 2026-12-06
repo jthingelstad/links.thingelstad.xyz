@@ -126,6 +126,10 @@ export async function run({
     }
   } catch (error) {
     report.error = error?.message ?? 'The import failed.';
+    // A throw mid-import or mid-handoff leaves `next` behind the checkpoints
+    // already written (a capture receipt, say). The journal on disk is the
+    // latest good state; keep it, so a retry only re-sends the wake-up.
+    if (!preview) next = (await readJournal(file)) ?? next;
   }
   if (preview) {
     log(JSON.stringify(report));

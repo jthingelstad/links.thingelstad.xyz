@@ -199,6 +199,45 @@ test('a Feedbin outage keeps the journal, counts the run and fails only at the s
   assert.equal(recovered.report.run_failures, 0);
 });
 
+test('a refused wake-up keeps the capture receipts already checkpointed', async () => {
+  const file = await journalFile();
+  const services = aws();
+  services.eventBridge.put = async () => ({
+    FailedEntryCount: 1,
+    Entries: [{ ErrorCode: 'InternalFailure' }],
+  });
+  const { report, fail } = await run({
+    argv: ['--first-run'],
+    env,
+    file,
+    request: feed,
+    aws: services,
+    pinboard: pinboard(),
+    log: quiet,
+  });
+  assert.equal(fail, false);
+  assert.match(report.error, /wake-up/);
+  assert.equal(services.calls.stored.length, 2);
+  const journal = JSON.parse(await fs.readFile(file, 'utf8'));
+  assert.equal(journal.run_failures, 1);
+  const items = Object.values(journal.items);
+  assert.equal(items.length, 2);
+  assert.ok(items.every((item) => item.handoff?.key.startsWith('bookmarks/')));
+  // The retry re-sends only the wake-up: no second capture of either star.
+  const retry = aws();
+  const again = await run({
+    env,
+    file,
+    request: feed,
+    aws: retry,
+    pinboard: pinboard(new Set(items.map((item) => item.url))),
+    log: quiet,
+  });
+  assert.equal(again.report.run_failures, 0);
+  assert.equal(retry.calls.stored.length, 0);
+  assert.equal(retry.calls.events.length, 1);
+});
+
 test('a preview looks up queued stars and writes nothing anywhere', async () => {
   const file = await journalFile();
   const state = JSON.stringify({
