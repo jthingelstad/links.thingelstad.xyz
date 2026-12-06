@@ -5,31 +5,63 @@ Things (hop 23). Astro, Pagefind and the public URL contract stay in place.
 Publication and enrichment are separate: public bookmarks can land before the
 nightly mirror and enrichment. Feedbin discovery remains a half-hour poll.
 
+## Where it runs
+
+Since 2026-12-05 the Feedbin half of this path runs on Otto, in this repository:
+`tools/feedbin-stars.mjs`, started every half hour by the otto-ops Dagu job
+`copy-feedbin-stars-to-pinboard` as the cloud-engineer identity. Until then it ran
+in the sync Lambda (sync.thingelstad.xyz), which was retired that day (Jamie:
+"Syncs objective was replaced by Dagu and our visibility tools. I love the idea of
+getting the pinboard to Feedbin into Dagu. Much better solution."). The modules
+came across unchanged with their tests: `tools/feedbin.mjs` (the strict RSS reader
+and the additive import), `tools/pinboard.mjs` (the paced client) and
+`tools/star-capture.mjs` (the inbox capture and wake-up).
+
+- **Credentials** come from `.env`, rendered from `.env.tpl` by otto-ops'
+  `render-env-files-from-1password`: `FEEDBIN_STARRED_FEED_URL` (the 1Password item
+  `Feedbin - wt-builder`; the address is a credential, never printed) and
+  `PINBOARD_API_TOKEN` (`Pinboard - shared`).
+- **The journal** is `~/Library/Application Support/links.thingelstad.xyz/feedbin-stars.json`
+  (mode 0600, outside git), carried over from Sync's private `facts/feedbin.json`. It
+  holds article identities, titles, URLs, first-observation times, confirmed save
+  receipts and capture pointers. A missing journal stops the run: `--first-run` is
+  for a deliberate fresh start only, since it would re-save any of the current fifty
+  stars that Jamie has since deleted from Pinboard.
+- **Settings** are the ones Jamie chose on 2026-10-27, fixed in `feedbinConfig`:
+  public bookmarks, no added tags, missing links from the current feed imported. An
+  unstar never deletes a bookmark; existing bookmarks keep every field.
+- **Failures.** A Feedbin, Pinboard, S3 or EventBridge failure keeps the queue for
+  the next run and counts in the journal's `run_failures`. The Dagu run fails (and
+  posts to #sysadmin-log) only at the sixth failure in a row, three hours, and once a
+  day after, so an outage posts once. Missing credentials or an unreadable journal
+  fail every run.
+- `node tools/feedbin-stars.mjs --preview` reads the feed and looks up the queued
+  stars at Pinboard, and writes nothing anywhere. Output is counts only.
+
 ## One publisher
 
-1. Sync reads the exact confirmed bookmark. Only explicit `shared=yes` with
+1. The Feedbin job reads the exact confirmed bookmark. Only explicit `shared=yes` with
    every canonical field can enter the private inbox. Its immutable SHA-256
    capture binds the Feedbin identity, exact URL, public record and observation
    time. Neither the raw account export nor a credential leaves the source.
-2. The inbox write precedes Sync's checkpoint and metadata-only
-   `pinboard/bookmarks-ready` event. Sync repeats the wake-up each half-hour
-   until a deployed fact acknowledges the capture.
+2. The inbox write precedes the job's checkpoint and metadata-only
+   `pinboard/bookmarks-ready` event on the `thingelstad-publishing` bus. The job
+   repeats the wake-up each half-hour until `/sync-fact.json` lists the capture
+   in `bookmark_captures`.
 3. An EventBridge rule in `links-publisher` starts one CodeBuild project with
    concurrent build limit one. It drains the durable inbox, imports into a
    build-local `data/derived/bookmarks.json`, validates data, builds Astro and
    Pagefind, validates every public output, and publishes the site.
    Content arrivals make no Git commits and trigger no GitHub workflow.
 4. The public fact carries processed capture hashes and star identities of
-   records currently present. A known previous 404, matching served fact and
-   exact public JSON twin permit a `links/received` event for that star.
-   Existing pages are baselines, never fabricated arrival measurements.
+   records currently present.
 5. Only after public verification succeeds does the publisher
    write its private success marker. Duplicate wake-ups then do nothing.
    A partially published build has no success marker and must finish on retry.
 
 The inbox and versioned approved source packages share the existing private
-`links-storage-inbox-<account>` bucket with separate IAM prefixes. Sync
-can write only `bookmarks/*`. GitHub main can write only `releases/current.zip`
+`links-storage-inbox-<account>` bucket with separate IAM prefixes. The Feedbin
+job writes only `bookmarks/*`, as cloud-engineer. GitHub main can write only `releases/current.zip`
 and start/watch this one project. Only the CodeBuild role can publish site
 objects and invalidate this distribution. (It also updated the Linking Things
 MCP's code revision until that MCP was retired on 2026-12-05.)
