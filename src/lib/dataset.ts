@@ -319,7 +319,7 @@ export function llmsTxt() {
     '',
     '## Agents',
     '',
-    `- [thingelstad.com MCP](${a(mcpPath)}): every link here is in the thingelstad.com MCP at ${THINGELSTAD_MCP}, as tools for an agent beside Jamie's blog, newsletter and podcast, with sign-in; a call reads saved links when it names \`source_kind: link\`, and a link's id there is \`link-\` and its twelve characters here; \`get_source\` takes that id, the link's page here or the saved page's own address. This page replaces the Linking Things MCP, retired 2026-12-05`,
+    `- [thingelstad.com MCP](${a(mcpPath)}): every link here is in the thingelstad.com MCP at ${THINGELSTAD_MCP}, as tools for an agent beside Jamie's blog, newsletter and podcast, with its own sign-in for Weekly Thing subscribers; a call reads saved links when it names \`source_kind: link\`, and a link's id there is \`link-\` and its twelve characters here; \`get_source\` takes that id, the link's page here or the saved page's own address. This page replaces the Linking Things MCP, retired 2026-12-05`,
     '',
     '## Pages',
     '',

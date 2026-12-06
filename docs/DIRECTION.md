@@ -867,8 +867,9 @@ For links:
 ## Agents and the MCP
 
 **Retired 2026-12-05.** The Librarian came to hold every public link (16,614 of
-16,637 that day), so its server, the thingelstad.com MCP at
-`https://librarian.thingelstad.com/mcp`, answers for them beside the blog, the
+16,637 that day), so its server, the thingelstad.com MCP (then at
+`https://librarian.thingelstad.com/mcp`; its own project at
+`https://mcp.thingelstad.com/mcp`, with its own sign-in, since 2026-12-06), answers for them beside the blog, the
 newsletter and the podcast: a call names `source_kind: link`, and a link's id there
 is `link-<id>`, the same twelve characters as its page here. The links MCP's own
 traffic was nearly all Sync's half-hourly probe (1,733 of 1,777 tool calls in the 30

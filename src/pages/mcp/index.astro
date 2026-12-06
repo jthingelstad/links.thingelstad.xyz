@@ -1,14 +1,16 @@
 ---
 // /mcp/: the Linking Things MCP was retired on 2026-12-05 (Jamie: "Yep.
 // Let's do that and see if can point any docs on linking things to the
-// librarian mcp"). Every link is in the thingelstad.com MCP, the Librarian's
-// server, so this page says where to go. Nothing answers a POST here now:
-// CloudFront sends /mcp to the site bucket, which takes GET and HEAD only.
+// librarian mcp"). Every link is in the thingelstad.com MCP, so this page says
+// where to go: its own project at mcp.thingelstad.com since 2026-12-06, with its
+// own sign-in. Nothing answers a POST here now: CloudFront sends /mcp to the
+// site bucket, which takes GET and HEAD only.
 import Layout from '../../layouts/Layout.astro';
 import { links } from '../../lib/data';
 import {
   THINGELSTAD_MCP,
   THINGELSTAD_MCP_CONNECT,
+  THINGELSTAD_MCP_HOME,
   linkPath,
 } from '../../lib/paths';
 // The first link saved, the example /llms.txt uses too.
@@ -22,13 +24,15 @@ const example = links[0].id;
   <h1 class="page-title">The Linking Things MCP is retired</h1>
   <p class="lede">
     Linking Things had its own MCP server at this address until December 2026.
-    Every link on this site is in the thingelstad.com MCP, beside Jamie's blog,
+    Every link on this site is in the
+    <a href={THINGELSTAD_MCP_HOME}>thingelstad.com MCP</a>, beside Jamie's blog,
     The Weekly Thing, his podcast and the things he has built.
   </p>
   <p>
     Add <code>{THINGELSTAD_MCP}</code> to your client as a remote MCP server. It
-    asks you to sign in; <a href={THINGELSTAD_MCP_CONNECT}>Connect</a> has the
-    steps.
+    has its own sign-in, for subscribers to The Weekly Thing: the address you
+    subscribe with, then a six-digit code sent to it, with no password.
+    <a href={THINGELSTAD_MCP_CONNECT}>Connect</a> has the steps for each client.
   </p>
   <p>
     It reads saved links only when a call asks for them: name

@@ -196,7 +196,8 @@ they are compressed. A client that sends no `Accept-Encoding`
 Linking Things ran a read-only MCP server at `/mcp` from 2026-10-24 to 2026-12-05: a
 Lambda Web Function in the `links-mcp` stack, behind the site's distribution on a
 `/mcp*` behaviour. Jamie retired it on 2026-12-05 ("Yep. Let's do that"): the
-thingelstad.com MCP (`https://librarian.thingelstad.com/mcp`, the Librarian's server)
+thingelstad.com MCP (then `https://librarian.thingelstad.com/mcp`, the Librarian's server;
+`https://mcp.thingelstad.com/mcp` since 2026-12-06)
 holds every link, and nearly all of this server's traffic was Sync's probe, which then
 read `/sync-fact.json` until Sync itself retired the same day. The code, the template (`infra/mcp.json`) and its tests are in
 git history before that date.

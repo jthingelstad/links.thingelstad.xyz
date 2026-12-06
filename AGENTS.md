@@ -3,7 +3,7 @@
 **Linking Things.** Every link Jamie Thingelstad has saved to Pinboard since 2005, as a
 database: one page per link, and what connects them. It lives at
 https://links.thingelstad.xyz/. Agents read every link through the thingelstad.com MCP
-(`https://librarian.thingelstad.com/mcp`); the Linking Things MCP was retired on
+(`https://mcp.thingelstad.com/mcp`); the Linking Things MCP was retired on
 2026-12-05 and `/mcp/` is a page that says so. The design is `docs/DIRECTION.md` and the data contract
 is `docs/DATA.md`; read them before changing structure, URLs or data.
 
@@ -103,11 +103,13 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   from `/search/suggest.json`, the search page's own file (not a fixed URL, not part
   of the dataset); `validate:site` checks it against `/hosts.json` and `/issues.json`.
 - **The Linking Things MCP is retired** (2026-12-05; Jamie: "Yep. Let's do that"). The
-  thingelstad.com MCP, the Librarian's server at `https://librarian.thingelstad.com/mcp`,
-  holds every link (`source_kind: link`, ids `link-<id>`; `get_source` takes that id, the
+  thingelstad.com MCP, at `https://mcp.thingelstad.com/mcp` (its own project with its
+  own sign-in since 2026-12-06; the Librarian's server at `librarian.thingelstad.com/mcp`
+  before that), holds every link (`source_kind: link`, ids `link-<id>`; `get_source` takes that id, the
   link's page URL or the saved page's own address), so the site's own server, its
   `links-mcp` stack and the `/mcp*` behaviour went. `/mcp/` is a static page that says
-  so (`src/pages/mcp/index.astro`); a POST to `/mcp` reaches the site bucket, which
+  so (`src/pages/mcp/index.astro`), and its address and Connect link are
+  `THINGELSTAD_MCP` and `THINGELSTAD_MCP_CONNECT` in `src/lib/paths.ts`; a POST to `/mcp` reaches the site bucket, which
   takes GET and HEAD only, and gets the 404 page. The code is in git history before
   that date. `docs/DIRECTION.md`, "Agents and the MCP", has why it was built and why it
   went. Any `infra/*.json` change never goes live from a merge: it needs
