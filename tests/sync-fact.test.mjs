@@ -1,5 +1,5 @@
-// /sync-fact.json (src/lib/sync-fact.ts): the receipt identities and the
-// collection facts Sync reads in place of the MCP's links_stats.
+// /sync-fact.json (src/lib/sync-fact.ts): the public identities and the
+// collection facts the publisher and the Feedbin job read back.
 // Run: npm test.
 import assert from 'node:assert/strict';
 import { test } from 'node:test';

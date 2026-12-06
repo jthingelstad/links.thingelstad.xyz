@@ -1,9 +1,11 @@
-// /sync-fact.json (docs/SYNC-RECEIPTS.md): what Sync reads to say whether
-// the site has the newest link and issue. `link` and `issue` are the receipt
-// identities tools/sync-receipt.mjs compares; `links` says what the public
-// collection holds (its count, its newest save and when /links.json was
-// generated), the facts Sync read from the MCP's links_stats until
-// 2026-12-05. No Node imports, so the tests can call it on small inputs.
+// /sync-fact.json: what the public site holds, read back after a deploy.
+// `link` and `issue` name the newest imported change and joined issue;
+// `links` says what the public collection holds (its count, its newest save
+// and when /links.json was generated); `stars` and `bookmark_captures` are the
+// public Feedbin star and capture identities, which tools/publish.mjs and
+// tools/feedbin-stars.mjs read to know a capture is live. Sync (retired
+// 2026-12-05) named the file and read it; the name stays because those two
+// read it. No Node imports, so the tests can call it on small inputs.
 
 export interface SyncFactInput {
   importedChange: string | null;

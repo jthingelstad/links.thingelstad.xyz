@@ -101,8 +101,8 @@ marker; duplicate wake-ups can then exit without rebuilding.
 For this migration use `npm run infra:plan -- --publisher-only` and
 `npm run infra:apply -- --publisher-only`; these touch only the new publisher and
 existing GitHub promotion role. Commit the generated publisher role ARN. The
-GitHub role loses its direct site, inbox and MCP grants. Sync's `ReceiverRoles`
-grants the publisher its existing received-event contract.
+GitHub role loses its direct site, inbox and MCP grants. (Sync's `ReceiverRoles`
+granted the publisher its received-event contract until Sync retired on 2026-12-05.)
 
 `npm run deploy:plan` prints what a deploy would do with any identity in the account and
 writes nothing.
@@ -197,8 +197,8 @@ Linking Things ran a read-only MCP server at `/mcp` from 2026-10-24 to 2026-12-0
 Lambda Web Function in the `links-mcp` stack, behind the site's distribution on a
 `/mcp*` behaviour. Jamie retired it on 2026-12-05 ("Yep. Let's do that"): the
 thingelstad.com MCP (`https://librarian.thingelstad.com/mcp`, the Librarian's server)
-holds every link, and nearly all of this server's traffic was Sync's probe, which now
-reads `/sync-fact.json`. The code, the template (`infra/mcp.json`) and its tests are in
+holds every link, and nearly all of this server's traffic was Sync's probe, which then
+read `/sync-fact.json` until Sync itself retired the same day. The code, the template (`infra/mcp.json`) and its tests are in
 git history before that date.
 
 What went: the `/mcp*` behaviour, its origin access control and policies on
