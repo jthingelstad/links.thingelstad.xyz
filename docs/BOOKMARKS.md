@@ -92,10 +92,11 @@ The nightly full mirror, enrichment and WT354 issue join remain as they were.
 `npm run infra:plan -- --publisher-only` reviews the publisher and GitHub
 promotion role; `npm run infra:apply -- --publisher-only` applies them using
 cloud-engineer. Commit the resulting live role ARN in `infra/deployment.json`.
-Grant that publisher role receipt permission through Sync's `ReceiverRoles`.
 Merge the reviewed publisher code and wait for its first approved release to
-publish before setting Sync's `LinksBookmarkMode=active`. Off disables future
-captures; it never deletes previously published records or the durable inbox.
+publish before the Feedbin job captures into the inbox. Stopping the job stops
+future captures; it never deletes previously published records or the durable
+inbox. (Until 2026-12-05 the publisher role also had Sync's receipt permission
+through its `ReceiverRoles`; that went with Sync.)
 
 Provider, storage and build failures retain work. EventBridge retries failed
 starts; pending captures cause further half-hour wake-ups. A failed code release
@@ -126,8 +127,8 @@ RSS, `/newest/`, and the downloadable SQLite database:
 | 5258533599 | 79b6ca584a93 |
 | 5244978813 | 7f3a627640ac |
 
-Sync's current star journey records the exact destination report at
-`2026-10-27T18:19:06Z` (`via: site-deploy`), and both star hops are fresh.
+Sync's star journey (Sync retired 2026-12-05) recorded the exact destination
+report at `2026-10-27T18:19:06Z` (`via: site-deploy`), and both star hops were fresh.
 The source star has no timestamp, so this creates no star-to-arrival lag.
 The global full-mirror stamp remains `2026-10-26T17:31:17Z` and the newest
 joined issue remains 353.

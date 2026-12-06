@@ -31,11 +31,6 @@ import {
   waitUntilInvalidationCompleted,
 } from '@aws-sdk/client-cloudfront';
 import { GetCallerIdentityCommand, STSClient } from '@aws-sdk/client-sts';
-import {
-  bookmarkAbsences,
-  publicFact,
-  reportArrivals,
-} from './sync-receipt.mjs';
 import fs from 'node:fs/promises';
 import { changedUrls, sitemapUrls, submit } from './indexnow.mjs';
 import { publicationContext } from './publication-context.mjs';
@@ -194,17 +189,6 @@ if (dryRun) {
 }
 if (refusal) throw new Error(refusal);
 
-const receiptBus = process.env.SYNC_RECEIVED_BUS || '';
-const beforeReceipt = receiptBus
-  ? await publicFact(config.productionUrl)
-  : null;
-const builtReceipt = receiptBus
-  ? JSON.parse(await fs.readFile(path.join(DIST, 'sync-fact.json'), 'utf8'))
-  : null;
-const bookmarkAbsent = receiptBus
-  ? await bookmarkAbsences(builtReceipt, config.productionUrl)
-  : [];
-
 async function put(key) {
   const Body = await fs.readFile(path.join(DIST, key));
   const response = await s3.send(
@@ -307,21 +291,3 @@ console.log(
   }),
 );
 await submit(indexNowUrls, config.productionUrl);
-if (receiptBus) {
-  try {
-    const built = JSON.parse(
-      await fs.readFile(path.join(DIST, 'sync-fact.json'), 'utf8'),
-    );
-    await reportArrivals({
-      bus: receiptBus,
-      before: beforeReceipt,
-      built,
-      absent: bookmarkAbsent,
-      base: config.productionUrl,
-    });
-  } catch {
-    console.warn(
-      'Sync receipt evidence was unavailable; polling remains the backstop.',
-    );
-  }
-}
