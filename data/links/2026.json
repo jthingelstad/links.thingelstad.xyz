@@ -8372,11 +8372,11 @@
   "hash": "56ea7c97d0f53a65b1b2115cd5594192",
   "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
   "title": "The Organizational AI Gap",
-  "note": "",
+  "note": "I'm spending a lot of time thinking about how agentic transformation happens in companies. I read Mollick consistently because I appreciate his \"down the middle\" thinking about AI and here he hits on something I'm seeing directly when AI starts **really** getting adopted in an organization. The reality that I'm seeing is that you have to rethink most everything. To unlock the speed, innovation, and efficiency that you can bring with AI you should just assume you have to rebuild all of your (I'm avoiding the word processes here) \"value delivery\". \n\nI have growing conviction of the shape of what this looks like. I don't think it looks like hundreds of agents owning hundreds of things. I think many organizations, and even myself, put too much focus on agents and not enough on MCP enablement. The model, I think, is a very small number of agents working hand-in-hand with people to make decisions and take actions. The key part is that an MCP enablement layer must then exist for all those actions to go.\n\nThis MCP layer becomes the company. Eventually we open up every aspect of an organization in a way that can be orchestrated by a small number of agents working alongside people. I think the best way to force your head there today is to take a powerful agent like Claude, and challenge \"How can Claude do X?\" where X is everything anyone in your company may do.\n\nAs that surface builds out you enable more agentic transformation. My experience is that MCP interface capabilities increase super-linearly. And before you assume this is a lock-in with a single agent, it is not. You then upgrade and downgrade agents as needed for the task. The intelligence is now segmented from the context.",
   "saved": "2026-11-30T22:34:25Z",
   "tags": [],
   "toread": false,
-  "meta": "977a5566947acdf2e852ef02f8732516"
+  "meta": "31c7369b140dbb837fd77a0f42296efa"
  },
  {
   "id": "9f2be718e1b2",
@@ -8418,11 +8418,11 @@
   "hash": "60776763670fb9a38e6545cb21eb884a",
   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
   "title": "AWS builds for more ambitious agents",
-  "note": "",
+  "note": "First time in years that I've been intrigued by what AWS is doing with LLMs. They have started to figure this out.",
   "saved": "2026-12-02T02:04:25Z",
   "tags": [],
   "toread": false,
-  "meta": "68ce60c08a006226303b6a6492fc6584"
+  "meta": "fc355fe6502fde5907b0ed5f89f0a507"
  },
  {
   "id": "8d869d22dc4c",
@@ -8442,20 +8442,22 @@
   "title": "Working with AI Anthropic",
   "note": "",
   "saved": "2026-12-04T01:50:54Z",
-  "tags": [],
+  "tags": [
+   "_exclude"
+  ],
   "toread": false,
-  "meta": "0fc38a92b69e7a0fd897a57318bea625"
+  "meta": "fb38b836384e832174dbd9af12f4bd8d"
  },
  {
   "id": "cb0987e4c264",
   "hash": "cb0987e4c264f2fc85743ec47a6a401a",
   "url": "https://vitalik.eth.limo/general/2026/10/31/digital_minimalism.html",
   "title": "Digital minimalism",
-  "note": "You could really wrap this article into being more intentional and thoughtful about what we engage with. Vitalik hits on three areas: social media, cell data, and the web. His reasons for each are specific to that thing. My thoughts:\n\n- Few will be surprised that I believe his read on social media is far too charitable. I use no social media and would suggest everyone do the same. Vitalik's approach is to use a 3rd party front-end so that he in effect \"firewalls\" himself from the platforms’ terribleness. In my view this is just smoking a filtered cigarette. The stuff is still poison, wether through a filter, or through your 3rd party front-end.\n- His cell data minimalism I really liked. I find the general \"screen time\" concept to be far too generalized. \"Screen time\" to me feels like \"talking time\". Is there too much talking? Is it helpful talking? I think it is an overly broad concept. But \"connected time\" feels like something more specific. And intentionally disconnecting will change how you use a device. Using my phone for the calculator or to make a journal entry seems fine any time I want it. Using it to access the Internet is a whole different thing. Again being intentional makes sense. \n- Web minimalism is interesting and I think Vitalik's take here specifically around security is interesting. In general his assertion is to get as few steps and intermediaries between you and the thing you are doing. I agree. For a less technical person I think the best answer is that you never want to use the web without a content blocker. Sadly that is just a fact. If you tried to use email today without a spam filter it would be impossible. The Web has now reached the same place. It is still amazing, but I would never just trust a website to only put code and connections on them that I want. \n\nThe New Year is approaching. Perhaps a good time to reflect and think about minimalism patterns to adopt. I've been experimenting myself with some AI minimalism constraints.",
+  "note": "You could really wrap this article into being more intentional and thoughtful about what we engage with. Vitalik hits on three areas: social media, cell data, and the web. His reasons for each are specific to that thing. My thoughts:\n\n- Few will be surprised that I believe his read on social media is far too charitable. I use no social media and would suggest everyone do the same. Vitalik's approach is to use a 3rd party front-end so that he in effect \"firewalls\" himself from the platforms’ terribleness. In my view this is just smoking a filtered cigarette. The stuff is still poison, whether through a filter, or through your 3rd party front-end.\n- His cell data minimalism I really liked. I find the general \"screen time\" concept to be far too generalized. \"Screen time\" to me feels like \"talking time\". Is there too much talking? Is it helpful talking? I think it is an overly broad concept. But \"connected time\" feels like something more specific. And intentionally disconnecting will change how you use a device. Using my phone for the calculator or to make a journal entry seems fine any time I want it. Using it to access the Internet is a whole different thing. Again being intentional makes sense. \n- Web minimalism is interesting and I think Vitalik's take here specifically around security is interesting. In general his assertion is to get as few steps and intermediaries between you and the thing you are doing. I agree. For a less technical person I think the best answer is that you never want to use the web without a content blocker. Sadly that is just a fact. If you tried to use email today without a spam filter it would be impossible. The Web has now reached the same place. It is still amazing, but I would never just trust a website to only put code and connections on them that I want. \n\nThe New Year is approaching. Perhaps a good time to reflect and think about minimalism patterns to adopt. I've been experimenting myself with some AI minimalism constraints.",
   "saved": "2026-12-04T01:51:36Z",
   "tags": [],
   "toread": false,
-  "meta": "891f9271f0eff93cb589a5f06da1d4f5"
+  "meta": "cb0997c9feedc608ff6b42ef31ea70d3"
  },
  {
   "id": "b34100d44c84",
@@ -8473,11 +8475,11 @@
   "hash": "8aef545c81d177405d4a985416fd5404",
   "url": "https://futurism.com/space/voyager-1-communication-fails-light-day-from-earth",
   "title": "Voyager 1 Communication Fails Right as It Hits a Full Light-Day From Earth",
-  "note": "After an incredible 49 years in space Voyage 1 has gone quiet. The engineering achievement to make Voyager and for it to run this long is incredible. There should be a parade for the engineers that made it. An incredible and truly inspiring achievement. It made it more than **16 billion miles**, achieving a single Light-Day away from earth. 👏",
+  "note": "After an incredible 49 years in space Voyager 1 has gone quiet. The engineering achievement to make Voyager and for it to run this long is incredible. There should be a parade for the engineers that made it. An incredible and truly inspiring achievement. It made it more than **16 billion miles**, achieving a single Light-Day away from earth. 👏",
   "saved": "2026-12-04T01:52:15Z",
   "tags": [],
   "toread": false,
-  "meta": "3f7acaec35fa219738ee2dea74250a27"
+  "meta": "5af21e09965b97bd7d711336bce2ed46"
  },
  {
   "id": "ea6379552d3b",
@@ -8534,22 +8536,22 @@
   "hash": "26a0f4a8f1f776a72c3e48e9397ec066",
   "url": "https://buttondown.com/blog/self-editing-tips",
   "title": "It's time to rethink how you self-edit",
-  "note": "",
+  "note": "Writing is hard but it is rewarding. Writing is thinking and writing well is thinking well. I find writing alongside AI very difficult to do and largely avoid it right now. Instead I've created [characters like Thingy](https://thingy.thingelstad.xyz/) for times when I want AI to write instead. This article is filled with a variety of ideas on ways to focus on the \"messy part\" that only you can do, and really push there, and figure out how to pull in other capabilities to do it even better.",
   "saved": "2026-12-04T02:34:25Z",
   "tags": [],
   "toread": false,
-  "meta": "d61d7b2762cde7aa327e63d11d631a09"
+  "meta": "e3336595b1c34d209abb4f9e38f4be87"
  },
  {
   "id": "390ce2ccc54b",
   "hash": "390ce2ccc54b80cd2c209deddd288b57",
   "url": "https://words.filippo.io/nsa-advisory/",
   "title": "What to Make of the NSA Advisory",
-  "note": "It is a **really big deal** when [CISA makes a joint statement](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) urging everyone to immediately most to [Post-quantum cryptography](https://en.wikipedia.org/wiki/Post-quantum_cryptography). And to add an exclamation point on the end Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle all joined in with their own announcements. [Cloudflare CEO even added more boost](https://simonwillison.net/2026/Dec/3/matthew-prince/).\n\nSo, what does this mean? Everything has to be inferred based on the announcement but this article does a good job \"reading between the lines\" to come to some specifics. As with all things cryptography there is no shallow-end of the pool and acronyms are how this stuff is communicated.\n\n> The summary is:\n> \n> 1. 256-bit elliptic curves (P-256 and Curve25519/X25519/Ed25519) are likely broken or significantly weaker than we thought;\n> 2. RSA and P-384 _might_ be fine as an interim solution, but attacks only get better and quantum computers are still coming, so they can only be a stopgap;\n> 3. ML-DSA and ML-KEM are doing fine and it's what we need to move to ASAP, much quicker than we had planned.\n\nNotably…\n\n> **They are _explicitly_ calling out the P-256 elliptic curve (by exclusion), and Ed25519 (which is the only EdDSA in the NIST specifications).** This implicates X25519/Curve25519/Ed25519 along with P-256.\n> \n> **They are _not_ calling out RSA.**\n\nValsorda ends with the four things that he is specifically taking action on.\n\nThis is not saying that encryption is over. There are tons of post-quantum encryption algorithms, thankfully. It is saying that you need to update and upgrade and as has been the case for a while we need to know what mechanisms are no longer effective. \n\nIt will be interesting to learn what the actual threat is here:\n\n1. Did AI find an attack vector that was previously unknown?\n2. Did AI use quantum computers to actually do this? Quantum machines can be accessed via cloud services so access is easier than one might think.\n3. Did AI find a novel way to use existing technology to shortcut key finding.",
+  "note": "It is a **really big deal** when [CISA makes a joint statement](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) urging everyone to immediately move to [Post-quantum cryptography](https://en.wikipedia.org/wiki/Post-quantum_cryptography). And to add an exclamation point on the end Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle all joined in with their own announcements. [Cloudflare CEO even added more boost](https://simonwillison.net/2026/Dec/3/matthew-prince/).\n\nSo, what does this mean? Everything has to be inferred based on the announcement but this article does a good job \"reading between the lines\" to come to some specifics. As with all things cryptography there is no shallow-end of the pool and acronyms are how this stuff is communicated.\n\n> The summary is:\n> \n> 1. 256-bit elliptic curves (P-256 and Curve25519/X25519/Ed25519) are likely broken or significantly weaker than we thought;\n> 2. RSA and P-384 _might_ be fine as an interim solution, but attacks only get better and quantum computers are still coming, so they can only be a stopgap;\n> 3. ML-DSA and ML-KEM are doing fine and it's what we need to move to ASAP, much quicker than we had planned.\n\nNotably…\n\n> **They are _explicitly_ calling out the P-256 elliptic curve (by exclusion), and Ed25519 (which is the only EdDSA in the NIST specifications).** This implicates X25519/Curve25519/Ed25519 along with P-256.\n> \n> **They are _not_ calling out RSA.**\n\nValsorda ends with the four things that he is specifically taking action on.\n\nThis is not saying that encryption is over. There are tons of post-quantum encryption algorithms, thankfully. It is saying that you need to update and upgrade and as has been the case for a while we need to know what mechanisms are no longer effective. \n\nIt will be interesting to learn what the actual threat is here:\n\n1. Did AI find an attack vector that was previously unknown?\n2. Did AI use quantum computers to actually do this? Quantum machines can be accessed via cloud services so access is easier than one might think.\n3. Did AI find a novel way to use existing technology to shortcut key finding.",
   "saved": "2026-12-04T02:34:25Z",
   "tags": [],
   "toread": false,
-  "meta": "9502c33e81df558eaed7150c6422f0f0"
+  "meta": "6f98302b746355158d7c899d1b8aeef0"
  },
  {
   "id": "67daf3d7b47a",
@@ -8569,22 +8571,22 @@
   "hash": "8d05515c5ba37a78bf573fca87b89b2a",
   "url": "https://www.aboutamazon.com/amazon-ergo",
   "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
-  "note": "",
+  "note": "I'm very happy to see Amazon getting into the open-weights model space. Makes total sense for them. We need more US-based companies here.",
   "saved": "2026-12-04T02:34:25Z",
   "tags": [],
   "toread": false,
-  "meta": "8cdb76b6df674c9b70aa91bb2f647f25"
+  "meta": "05a9d7a383f88158ac4f1cb6fedb4dc1"
  },
  {
   "id": "7f16483779b4",
   "hash": "7f16483779b4d3b2dad8c536a0271249",
   "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
   "title": "AI is Now Smarter than Me",
-  "note": "",
+  "note": "The top coding models are now exceeding what even the best human engineers can do on routine tasks.",
   "saved": "2026-12-04T03:34:25Z",
   "tags": [],
   "toread": false,
-  "meta": "37f20d023fd1e26995f14fdd7f2fb2ab"
+  "meta": "ebf26adff5e853e987cf872ce8a49f29"
  },
  {
   "id": "80f2ea2a806a",
@@ -8593,20 +8595,22 @@
   "title": "Five Setups for Getting AI to Write Like You",
   "note": "",
   "saved": "2026-12-04T03:34:25Z",
-  "tags": [],
+  "tags": [
+   "_exclude"
+  ],
   "toread": false,
-  "meta": "f22518060fa831a500fd9d2b2253eefd"
+  "meta": "d2b8669100072bb3fb78aaccff771817"
  },
  {
   "id": "054e33808171",
   "hash": "054e33808171f21254aecffa60300902",
   "url": "https://www.seangoedecke.com/you-can-just-ask-ai-to-do-things/",
   "title": "You can just ask AI to do things",
-  "note": "",
+  "note": "I use AI a lot and I'm always blown away when I actually ask Claude or ChatGPT how I can do better at working with it. Once you figure this out though your to do list can get very long because you realize you can really just ask it whatever.",
   "saved": "2026-12-04T04:34:25Z",
   "tags": [],
   "toread": false,
-  "meta": "ddedb4c3b8d59e68c2632ada445e4080"
+  "meta": "43099199ddd3bd2384f821a6500b8544"
  },
  {
   "id": "20e0bc09d36d",
@@ -8626,22 +8630,22 @@
   "hash": "e4e98e03afb29abb81523bfd2dcbfb3f",
   "url": "https://fat16.asciitweezers.com/",
   "title": "Understanding FAT16 – an interactive filesystem explainer",
-  "note": "Most folks these days are using solid state disks and barely even know that filesystems are a thing since they just put stuff in the cloud. But for those of us \"of a certain age\" we have memories of running a disk defragmenter and gaining a mild sense of accomplishment when the disk when from a scattered mess to a tightly organized collection of files. I love these kind of interactive walkthroughs that make it easy to understand something esoteric like a filesystem.",
+  "note": "Most folks these days are using solid state disks and barely even know that filesystems are a thing since they just put stuff in the cloud. But for those of us \"of a certain age\" we have memories of running a disk defragmenter and gaining a mild sense of accomplishment when the disk went from a scattered mess to a tightly organized collection of files. I love these kind of interactive walkthroughs that make it easy to understand something esoteric like a filesystem.",
   "saved": "2026-12-04T04:34:25Z",
   "tags": [],
   "toread": false,
-  "meta": "50e392aed92f526b20ddac5cc5429b28"
+  "meta": "d7db74d38c19415fe41ed92f9f8862b9"
  },
  {
   "id": "10362b327e0b",
   "hash": "10362b327e0bfdf82b601961be011737",
   "url": "https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/",
   "title": "Multiagent coding is the future",
-  "note": "",
+  "note": "Broad essay about how coding is changing and continuing to change with agentic tools.",
   "saved": "2026-12-04T05:04:25Z",
   "tags": [],
   "toread": false,
-  "meta": "0b1ba8c3fc0c8d2e17618b3b922618e3"
+  "meta": "73cc4617f17a4d4fa71d6890aa70b63d"
  },
  {
   "id": "3b828e0370f2",
@@ -8672,22 +8676,22 @@
   "hash": "ccb3f2ca1fd7bd0a3c5776e983de6f4e",
   "url": "https://jogostraw.com/collections/jogo/products/jogo-the-coffee-brewing-straw",
   "title": "Jogo – The Brew Straw for Coffee and Tea",
-  "note": "What a strange little \"filter straw\". Any new coffee thing usually gets my attention. The general approach here is just throw grounds in water and drink through a straw. For camping I suppose, but your going to over extract the coffee with this approach.",
+  "note": "What a strange little \"filter straw\". Any new coffee thing usually gets my attention. The general approach here is just throw grounds in water and drink through a straw. For camping I suppose, but you're going to over extract the coffee with this approach.",
   "saved": "2026-12-04T05:04:25Z",
   "tags": [],
   "toread": false,
-  "meta": "e04e4fa2695cd1e05fc3262494c8b97c"
+  "meta": "d59f52479df2670f4c2688af9f37a4ad"
  },
  {
   "id": "df1f915d7a9a",
   "hash": "df1f915d7a9a2a3ec5670ccf9fc8f338",
   "url": "https://tinysfo.com/",
   "title": "Tiny SFO",
-  "note": "This is wild to just sit and watch for a bit. Watching planes move around on the tarmac in what suggests to be near realtime? I'm watching American 402 take off to DFW right now. Its like SimCity but real. 🤯",
+  "note": "This is wild to just sit and watch for a bit. Watching planes move around on the tarmac in what suggests to be near realtime? I'm watching American 402 take off to DFW right now. It's like SimCity but real. 🤯",
   "saved": "2026-12-04T05:04:25Z",
   "tags": [],
   "toread": false,
-  "meta": "b06681cedd93961409178f18308368d0"
+  "meta": "7b4561f1faad98a9e348e0a336bdcb22"
  },
  {
   "id": "513e1e9a7be3",
