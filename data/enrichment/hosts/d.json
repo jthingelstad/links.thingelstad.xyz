@@ -9100,6 +9100,42 @@
    "webmention": null
   }
  },
+ "dirtylittlezine.com": {
+  "checked": "2026-12-08T06:30:15Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "104.21.67.81",
+    "172.67.218.168"
+   ],
+   "aaaa": [
+    "2606:4700:3035::6815:4351",
+    "2606:4700:3037::ac43:daa8"
+   ],
+   "cname": null,
+   "ns": [
+    "danica.ns.cloudflare.com",
+    "dean.ns.cloudflare.com"
+   ],
+   "mx": true
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-08T06:30:15Z",
+   "title": "Dirty Little Zine — Free 8-Page Printable Zine Maker",
+   "generator": null,
+   "feeds": [],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "dirtystylus.com": {
   "checked": "2026-11-25T07:49:54Z",
   "method": "enrich_hosts",
