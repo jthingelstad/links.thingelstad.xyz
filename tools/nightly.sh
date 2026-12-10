@@ -1,10 +1,10 @@
 #!/bin/bash
 # The nightly job (docs/deployment.md, "The nightly job"): sync Pinboard, join
-# the issues, bring the sky up to date, run the three enrichment tools one after
+# the issues, bring the sky up to date, run the two enrichment tools one after
 # another, validate data/, then commit data/ and public/media/ and push to main,
 # which deploys.
 #
-#   tools/nightly.sh [--dry-run] [--hosts N] [--facts N] [--wayback N] [repo]
+#   tools/nightly.sh [--dry-run] [--hosts N] [--facts N] [repo]
 #
 # repo defaults to the checkout this script is in. The checkout must
 # be on main and clean; anything else exits 2 before a file is touched.
@@ -23,13 +23,13 @@ set -euo pipefail
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
 # A night's share of each recheck, so the work is the same every night instead
-# of arriving in waves: a little over 7,100 hosts / 30 days and 16,600 links /
-# 365 days (2026-11-29, when 1,000 and 800 made a week of 70-minute host checks
-# a month and would have made three weeks of 96-minute Wayback nights a quarter).
+# of arriving in waves: a little over 7,100 hosts / 30 days (2026-11-29, when
+# 1,000 made a week of 70-minute host checks a month). The Wayback lookups left
+# the nightly on 2026-12-10 (Jamie: archive.org had stopped answering, "I don't
+# think it's a great thing that we're doing anyways"); never add them back.
 # When the pool outgrows a limit the oldest answers wait a little longer.
 HOSTS_LIMIT=250
 FACTS_LIMIT=500
-WAYBACK_LIMIT=50
 DRY_RUN=0
 LOG_DIR="${LINKS_NIGHTLY_LOG_DIR:-$HOME/Library/Logs/links}"
 LOG="$LOG_DIR/nightly.log"
@@ -54,7 +54,6 @@ while (($#)); do
 	--dry-run) DRY_RUN=1 ;;
 	--hosts) count "$1" "${2:-}"; HOSTS_LIMIT="$2"; shift ;;
 	--facts) count "$1" "${2:-}"; FACTS_LIMIT="$2"; shift ;;
-	--wayback) count "$1" "${2:-}"; WAYBACK_LIMIT="$2"; shift ;;
 	-h | --help) usage 0 ;;
 	-*) echo "nightly: unknown option $1" >&2; usage ;;
 	*) REPO="$1" ;;
@@ -209,8 +208,7 @@ if ((DRY_RUN)); then
 	fi
 	log "plan: tools/sky.py (Bedrock as cloud-engineer; exit 1 is logged and the run goes on): $last"
 	# The enrichment tools' own dry runs: offline, no writes (-B: no bytecode either).
-	for planned in "enrich_hosts.py --limit $HOSTS_LIMIT" "enrich_facts.py --limit $FACTS_LIMIT" \
-		"enrich_pages.py --wayback-only --limit $WAYBACK_LIMIT"; do
+	for planned in "enrich_hosts.py --limit $HOSTS_LIMIT" "enrich_facts.py --limit $FACTS_LIMIT"; do
 		read -r -a words <<<"$planned"
 		code=0
 		python3 -I -B "tools/${words[0]}" "${words[@]:1}" --dry-run >"$WORK/plan.out" 2>&1 || code=$?
@@ -253,11 +251,10 @@ step join "0" "${PY[@]}" tools/join_issues.py
 step sky "0,1" "${PY[@]}" tools/sky.py
 
 # One after another, never in parallel. A tool that stops early (a rate limit,
-# a bot wall, Wayback turning us away) has already written what it learned; the
+# a bot wall) has already written what it learned; the
 # validation below decides whether that is committed.
 step hosts "0" "${PY[@]}" tools/enrich_hosts.py --limit "$HOSTS_LIMIT"
 step facts "0" "${PY[@]}" tools/enrich_facts.py --limit "$FACTS_LIMIT"
-step wayback "0,1" "${PY[@]}" tools/enrich_pages.py --wayback-only --limit "$WAYBACK_LIMIT"
 
 step validate "0" "${PY[@]}" tools/validate_data.py
 ((STEP_CODE == 0)) || fail "tools/validate_data.py found problems; the tree is left as it is for a look"

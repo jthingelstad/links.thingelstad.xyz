@@ -227,11 +227,11 @@ archive, never the active local Weekly checkout); `sky.py`, which embeds the new
 on Bedrock as `cloud-engineer` (the profile's `credential_process` needs no login) and
 makes them stars, keeping the vectors in
 `~/Library/Application Support/links.thingelstad.xyz/vectors/`; then, one after another, `enrich_hosts.py --limit 250`,
-`enrich_facts.py --limit 500` and `enrich_pages.py --wayback-only --limit 50`;
+and `enrich_facts.py --limit 500`;
 validates `data/`; commits `data/` and `public/media/` as `Linking Things nightly` with
 the message `Nightly: sync and enrichment, <YYYY-MM-DD>` and each step's summary in the
 body; and pushes to main with retries after 2, 4, 8 and 16 seconds. A Pinboard rate
-limit, a Bedrock failure, the archive turning us away or a GitHub rate limit is logged and the
+limit, a Bedrock failure or a GitHub rate limit is logged and the
 run goes on (after a Bedrock failure the new links wait a night for their stars); a failed
 validation exits 1 and leaves the tree as it is for a look.
 
@@ -240,13 +240,13 @@ validation exits 1 and leaves the tree as it is for a look.
 00:30 runs it on waking). A first pass over the 7,064 hosts and 16,524 Wayback lookups
 takes about three weeks of nights of about three hours each (2026-10-24: 1,000 hosts in
 75 minutes, 800 Wayback lookups in 97 minutes at the 6 s pace, committed at 03:21
-Central). That pass ended on 2026-11-17. Since 2026-11-29 the per-night limits in
-`tools/nightly.sh` are a night's share of each recheck (250 hosts a night for the
-30-day host check, 50 Wayback lookups for the yearly Wayback one), so a night is
-about 18 minutes of host checks and, from 2027-10-23 when the first Wayback
-answers turn a year old, about 5 minutes of Wayback: the same every night. With 1,000 and 800 the rechecks came back as the waves the first pass
-made, a week of 70-minute host checks each month and three weeks of 96-minute
-Wayback nights each quarter.
+Central). That pass ended on 2026-11-17. Since 2026-11-29 the per-night host limit in
+`tools/nightly.sh` is a night's share of the 30-day host check (250 hosts), so a night is
+about 18 minutes of host checks, the same every night. With 1,000 the rechecks came back
+as the waves the first pass made, a week of 70-minute host checks each month. The
+Wayback lookups left the nightly on 2026-12-10 (Jamie, 2026-12-10, after archive.org stopped answering every lookup from 12-03: "I don't think it's a great thing that we're doing anyways, so I think we should just remove that process"); from 12-03 every lookup had
+failed and the step took most of an hour. The answers already recorded stay; nothing asks
+the archive again.
 
 **Logs:** `~/Library/Logs/links/nightly.log`, every line stamped in US Central, with each
 tool's full output; launchd's own `nightly.out` and `nightly.err` beside it. The lock is
@@ -273,7 +273,7 @@ and bootstrap again. To run it now, `launchctl kickstart gui/$(id -u)/com.thinge
 
 ```sh
 tools/nightly.sh --dry-run                           # the plan; no network, no writes
-tools/nightly.sh --hosts 20 --facts 10 --wayback 5   # a real run, a few minutes, then a push
+tools/nightly.sh --hosts 20 --facts 10              # a real run, a few minutes, then a push
 tail -40 ~/Library/Logs/links/nightly.log
 ```
 

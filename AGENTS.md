@@ -177,12 +177,12 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   `launchd/`), which commits `data/` and `public/media` as "Nightly: sync and
   enrichment, <date>" and pushes, and the push releases to the AWS publisher. CI never holds the token. The
   job needs the main checkout on `main` and clean, so work in a worktree. A night
-  does a night's share of each recheck (250 hosts for the 30-day host check, 50 Wayback
-  lookups for the yearly Wayback one; `tools/README.md`, "After the first pass"), about
-  20 to 25 minutes, so the main checkout is busy from 00:30 to about 01:00 Central. A link the Wayback Machine
-  refuses to answer for (`wayback.refused`) is never asked about again (Jamie,
-  2026-11-29: "if wayback refused we should NOT recheck... we aren't being good
-  friends by doing that"); never add a recheck for one.
+  does a night's share of the host recheck (250 hosts for the 30-day check;
+  `tools/README.md`, "After the first pass"), about 20 to 25 minutes, so the main
+  checkout is busy from 00:30 to about 01:00 Central. **The nightly asks the Wayback
+  Machine nothing** (Jamie, 2026-12-10, after archive.org stopped answering every lookup from 12-03: "I don't think it's a great thing that we're doing anyways, so I think we should just remove that process"). The `wayback` answers already in `data/enrichment/pages/`
+  stay as recorded and nothing refreshes them; never add Wayback lookups back to the
+  nightly or to any other schedule.
 - **Sitemap dates** (2026-10-28, `src/lib/lastmod.ts`, the sitemap's `serialize` in
   `astro.config.mjs`): every URL carries the date its content last changed, never the
   build time. A record: saved, the newest issue that carried it, a later mention or

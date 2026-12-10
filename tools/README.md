@@ -465,7 +465,7 @@ http), dead, and RDAP answers found. Each host's line ends with its home signals
 
 ```sh
 python3 -I tools/enrich_pages.py --no-wayback --limit 2000    # liveness, a nightly slice
-python3 -I tools/enrich_pages.py --wayback-only --limit 800   # Wayback, the nightly slice
+python3 -I tools/enrich_pages.py --wayback-only --limit 800   # Wayback, the old nightly slice (retired 2026-12-10)
 python3 -I tools/enrich_pages.py --sample 150 --no-wayback    # a spread across every year
 python3 -I tools/enrich_pages.py --year 2009 --dry-run
 python3 -I tools/enrich_pages.py --ids 8b8dc6b42f12,5029bebcaf78
@@ -485,7 +485,8 @@ Wayback-only record: `checked`, `method`, `version` and `wayback`, nothing else.
 record with liveness keeps its own `checked` and gains `wayback`. `--no-wayback`
 skips Wayback. With neither, each selected link gets both. Liveness stays in the
 tool but is not run for the site (Jamie, 2026-10-23: "You don't need to validate
-the links. They just are."); the nightly job runs `--wayback-only`.
+the links. They just are."). The nightly ran `--wayback-only` until 2026-12-10 and
+runs neither now ("After the first pass", below).
 
 **Liveness** is one GET of the URL as saved, with a 15 second timeout. Redirects
 are walked by the tool, up to five, so the chain is recorded: `redirects` is a
@@ -643,19 +644,18 @@ None of that needs to happen in one sitting. Every run saves as it goes and the
 next run picks up what is left. The first pass (2026-10-24 to 2026-11-17) ran in
 nightly slices of 1,000 hosts (about an hour; 8 nights) and 800 Wayback lookups
 (about 90 minutes; 21 nights). `tools/nightly.sh` (below) now runs a night's share
-of each recheck:
+of the host and facts rechecks:
 
 ```sh
 python3 -I tools/enrich_hosts.py --limit 250                 # about 18 minutes
 python3 -I tools/enrich_facts.py --limit 500                 # minutes; new links and rechecks
-python3 -I tools/enrich_pages.py --wayback-only --limit 50   # about 5 minutes once answers turn a year old
 ```
 
-Run them one after another, not side by side: they share a home IP, and the
-Wayback Machine in particular blocks an address that keeps going. The archive
-turning us away (a 429, a refused or reset connection) stops that run with exit 1;
-the next night carries on. Page liveness
-(`--no-wayback`) is not part of it.
+Run them one after another, not side by side: they share a home IP. Page liveness
+(`--no-wayback`) is not part of it, and neither is Wayback any more: the nightly stopped
+asking the Wayback Machine on 2026-12-10 (Jamie, 2026-12-10, after archive.org stopped answering every lookup from 12-03: "I don't think it's a great thing that we're doing anyways, so I think we should just remove that process"). Every lookup had failed since 12-03,
+which looked like the archive turning this address away. The answers already in `data/`
+stay as recorded; do not run `--wayback-only` again, by hand or on a schedule.
 
 After the first pass the cadence is the recheck windows: hosts every 30 days
 (about 235 a day), RDAP every 90 days, facts every 90 days (about 7 a day),
@@ -679,8 +679,8 @@ longer than their window; raise the limit then.
 
 ```sh
 tools/nightly.sh --dry-run                       # check the checkout, print the plan
-tools/nightly.sh --hosts 20 --facts 10 --wayback 5   # a bounded trial by hand
-tools/nightly.sh [--hosts N] [--facts N] [--wayback N] [repo]
+tools/nightly.sh --hosts 20 --facts 10              # a bounded trial by hand
+tools/nightly.sh [--hosts N] [--facts N] [repo]
 ```
 
 `launchd/com.thingelstad.links-nightly.plist` runs it at 00:30 Mac time (US
@@ -699,10 +699,9 @@ has the install. In order, each step's output going to the log:
 4. **Sky.** `sky.py`: new links become stars. Exit 1 (Bedrock or the identity check
    failed) is logged and the run goes on; removed links have still left the sky, and
    the new ones wait for the next night.
-5. **Enrichment**, one after another: `enrich_hosts.py --limit 250`,
-   `enrich_facts.py --limit 500`, `enrich_pages.py --wayback-only --limit 50`
-   (`--hosts`, `--facts`, `--wayback` change the limits). A tool that stops early
-   (the archive turning us away, a GitHub rate limit) has saved what it learned; the exit is
+5. **Enrichment**, one after another: `enrich_hosts.py --limit 250` and
+   `enrich_facts.py --limit 500` (`--hosts` and `--facts` change the limits). No
+   Wayback since 2026-12-10. A tool that stops early (a GitHub rate limit) has saved what it learned; the exit is
    logged and the run goes on.
 6. **Validation.** `validate_data.py`. A failure exits 1 and leaves the tree as it
    is for a look (the next night's preflight then refuses until it is cleaned up).
