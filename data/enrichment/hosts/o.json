@@ -1653,6 +1653,42 @@
    "webmention": null
   }
  },
+ "olo-desktop.com": {
+  "checked": "2026-12-11T06:30:29Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "104.21.61.139",
+    "172.67.210.248"
+   ],
+   "aaaa": [
+    "2606:4700:3033::6815:3d8b",
+    "2606:4700:3037::ac43:d2f8"
+   ],
+   "cname": null,
+   "ns": [
+    "elisa.ns.cloudflare.com",
+    "marek.ns.cloudflare.com"
+   ],
+   "mx": false
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-11T06:30:29Z",
+   "title": "Olo Desktop: a desktop for Linux in the spirit of BeOS",
+   "generator": null,
+   "feeds": [],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "om.co": {
   "checked": "2026-12-01T06:31:24Z",
   "method": "enrich_hosts",

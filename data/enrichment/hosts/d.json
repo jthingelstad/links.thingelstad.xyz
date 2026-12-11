@@ -12537,6 +12537,38 @@
    "webmention": null
   }
  },
+ "drawsolve.com": {
+  "checked": "2026-12-11T06:30:18Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "136.81.62.126"
+   ],
+   "aaaa": [],
+   "cname": null,
+   "ns": [
+    "dns1.registrar-servers.com",
+    "dns2.registrar-servers.com"
+   ],
+   "mx": true
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-11T06:30:18Z",
+   "title": "DrawSolve — sketch in, interactive engineering model out",
+   "generator": null,
+   "feeds": [],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "drcathicks.com": {
   "checked": "2026-11-26T06:30:15Z",
   "method": "enrich_hosts",

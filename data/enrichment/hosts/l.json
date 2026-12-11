@@ -1654,6 +1654,47 @@
    "webmention": null
   }
  },
+ "lawsofsoftwareengineering.com": {
+  "checked": "2026-12-11T06:30:21Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "75.2.60.5",
+    "99.83.231.61"
+   ],
+   "aaaa": [],
+   "cname": null,
+   "ns": [
+    "ns1.dnsimple-edge.com",
+    "ns2.dnsimple-edge.net",
+    "ns3.dnsimple-edge.io",
+    "ns4.dnsimple-edge.org"
+   ],
+   "mx": false
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-11T06:30:21Z",
+   "title": "Laws of Software Engineering",
+   "generator": "Hugo 0.153.3",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://lawsofsoftwareengineering.com/index.xml",
+     "title": "Laws of Software Engineering RSS Feed"
+    }
+   ],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "layerci.com": {
   "checked": "2026-11-27T06:55:02Z",
   "method": "enrich_hosts",

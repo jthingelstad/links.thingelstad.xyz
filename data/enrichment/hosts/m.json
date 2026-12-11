@@ -10904,6 +10904,42 @@
    "webmention": null
   }
  },
+ "micro.blog": {
+  "checked": "2026-12-11T06:30:24Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "104.200.22.215"
+   ],
+   "aaaa": [
+    "2600:3c00:1::68c8:16d7"
+   ],
+   "cname": null,
+   "ns": [
+    "ns1.dnsimple.com",
+    "ns2.dnsimple.com",
+    "ns3.dnsimple.com",
+    "ns4.dnsimple.com"
+   ],
+   "mx": true
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-11T06:30:24Z",
+   "title": "Micro.blog",
+   "generator": null,
+   "feeds": [],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "micro.christmas": {
   "checked": "2026-11-27T07:18:24Z",
   "method": "enrich_hosts",

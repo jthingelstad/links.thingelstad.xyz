@@ -3559,6 +3559,52 @@
    "webmention": "https://itsfoss.com/webmentions/receive/"
   }
  },
+ "news.micro.blog": {
+  "checked": "2026-12-11T06:30:26Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "173.255.203.22"
+   ],
+   "aaaa": [
+    "2600:3c00::f03c:92ff:fe6c:496"
+   ],
+   "cname": "li213-22.members.linode.com",
+   "ns": [],
+   "mx": false
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-11T06:30:26Z",
+   "title": "Micro.blog News",
+   "generator": "Hugo 0.91.2",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://news.micro.blog/feed.xml",
+     "title": "Micro.blog News"
+    },
+    {
+     "type": "rss",
+     "url": "https://news.micro.blog/podcast.xml",
+     "title": "Podcast"
+    }
+   ],
+   "hcard": false,
+   "rel_me": [
+    "https://micro.blog/manton",
+    "https://twitter.com/mantonsblog",
+    "https://github.com/manton"
+   ],
+   "webmention": "https://micro.blog/webmention"
+  }
+ },
  "news.microsoft.com": {
   "checked": "2026-11-24T06:43:52Z",
   "method": "enrich_hosts",
