@@ -8698,11 +8698,11 @@
   "hash": "513e1e9a7be305eeceaa2bba47bcd609",
   "url": "https://tarides.com/blog/2026-11-26-wax/",
   "title": "Wax: A User-Friendly Syntax for WebAssembly",
-  "note": "",
+  "note": "My [Kubb Engine](https://throwingwood.com/engine/) for Throwing Wood is written in Lua, that is then compiled to [WebAssembly](https://webassembly.org) for the web version. I'm impressed with the performance and what you can do with it. Wax makes it much easier to write. Now you wonder, like me, is that needed if an agent writes it? The agents still have to deal with that code, and perhaps they will be able to manage Wax easier?",
   "saved": "2026-12-06T05:13:26Z",
   "tags": [],
   "toread": false,
-  "meta": "85c04be3b970864cbf5decad63ae0dd2"
+  "meta": "767ba0657a6c4e0821e1ae085f61c215"
  },
  {
   "id": "5dc844f5a7ad",
@@ -8722,88 +8722,88 @@
   "hash": "3f81e16f7b3d7f7809d874238cd3eae6",
   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
   "title": "LLM UI Smells & How to Avoid Them",
-  "note": "",
+  "note": "Willison shared [this detailed \"prompt\"](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) that helps identify common \"LLM UI Smells\". I think most people have learned to spot these certain patterns that AI brings to interfaces. I've built a lot of things with AI and in some of them I've fought this stuff off and others I didn't focus as much on it. I took the raw markdown of this prompt and ran it through a few of my projects and it worked wonders on each of them. The interesting learning to me is that regardless of whatever patterns or templates that AI goes to, you can always redirect it with more specific perspective.",
   "saved": "2026-12-07T11:15:00Z",
   "tags": [],
   "toread": false,
-  "meta": "5a728db0f4da942619e37009c5b8f022"
+  "meta": "b4a305a890c3e5fb464a1784beaf358f"
  },
  {
   "id": "41ff7c43420f",
   "hash": "41ff7c43420fc404cf60275f5fd73981",
   "url": "https://dirtylittlezine.com/",
   "title": "Dirty Little Zine — Free 8-Page Printable Zine Maker",
-  "note": "",
+  "note": "This is a lovely little web project that makes it easy to make a zine. I have a fond memory of zines in the punk rock world. Super fun and well done!",
   "saved": "2026-12-08T04:45:00Z",
   "tags": [],
   "toread": false,
-  "meta": "b9f7a66e9bcc4d446e30979b963e3467"
+  "meta": "95c10fafe9c3a02e158de07e2d2ad56d"
  },
  {
   "id": "5064d769373c",
   "hash": "5064d769373c0b82ebb7b456982ba4f6",
   "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
   "title": "The Last Human Release of SQLite",
-  "note": "",
+  "note": "I've used SQLite many times because it is just so **easy** to instantiate and get started. I really didn't know the whole story behind it. This article gives that story and how Hipp has maintained the project. I also didn't realize it was released in the public domain. The test coverage is incredible!\n\n> By the project's own count, about **156,000 lines** of production C are checked by about **92 million lines** of test code and scripts, roughly 590 to one. Hipp is careful about that number: \"a lot of that 600 lines is data.\" Count only the procedural test code, he says, and the multiple \"is probably in the range of double digits.\" Either way, the tests dwarf the product. They fail memory allocations one by one, fail the disk mid-write and pull the plug mid-transaction, and the requirement never changes: **no leaks, and no corrupted database.**\n\nVery obviously Hipp labors over every single line of C code in this project. Reading this made me think about some of what [Salvatore Sanfilippo](https://www.antirez.com/latest/0), the author or Redis, has written about AI. Both Hipp and Sanfilippo care deeply about the code, and the fact they are pulling agentic technology into their solutions is meaningful.",
   "saved": "2026-12-08T04:45:00Z",
   "tags": [],
   "toread": false,
-  "meta": "d668c07615aac722d3ca1597c30c005a"
+  "meta": "c66c408a020d411a434c8dd6e54bc0cf"
  },
  {
   "id": "cbd3f5f37734",
   "hash": "cbd3f5f37734d4be00173063d477ccd4",
   "url": "https://micro.blog/llms.txt",
-  "title": "",
-  "note": "",
+  "title": "micro.blog LLMs.txt",
+  "note": "Micro.blog added an [LLMs.txt](https://llmstxt.org) resource mostly to help agents learn [how to program to it](https://news.micro.blog/2026/12/09/want-to-build-apps-that.html). ",
   "saved": "2026-12-10T18:56:25Z",
   "tags": [],
   "toread": false,
-  "meta": "e563776565d072b926e6ec8165b0562f"
+  "meta": "d87791774af62fd68d81b4030b9ed051"
  },
  {
   "id": "1bc75a8687f8",
   "hash": "1bc75a8687f8531e4c02fcf02aac48c9",
   "url": "https://blog.ethereum.org/en/2026/12/09/introducing-kernel",
   "title": "Introducing the Ethereum Kernel",
-  "note": "",
+  "note": "Ethereum Foundation thinking long-term about how the kernel (aka core) of Ethereum will be sustainably maintained.",
   "saved": "2026-12-10T19:15:00Z",
   "tags": [],
   "toread": false,
-  "meta": "d9e217e5627b00fe1b395b6076659ada"
+  "meta": "56bd63aeb66893936715dc3959d8ccc5"
  },
  {
   "id": "2b9040456fa4",
   "hash": "2b9040456fa44720fcc89ef8a9432299",
   "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
   "title": "What we learned from scaling Git to 40 million repos in 3 months",
-  "note": "",
+  "note": "Agents get a ton of value from version control so the number of repositories that are being created has gone up a ton. Also, agents are much faster than people and they know all of the powerful syntax of a tool like `git` so they tend to use it more intensely. The net? Services need to scale Git like crazy!\n\n> So we asked the question we had set aside at launch: could we rewrite gitty in TypeScript, design it around streaming from day one, and still stay inside 128 MB of RAM?\n> \n> It turns out we could. The new engine, gitty-js, is written in TypeScript and built on the same Workers primitives as the rest of Artifacts. Pushes arrive over standard Web Streams and are decompressed a chunk at a time to find object boundaries, verify hashes, and index commits and trees--while base objects are saved using the exact compressed bytes the client sent, avoiding the cost of re-compressing them.. Clones stream the other way. The list of objects to send is written to SQLite instead of being held in-memory, stored objects are sent byte for byte, and data is only produced as fast as the client can read it. V8's garbage collector reclaims temporary buffers automatically as chunks finish, `AsyncLocalStorage` tracks each push's temporary staging ID (used to keep its incoming rows hidden until the push completes) across async steps without passing it by hand, and yielding back to the event loop between chunks lets read requests interleave cleanly while a big push is running.\n\nCloudflare's solution here is pretty cool — just making every instance it's own dedicated instance. The server built in Typescript was a surprise to me. Oh, and SQLite shows up here too!",
   "saved": "2026-12-10T19:15:00Z",
   "tags": [],
   "toread": false,
-  "meta": "47ba602f71d6363599731edfa3d78928"
+  "meta": "694c3bb50ddf666b40f3b733f0183551"
  },
  {
   "id": "30f5540db7ac",
   "hash": "30f5540db7acc066b31907b8cf7e348b",
   "url": "https://letsencrypt.org/2026/12/10/eoy-letter-2026.html",
   "title": "A Note from our Executive Director",
-  "note": "",
+  "note": "The [Internet Security Research Group](https://www.abetterinternet.org) is the organization behind Let's Encrypt, which in my opinion has likely done more to secure the web than any other entity by offering free SSL certificates.",
   "saved": "2026-12-10T19:15:00Z",
   "tags": [],
   "toread": false,
-  "meta": "f7f92a097d76c0c2ff5c02b860b2c413"
+  "meta": "f8bf67f4bc7a7f760c5dac24915f2cb4"
  },
  {
   "id": "6f0e5ada0387",
   "hash": "6f0e5ada03871113235ccb511f208702",
   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-  "note": "",
+  "note": "The Windows ecosystem is getting patches by the thousands now. Update everything!",
   "saved": "2026-12-10T19:15:00Z",
   "tags": [],
   "toread": false,
-  "meta": "fbecd48231bc3d9f01e8f6837f816e64"
+  "meta": "a10d0f440a5e48ba5a23f7caaef9f478"
  },
  {
   "id": "8d3caaafc7fb",
@@ -8812,52 +8812,65 @@
   "title": "https://news.micro.blog/2026/12/09/want-to-build-apps-that.html",
   "note": "",
   "saved": "2026-12-10T19:15:00Z",
-  "tags": [],
+  "tags": [
+   "_exclude"
+  ],
   "toread": false,
-  "meta": "01ee84765e2e7a9beceb545ef7ec41f4"
+  "meta": "2276166b655cf5548ad97091d29354db"
  },
  {
   "id": "a9a47f7e2990",
   "hash": "a9a47f7e299042568f8d4f25075513ee",
   "url": "https://olo-desktop.com/",
   "title": "Olo Desktop: a desktop for Linux in the spirit of BeOS",
-  "note": "",
+  "note": "I actually had [BeOS](https://en.wikipedia.org/wiki/BeOS) installed on a home machine years ago. I liked a lot about that operating system.",
   "saved": "2026-12-10T19:45:00Z",
   "tags": [],
   "toread": false,
-  "meta": "f9454b5df14ea39dc005f7ae11b20fce"
+  "meta": "94343bda128a3c5be97c78eca71820ac"
  },
  {
   "id": "9b38e0b54407",
   "hash": "9b38e0b54407931828b92ffc4e0cffed",
   "url": "https://drawsolve.com/blog/building-with-ai",
   "title": "5 Months Building With AI — Both the Doomers & Hype Crowd Are Wrong",
-  "note": "",
+  "note": "This reflection from Stryker is a good read. I think I agree with every one of his points. Overall he lands… \n\n1. AI will not take most jobs\n2. AI removes the easy work and leaves you the hard work\n3. Building with AI is not like managing a team\n4. Better will beat cheaper\n5. Models will obsolete your scaffolding -- and that's good\n6. AI is leverage for the individual\n7. The risk is in the loop, not the model\n8. This transition will have problems -- every transition has them\n\nHis part on \"AI removes the easy work and leaves you the hard work\" I felt compelled to quote in its entirety. \n\n> I expected building with agents to feel like having a team. It felt more like having routine tasks removed from my day and being left with nothing but hard decisions. In a normal engineering job a small fraction of your hours go to the questions that decide whether the thing works and most of the time is the plumbing that gets you there. With agents the plumbing disappears and what is left is a stream of architectural tradeoffs with a team of agents ready to tear apart and rewrite with each wrong call.\n> \n> I have never thought harder for longer and it was exhausting in a way I had not felt since early in my career. I had to learn to pace myself. The ease of building encourages casual planning, but I quickly found that without rigid constraints the agents will build similar functions in multiple places leaving me to debug and align them each one by one. I had to build systems to document and enforce each decision across the more than a thousand sessions it took to build the program.\n> \n> The agents did not make the hard part easier. They made it the only part.\n\nI have personally felt this and have heard developers reference it as well. The part that used to be in between these pointed periods of complex decisions now goes so fast that you are really just in the hard stuff. Design and architecture considerations occur at a previously impossible pace. \n\nThis line about \"leverage for the individual\" resonates too:\n\n> For the first time in history an individual can build something that competes with a billion-dollar incumbent.\n\nI've been adding an entire multiplayer layer to [Throwing Wood](https://throwingwood.com) this week and I've thought many times that the complexity of this solution would require a team of dozens of engineers in the past, and it would have taken months and months of work.",
   "saved": "2026-12-10T20:15:00Z",
   "tags": [],
   "toread": false,
-  "meta": "c17f9839b2a5fdc3e903712b8f463b29"
+  "meta": "b53483128090d841394e4f54b5b49f01"
  },
  {
   "id": "a94941673130",
   "hash": "a949416731304b19f4f1d6410cbfbb7a",
   "url": "https://lawsofsoftwareengineering.com/",
   "title": "Laws of Software Engineering",
-  "note": "",
+  "note": "Simple index of common engineering learnings. Conway's Law, Premature Optimization, and Hofstadter's Law are ones I've seen a lot over the years.",
   "saved": "2026-12-10T20:15:00Z",
   "tags": [],
   "toread": false,
-  "meta": "dda866db47b928ff2b02c66310df3628"
+  "meta": "c52534a6b11f4a963a8987881c3b25d3"
  },
  {
   "id": "c36074baadd1",
   "hash": "c36074baadd1020b37e27ce67982d5b9",
   "url": "https://chetaslua.github.io/pelican-ride/",
   "title": "pelican.ride - an ASCII machine",
-  "note": "",
+  "note": "How about a 3D moving scene rendered in ASCII art? Yep.",
   "saved": "2026-12-10T20:15:00Z",
   "tags": [],
   "toread": false,
-  "meta": "3b8ca71617b841ddb082e0c8445229ec"
+  "meta": "ac3cbdfea70e6037b525a0487076368e"
+ },
+ {
+  "id": "49005cb04648",
+  "hash": "49005cb046486d2ee2f568eaab7f08ea",
+  "url": "https://shopify.engineering/rust",
+  "title": "Rewriting Shopify’s Storefront Renderer in Rust (2026) - Shopify",
+  "note": "",
+  "saved": "2026-12-11T12:45:00Z",
+  "tags": [],
+  "toread": false,
+  "meta": "50565e3e558f2ba0d4c72780e1bf4876"
  }
 ]

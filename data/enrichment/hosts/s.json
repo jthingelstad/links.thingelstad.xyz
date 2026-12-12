@@ -7594,6 +7594,48 @@
    "checked": "2026-10-24T05:53:58Z"
   }
  },
+ "shopify.engineering": {
+  "checked": "2026-12-12T06:31:28Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "23.227.39.20"
+   ],
+   "aaaa": [],
+   "cname": null,
+   "ns": [
+    "blue.foundationdns.com",
+    "blue.foundationdns.net",
+    "blue.foundationdns.org"
+   ],
+   "mx": true
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-12T06:31:28Z",
+   "title": "Work with us | Shopify Engineering - Shopify",
+   "generator": null,
+   "feeds": [
+    {
+     "type": "atom",
+     "url": "https://shopify.engineering/blog.atom",
+     "title": "Shopify Engineering"
+    }
+   ],
+   "hcard": false,
+   "rel_me": [
+    "https://shopify.engineering/",
+    "https://x.com/shopifyeng"
+   ],
+   "webmention": null
+  }
+ },
  "shopify.github.io": {
   "checked": "2026-11-28T07:36:55Z",
   "method": "enrich_hosts",
