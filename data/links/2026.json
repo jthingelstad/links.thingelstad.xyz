@@ -8698,11 +8698,11 @@
   "hash": "513e1e9a7be305eeceaa2bba47bcd609",
   "url": "https://tarides.com/blog/2026-11-26-wax/",
   "title": "Wax: A User-Friendly Syntax for WebAssembly",
-  "note": "My [Kubb Engine](https://throwingwood.com/engine/) for Throwing Wood is written in Lua, that is then compiled to [WebAssembly](https://webassembly.org) for the web version. I'm impressed with the performance and what you can do with it. Wax makes it much easier to write. Now you wonder, like me, is that needed if an agent writes it? The agents still have to deal with that code, and perhaps they will be able to manage Wax easier?",
+  "note": "My [Kubb Engine](https://throwingwood.com/engine/) for Throwing Wood is written in Lua, that is then compiled to [WebAssembly](https://webassembly.org) for the web version. Wax makes it much easier to write WebAssembly. You may wonder, like me, is that needed if an agent writes it? I think yes, and for sure it would help with reviewing it. Affordances that make processes easier for people in general help agents too.",
   "saved": "2026-12-06T05:13:26Z",
   "tags": [],
   "toread": false,
-  "meta": "767ba0657a6c4e0821e1ae085f61c215"
+  "meta": "c8b7ed23c7efe9a9baedb6fe6c3928ce"
  },
  {
   "id": "5dc844f5a7ad",
@@ -8744,22 +8744,22 @@
   "hash": "5064d769373c0b82ebb7b456982ba4f6",
   "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
   "title": "The Last Human Release of SQLite",
-  "note": "I've used SQLite many times because it is just so **easy** to instantiate and get started. I really didn't know the whole story behind it. This article gives that story and how Hipp has maintained the project. I also didn't realize it was released in the public domain. The test coverage is incredible!\n\n> By the project's own count, about **156,000 lines** of production C are checked by about **92 million lines** of test code and scripts, roughly 590 to one. Hipp is careful about that number: \"a lot of that 600 lines is data.\" Count only the procedural test code, he says, and the multiple \"is probably in the range of double digits.\" Either way, the tests dwarf the product. They fail memory allocations one by one, fail the disk mid-write and pull the plug mid-transaction, and the requirement never changes: **no leaks, and no corrupted database.**\n\nVery obviously Hipp labors over every single line of C code in this project. Reading this made me think about some of what [Salvatore Sanfilippo](https://www.antirez.com/latest/0), the author or Redis, has written about AI. Both Hipp and Sanfilippo care deeply about the code, and the fact they are pulling agentic technology into their solutions is meaningful.",
+  "note": "I've used SQLite many times because it is just so **easy** to instantiate and get started. I really didn't know the whole story behind it. This article gives that story and how Hipp has maintained the project. I also didn't realize it was released in the public domain. The test coverage is incredible!\n\n> By the project's own count, about **156,000 lines** of production C are checked by about **92 million lines** of test code and scripts, roughly 590 to one. Hipp is careful about that number: \"a lot of that 600 lines is data.\" Count only the procedural test code, he says, and the multiple \"is probably in the range of double digits.\" Either way, the tests dwarf the product. They fail memory allocations one by one, fail the disk mid-write and pull the plug mid-transaction, and the requirement never changes: **no leaks, and no corrupted database.**\n\nVery obviously Hipp labors over every single line of C code in this project. Reading this made me think about some of what [Salvatore Sanfilippo](https://www.antirez.com/latest/0), the author of Redis, has written about AI. Both Hipp and Sanfilippo care deeply about the code, and the fact they are pulling agentic technology into their solutions is meaningful.\n\nThinking back to the Stryker article as well, I think what we can take away is that the layers of abstraction are rising. The specific implementations can be left to agents to figure out the best way to create them, but more than ever we continue to need vision setting and design to create great solutions.",
   "saved": "2026-12-08T04:45:00Z",
   "tags": [],
   "toread": false,
-  "meta": "c66c408a020d411a434c8dd6e54bc0cf"
+  "meta": "e213f5831d6033dfb717465668a855a9"
  },
  {
   "id": "cbd3f5f37734",
   "hash": "cbd3f5f37734d4be00173063d477ccd4",
   "url": "https://micro.blog/llms.txt",
   "title": "micro.blog LLMs.txt",
-  "note": "Micro.blog added an [LLMs.txt](https://llmstxt.org) resource mostly to help agents learn [how to program to it](https://news.micro.blog/2026/12/09/want-to-build-apps-that.html). ",
+  "note": "Micro.blog added an [llms-txt](https://llmstxt.org) resource mostly to help agents learn [how to program to it](https://news.micro.blog/2026/12/09/want-to-build-apps-that.html). ",
   "saved": "2026-12-10T18:56:25Z",
   "tags": [],
   "toread": false,
-  "meta": "d87791774af62fd68d81b4030b9ed051"
+  "meta": "afea25e5b164539169be30fe035dc09b"
  },
  {
   "id": "1bc75a8687f8",
@@ -8777,11 +8777,11 @@
   "hash": "2b9040456fa44720fcc89ef8a9432299",
   "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
   "title": "What we learned from scaling Git to 40 million repos in 3 months",
-  "note": "Agents get a ton of value from version control so the number of repositories that are being created has gone up a ton. Also, agents are much faster than people and they know all of the powerful syntax of a tool like `git` so they tend to use it more intensely. The net? Services need to scale Git like crazy!\n\n> So we asked the question we had set aside at launch: could we rewrite gitty in TypeScript, design it around streaming from day one, and still stay inside 128 MB of RAM?\n> \n> It turns out we could. The new engine, gitty-js, is written in TypeScript and built on the same Workers primitives as the rest of Artifacts. Pushes arrive over standard Web Streams and are decompressed a chunk at a time to find object boundaries, verify hashes, and index commits and trees--while base objects are saved using the exact compressed bytes the client sent, avoiding the cost of re-compressing them.. Clones stream the other way. The list of objects to send is written to SQLite instead of being held in-memory, stored objects are sent byte for byte, and data is only produced as fast as the client can read it. V8's garbage collector reclaims temporary buffers automatically as chunks finish, `AsyncLocalStorage` tracks each push's temporary staging ID (used to keep its incoming rows hidden until the push completes) across async steps without passing it by hand, and yielding back to the event loop between chunks lets read requests interleave cleanly while a big push is running.\n\nCloudflare's solution here is pretty cool — just making every instance it's own dedicated instance. The server built in Typescript was a surprise to me. Oh, and SQLite shows up here too!",
+  "note": "Agents get a ton of value from version control so the number of repositories that are being created has gone up a ton. Also, agents are much faster than people and they know all of the powerful syntax of a tool like `git` so they tend to use it more intensely. The net? Services need to scale Git like crazy!\n\n> So we asked the question we had set aside at launch: could we rewrite gitty in TypeScript, design it around streaming from day one, and still stay inside 128 MB of RAM?\n> \n> It turns out we could. The new engine, gitty-js, is written in TypeScript and built on the same Workers primitives as the rest of Artifacts. Pushes arrive over standard Web Streams and are decompressed a chunk at a time to find object boundaries, verify hashes, and index commits and trees — while base objects are saved using the exact compressed bytes the client sent, avoiding the cost of re-compressing them.\n\nCloudflare's solution here is pretty cool — just making every instance its own dedicated instance. The server built in TypeScript was a surprise to me. Oh, and SQLite shows up here too!",
   "saved": "2026-12-10T19:15:00Z",
   "tags": [],
   "toread": false,
-  "meta": "694c3bb50ddf666b40f3b733f0183551"
+  "meta": "c7fa0c866f12f0024c96be1fc907d608"
  },
  {
   "id": "30f5540db7ac",
@@ -8801,9 +8801,11 @@
   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
   "note": "The Windows ecosystem is getting patches by the thousands now. Update everything!",
   "saved": "2026-12-10T19:15:00Z",
-  "tags": [],
+  "tags": [
+   "_exclude"
+  ],
   "toread": false,
-  "meta": "a10d0f440a5e48ba5a23f7caaef9f478"
+  "meta": "ee6bd76dfbdeabc6e1e861c7ede2fd85"
  },
  {
   "id": "8d3caaafc7fb",
@@ -8872,5 +8874,60 @@
   "tags": [],
   "toread": false,
   "meta": "50565e3e558f2ba0d4c72780e1bf4876"
+ },
+ {
+  "id": "041adb55434a",
+  "hash": "041adb55434aecb57c8491634b1f81ce",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "title": "Introducing GPT‑6.3 Astra",
+  "note": "",
+  "saved": "2026-12-13T01:15:00Z",
+  "tags": [],
+  "toread": false,
+  "meta": "c663c6f997cf6a43a38a13d2f6286c46"
+ },
+ {
+  "id": "f10e9ed1cf4e",
+  "hash": "f10e9ed1cf4ec2b8966f929ee695bc15",
+  "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+  "title": "NASA’s Voyager 1 Sending Data to Earth Again - NASA Science",
+  "note": "",
+  "saved": "2026-12-13T02:30:11Z",
+  "tags": [],
+  "toread": false,
+  "meta": "4153aefd4defb9d09d5f48f7dfc48b26"
+ },
+ {
+  "id": "7d122bec05ba",
+  "hash": "7d122bec05bad5120c56aa55ed142e81",
+  "url": "https://curtismchale.ca/2026/12/12/tokens-required-if-you-want-to-stay-employed",
+  "title": "Tokens required if you want to stay employed",
+  "note": "",
+  "saved": "2026-12-13T03:15:00Z",
+  "tags": [],
+  "toread": false,
+  "meta": "668a6463c6b091bd7413a1ecc323febe"
+ },
+ {
+  "id": "86a0ce19e351",
+  "hash": "86a0ce19e3519976ffc29b5638a1fa1e",
+  "url": "https://lethain.com/everything-that-hasnt-changed/",
+  "title": "Everything that hasn't changed",
+  "note": "",
+  "saved": "2026-12-13T03:15:00Z",
+  "tags": [],
+  "toread": false,
+  "meta": "fdaadc679612daa855d6e6fb345c4828"
+ },
+ {
+  "id": "87b24198ef69",
+  "hash": "87b24198ef695a47782e49f828bb4ef9",
+  "url": "https://erichartford.com/local-ai-is-going-to-be-the-daily-driver",
+  "title": "Local AI Is Going to Be the Daily Driver",
+  "note": "",
+  "saved": "2026-12-13T03:15:00Z",
+  "tags": [],
+  "toread": false,
+  "meta": "3694c7a53772a14e92c98d74c320a593"
  }
 ]

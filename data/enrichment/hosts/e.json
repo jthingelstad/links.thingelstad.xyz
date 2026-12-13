@@ -5761,6 +5761,46 @@
    "webmention": null
   }
  },
+ "erichartford.com": {
+  "checked": "2026-12-13T06:30:27Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "76.76.21.21"
+   ],
+   "aaaa": [],
+   "cname": null,
+   "ns": [
+    "ns-cloud-c1.googledomains.com",
+    "ns-cloud-c2.googledomains.com",
+    "ns-cloud-c3.googledomains.com",
+    "ns-cloud-c4.googledomains.com"
+   ],
+   "mx": true
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-13T06:30:27Z",
+   "title": "Quixi AI",
+   "generator": null,
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://erichartford.com/rss.xml",
+     "title": "Quixi AI"
+    }
+   ],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "ericholscher.com": {
   "checked": "2026-11-26T06:41:50Z",
   "method": "enrich_hosts",

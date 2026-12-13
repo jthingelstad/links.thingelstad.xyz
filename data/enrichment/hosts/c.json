@@ -18619,6 +18619,48 @@
    "webmention": null
   }
  },
+ "curtismchale.ca": {
+  "checked": "2026-12-13T06:30:23Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "104.21.50.104",
+    "172.67.204.186"
+   ],
+   "aaaa": [
+    "2606:4700:3033::6815:3268",
+    "2606:4700:3033::ac43:ccba"
+   ],
+   "cname": null,
+   "ns": [
+    "carter.ns.cloudflare.com",
+    "nola.ns.cloudflare.com"
+   ],
+   "mx": true
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-13T06:30:23Z",
+   "title": "Home",
+   "generator": null,
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://curtismchale.ca/feed",
+     "title": "RSS Feed"
+    }
+   ],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "cushychicken.github.io": {
   "checked": "2026-11-25T07:35:53Z",
   "method": "enrich_hosts",
