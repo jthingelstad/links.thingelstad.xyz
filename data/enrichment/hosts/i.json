@@ -2011,20 +2011,18 @@
   }
  },
  "impeccable.style": {
-  "checked": "2026-11-13T06:30:30Z",
+  "checked": "2026-12-14T06:30:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.26.12.112",
-    "104.26.13.112",
-    "172.67.68.172"
+    "104.18.14.34",
+    "104.18.15.34"
    ],
    "aaaa": [
-    "2606:4700:20::681a:c70",
-    "2606:4700:20::681a:d70",
-    "2606:4700:20::ac43:44ac"
+    "2606:4700::6812:e22",
+    "2606:4700::6812:f22"
    ],
    "cname": null,
    "ns": [
@@ -2039,8 +2037,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-13T06:30:30Z",
-   "title": "Impeccable: The missing design vocabulary for agents",
+   "checked": "2026-12-14T06:30:08Z",
+   "title": "Impeccable: the bar for what you ship with AI agents",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -6401,7 +6399,7 @@
   }
  },
  "isaacus.com": {
-  "checked": "2026-11-13T06:30:33Z",
+  "checked": "2026-12-14T06:30:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6427,7 +6425,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-13T06:30:33Z",
+   "checked": "2026-12-14T06:30:11Z",
    "title": "Isaacus - legal AI research",
    "generator": null,
    "feeds": [],
