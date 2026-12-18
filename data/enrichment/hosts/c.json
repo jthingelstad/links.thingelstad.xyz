@@ -8426,6 +8426,46 @@
    "checked": "2026-10-24T05:45:37Z"
   }
  },
+ "claude.dev": {
+  "checked": "2026-12-18T06:30:16Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "160.79.104.10"
+   ],
+   "aaaa": [
+    "2607:6bc0::10"
+   ],
+   "cname": null,
+   "ns": [
+    "isla.ns.cloudflare.com",
+    "randy.ns.cloudflare.com"
+   ],
+   "mx": false
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-18T06:30:16Z",
+   "title": "claude.dev Blog / technical writing for people building with Claude",
+   "generator": null,
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://claude.dev/rss.xml",
+     "title": "claude.dev Blog"
+    }
+   ],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
  "cleantechnica.com": {
   "checked": "2026-11-25T07:20:17Z",
   "method": "enrich_hosts",
