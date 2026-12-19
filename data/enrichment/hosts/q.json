@@ -1196,7 +1196,7 @@
   }
  },
  "qwen.ai": {
-  "checked": "2026-11-18T06:31:29Z",
+  "checked": "2026-12-19T06:30:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1219,10 +1219,21 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-18T06:31:29Z",
+   "checked": "2026-12-19T06:30:25Z",
    "title": "Qwen",
    "generator": null,
-   "feeds": [],
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://qwen.ai/research/rss",
+     "title": "Qwen Research"
+    },
+    {
+     "type": "rss",
+     "url": "https://qwen.ai/research/rss?language=zh-CN",
+     "title": "Qwen Research (中文)"
+    }
+   ],
    "hcard": false,
    "rel_me": [],
    "webmention": null
