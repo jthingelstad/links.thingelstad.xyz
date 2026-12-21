@@ -17880,6 +17880,50 @@
    "error": "HTTP 526"
   }
  },
+ "standingpad.org": {
+  "checked": "2026-12-21T06:30:19Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "37.27.86.61"
+   ],
+   "aaaa": [
+    "2a01:4f9:c012:5037::1"
+   ],
+   "cname": null,
+   "ns": [
+    "curitiba.ns.porkbun.com",
+    "fortaleza.ns.porkbun.com",
+    "maceio.ns.porkbun.com",
+    "salvador.ns.porkbun.com"
+   ],
+   "mx": true
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-21T06:30:19Z",
+   "title": "Home | StandingPad's Corner",
+   "generator": "Astro v7.3.1",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.standingpad.org/rss.xml",
+     "title": "StandingPad's Corner"
+    }
+   ],
+   "hcard": false,
+   "rel_me": [
+    "https://github.com/StandingPadAnimations"
+   ],
+   "webmention": null
+  }
+ },
  "starlinkmap.org": {
   "checked": "2026-11-29T06:51:07Z",
   "method": "enrich_hosts",
