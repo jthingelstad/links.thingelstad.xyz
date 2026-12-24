@@ -47,6 +47,12 @@ def web_url_problem(url):
         return "url is not a parseable http:// or https:// URL"
     if not host:
         return "url has no host"
+    # The host names a folder of the built site (hosts/<host>/), so it must be a
+    # name and nothing a path could read as a step: no slash, backslash, percent
+    # escape or space, and no empty label ("..").
+    labels = host.rstrip(".").split(".")
+    if re.search(r"[\s\\/%]", host) or "" in labels:
+        return "url has a host that is not a host name"
     return None
 
 
