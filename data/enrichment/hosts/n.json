@@ -838,7 +838,7 @@
   }
  },
  "nature.com": {
-  "checked": "2026-11-23T06:44:03Z",
+  "checked": "2026-12-24T06:44:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -864,7 +864,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:44:03Z",
+   "checked": "2026-12-24T06:44:23Z",
    "title": "Nature",
    "generator": null,
    "feeds": [
@@ -4724,7 +4724,7 @@
   }
  },
  "next-action.eu": {
-  "checked": "2026-11-23T06:34:10Z",
+  "checked": "2026-12-24T06:34:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4747,7 +4747,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:34:10Z",
+   "checked": "2026-12-24T06:34:12Z",
    "title": "Discover GTD in the UK and Ireland - Next Action Associates",
    "generator": null,
    "feeds": [],
@@ -4756,7 +4756,7 @@
    "webmention": null
   },
   "rdap": null,
-  "rdap_error": "no RDAP service for .eu"
+  "rdap_error": "refused: rdap.org: timeout"
  },
  "nextdns.io": {
   "checked": "2026-11-27T07:35:55Z",
@@ -5809,7 +5809,7 @@
   }
  },
  "niemanlab.org": {
-  "checked": "2026-11-23T06:32:09Z",
+  "checked": "2026-12-24T06:32:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5837,9 +5837,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:32:09Z",
+   "checked": "2026-12-24T06:32:12Z",
    "title": "Nieman Journalism Lab",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -8014,7 +8014,7 @@
   }
  },
  "notboring.co": {
-  "checked": "2026-11-23T06:35:39Z",
+  "checked": "2026-12-24T06:35:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8037,7 +8037,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:35:39Z",
+   "checked": "2026-12-24T06:35:46Z",
    "title": "Not Boring by Packy McCormick | Substack",
    "generator": null,
    "feeds": [
@@ -9878,7 +9878,7 @@
   }
  },
  "nymag.com": {
-  "checked": "2026-11-23T06:30:45Z",
+  "checked": "2026-12-24T06:30:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9905,7 +9905,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:30:45Z",
+   "checked": "2026-12-24T06:30:48Z",
    "title": "New York Magazine",
    "generator": null,
    "feeds": [],

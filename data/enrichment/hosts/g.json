@@ -594,7 +594,7 @@
   }
  },
  "garrickvanburen.com": {
-  "checked": "2026-11-23T06:32:22Z",
+  "checked": "2026-12-24T06:32:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -619,9 +619,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:32:22Z",
+   "checked": "2026-12-24T06:32:23Z",
    "title": "Garrick van Buren - I am finite. Though, sometimes I forget.",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -844,7 +844,7 @@
   }
  },
  "gatesnotes.com": {
-  "checked": "2026-11-23T06:36:58Z",
+  "checked": "2026-12-24T06:37:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -869,7 +869,7 @@
    "error": "tls: unable to get local issuer certificate"
   },
   "home": {
-   "checked": "2026-11-23T06:36:58Z",
+   "checked": "2026-12-24T06:37:20Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -939,7 +939,7 @@
   }
  },
  "gawker.com": {
-  "checked": "2026-11-23T06:45:57Z",
+  "checked": "2026-12-24T06:46:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -963,7 +963,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:45:57Z",
+   "checked": "2026-12-24T06:46:14Z",
    "title": "Gawker | The Website",
    "generator": null,
    "feeds": [],
@@ -3619,7 +3619,7 @@
   }
  },
  "gettingthingsdone.com": {
-  "checked": "2026-11-23T06:43:33Z",
+  "checked": "2026-12-24T06:43:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3647,9 +3647,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:43:33Z",
+   "checked": "2026-12-24T06:43:54Z",
    "title": "Getting Things Done® - David Allen's GTD® Methodology",
-   "generator": "Elementor 4.4.1; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto",
+   "generator": "Elementor 4.4.4; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto",
    "feeds": [
     {
      "type": "rss",
@@ -4334,7 +4334,7 @@
   }
  },
  "ginandtacos.com": {
-  "checked": "2026-11-23T06:46:00Z",
+  "checked": "2026-12-24T06:46:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4358,7 +4358,7 @@
    "error": "tls: self-signed certificate"
   },
   "home": {
-   "checked": "2026-11-23T06:46:00Z",
+   "checked": "2026-12-24T06:46:17Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4621,13 +4621,16 @@
   }
  },
  "github.blog": {
-  "checked": "2026-11-23T06:35:36Z",
+  "checked": "2026-12-24T06:35:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "192.0.66.2"
+    "185.199.108.105",
+    "185.199.109.105",
+    "185.199.110.105",
+    "185.199.111.105"
    ],
    "aaaa": [],
    "cname": null,
@@ -4645,19 +4648,14 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:35:36Z",
+   "checked": "2026-12-24T06:35:44Z",
    "title": "Home - The GitHub Blog",
-   "generator": "WordPress 7.1.5",
+   "generator": null,
    "feeds": [
     {
      "type": "rss",
-     "url": "https://github.blog/feed/",
+     "url": "https://blog.github.com/feed/",
      "title": "The GitHub Blog » Feed"
-    },
-    {
-     "type": "rss",
-     "url": "https://github.blog/comments/feed/",
-     "title": "The GitHub Blog » Comments Feed"
     }
    ],
    "hcard": false,
@@ -5188,7 +5186,7 @@
   }
  },
  "gizmodo.com": {
-  "checked": "2026-11-23T06:32:24Z",
+  "checked": "2026-12-24T06:32:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5216,7 +5214,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:32:24Z",
+   "checked": "2026-12-24T06:32:26Z",
    "title": "Gizmodo | The Future Is Here",
    "generator": null,
    "feeds": [
@@ -6843,16 +6841,16 @@
   }
  },
  "google.com": {
-  "checked": "2026-11-23T06:46:02Z",
+  "checked": "2026-12-24T06:46:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.41.142"
+    "142.250.177.238"
    ],
    "aaaa": [
-    "2607:f8b0:4009:80c::200e"
+    "2607:f8b0:4009:81e::200e"
    ],
    "cname": null,
    "ns": [
@@ -6869,7 +6867,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:46:02Z",
+   "checked": "2026-12-24T06:46:19Z",
    "title": "Google",
    "generator": null,
    "feeds": [],
@@ -6937,16 +6935,16 @@
   }
  },
  "googleblog.blogspot.com": {
-  "checked": "2026-11-23T06:30:06Z",
+  "checked": "2026-12-24T06:30:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.210.97"
+    "142.251.41.65"
    ],
    "aaaa": [
-    "2607:f8b0:4009:80e::2001"
+    "2607:f8b0:4009:81d::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -6958,7 +6956,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:30:06Z",
+   "checked": "2026-12-24T06:30:06Z",
    "title": "News from Google | Google Product and Technology News and Stories",
    "generator": null,
    "feeds": [],

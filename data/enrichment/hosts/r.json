@@ -225,7 +225,7 @@
   }
  },
  "radar.oreilly.com": {
-  "checked": "2026-11-23T06:32:30Z",
+  "checked": "2026-12-24T06:32:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -244,7 +244,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:32:30Z",
+   "checked": "2026-12-24T06:32:31Z",
    "title": "Radar – O’Reilly",
    "generator": null,
    "feeds": [
@@ -757,7 +757,7 @@
   }
  },
  "rajiv.com": {
-  "checked": "2026-11-23T06:32:15Z",
+  "checked": "2026-12-24T06:32:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -783,7 +783,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:32:15Z",
+   "checked": "2026-12-24T06:32:16Z",
    "title": "Rajiv Pant",
    "generator": null,
    "feeds": [
@@ -1027,18 +1027,20 @@
   }
  },
  "randsinrepose.com": {
-  "checked": "2026-11-23T06:30:49Z",
+  "checked": "2026-12-24T06:30:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.2.146",
-    "172.67.129.80"
+    "104.26.8.127",
+    "104.26.9.127",
+    "172.67.73.115"
    ],
    "aaaa": [
-    "2606:4700:3031::ac43:8150",
-    "2606:4700:3032::6815:292"
+    "2606:4700:20::681a:87f",
+    "2606:4700:20::681a:97f",
+    "2606:4700:20::ac43:4973"
    ],
    "cname": null,
    "ns": [
@@ -1053,7 +1055,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:30:49Z",
+   "checked": "2026-12-24T06:30:52Z",
    "title": "Rands in Repose – Stories about the humans who build software",
    "generator": "NitroPack",
    "feeds": [
@@ -2076,7 +2078,7 @@
   }
  },
  "readwriteweb.com": {
-  "checked": "2026-11-23T06:32:31Z",
+  "checked": "2026-12-24T06:32:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2102,7 +2104,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:32:31Z",
+   "checked": "2026-12-24T06:32:33Z",
    "title": "ReadWrite - iGaming News, Reviews & Strategy Guides",
    "generator": "WordPress 7.1.5",
    "feeds": [
@@ -2517,7 +2519,7 @@
   }
  },
  "recode.net": {
-  "checked": "2026-11-23T06:34:15Z",
+  "checked": "2026-12-24T06:34:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2537,19 +2539,20 @@
    "mx": true
   },
   "https": {
-   "reachable": true,
+   "reachable": false,
    "redirects_http": false,
-   "status": 500
+   "status": null,
+   "error": "tls: unable to get local issuer certificate"
   },
   "home": {
-   "checked": "2026-11-23T06:34:15Z",
+   "checked": "2026-12-24T06:34:32Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "HTTP 500"
+   "error": "tls: unable to get local issuer certificate"
   },
   "rdap": {
    "domain": "recode.net",
@@ -2714,7 +2717,7 @@
   }
  },
  "recursion.org": {
-  "checked": "2026-11-23T06:45:07Z",
+  "checked": "2026-12-24T06:45:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2738,7 +2741,7 @@
    "error": "tls: self-signed certificate"
   },
   "home": {
-   "checked": "2026-11-23T06:45:07Z",
+   "checked": "2026-12-24T06:45:25Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2799,7 +2802,7 @@
   }
  },
  "red-sweater.com": {
-  "checked": "2026-11-23T06:45:09Z",
+  "checked": "2026-12-24T06:45:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2826,7 +2829,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:45:09Z",
+   "checked": "2026-12-24T06:45:27Z",
    "title": "Red Sweater Software",
    "generator": null,
    "feeds": [],
@@ -3033,7 +3036,7 @@
   }
  },
  "reddit.com": {
-  "checked": "2026-11-23T06:45:10Z",
+  "checked": "2026-12-24T06:45:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3065,7 +3068,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:45:10Z",
+   "checked": "2026-12-24T06:45:28Z",
    "title": "Reddit",
    "generator": null,
    "feeds": [],
@@ -3334,7 +3337,7 @@
   }
  },
  "redmonk.com": {
-  "checked": "2026-11-23T06:44:14Z",
+  "checked": "2026-12-24T06:44:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3360,9 +3363,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:44:14Z",
+   "checked": "2026-12-24T06:44:35Z",
    "title": "RedMonk – The developer-focused analyst firm",
-   "generator": "Site Kit by Google 1.192.0",
+   "generator": "Site Kit by Google 1.194.0",
    "feeds": [
     {
      "type": "rss",
@@ -5741,7 +5744,7 @@
   }
  },
  "reuters.com": {
-  "checked": "2026-11-23T06:34:37Z",
+  "checked": "2026-12-24T06:34:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5765,7 +5768,7 @@
    "status": 401
   },
   "home": {
-   "checked": "2026-11-23T06:34:37Z",
+   "checked": "2026-12-24T06:34:44Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -8550,7 +8553,7 @@
   }
  },
  "rollingstone.com": {
-  "checked": "2026-11-23T06:35:40Z",
+  "checked": "2026-12-24T06:35:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8574,7 +8577,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:35:40Z",
+   "checked": "2026-12-24T06:35:49Z",
    "title": "Rolling Stone – Music, Film, TV and Political News Coverage",
    "generator": "WordPress 6.9.12",
    "feeds": [
@@ -10987,7 +10990,7 @@
   }
  },
  "ryanholiday.net": {
-  "checked": "2026-11-23T06:46:35Z",
+  "checked": "2026-12-24T06:46:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -11009,7 +11012,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:46:35Z",
+   "checked": "2026-12-24T06:46:54Z",
    "title": "Home - RyanHoliday.net",
    "generator": "Powered by Slider Revolution 5.4.3.1 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface.",
    "feeds": [

@@ -2062,7 +2062,7 @@
   "rdap_error": "no RDAP service for .mn"
  },
  "tech.spscommerce.com": {
-  "checked": "2026-11-23T06:48:07Z",
+  "checked": "2026-12-24T06:48:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2083,7 +2083,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:48:07Z",
+   "checked": "2026-12-24T06:48:10Z",
    "title": "SPS Technology - SPS Technology",
    "generator": "Hugo 0.54.0",
    "feeds": [
@@ -2521,7 +2521,7 @@
   }
  },
  "techdirt.com": {
-  "checked": "2026-11-23T06:46:43Z",
+  "checked": "2026-12-24T06:47:04Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2549,7 +2549,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:46:43Z",
+   "checked": "2026-12-24T06:47:04Z",
    "title": "Techdirt.",
    "generator": null,
    "feeds": [
@@ -2910,7 +2910,7 @@
   }
  },
  "technologyreview.com": {
-  "checked": "2026-11-23T06:30:26Z",
+  "checked": "2026-12-24T06:30:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2934,7 +2934,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:30:26Z",
+   "checked": "2026-12-24T06:30:28Z",
    "title": "MIT Technology Review",
    "generator": null,
    "feeds": [],
@@ -6219,7 +6219,7 @@
   }
  },
  "thechangelog.com": {
-  "checked": "2026-11-23T06:34:43Z",
+  "checked": "2026-12-24T06:34:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6242,7 +6242,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-23T06:34:43Z",
+   "checked": "2026-12-24T06:34:50Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7940,7 +7940,7 @@
   }
  },
  "theintercept.com": {
-  "checked": "2026-11-23T06:43:11Z",
+  "checked": "2026-12-24T06:43:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7962,7 +7962,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:43:11Z",
+   "checked": "2026-12-24T06:43:33Z",
    "title": "The Intercept",
    "generator": "Site Kit by Google 1.191.0",
    "feeds": [],
@@ -8195,21 +8195,25 @@
   }
  },
  "thelinemedia.com": {
-  "checked": "2026-11-23T06:46:44Z",
+  "checked": "2026-12-24T06:47:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "5.135.59.129"
+    "104.21.65.123",
+    "172.67.163.51"
    ],
-   "aaaa": [],
+   "aaaa": [
+    "2606:4700:3032::6815:417b",
+    "2606:4700:3035::ac43:a333"
+   ],
    "cname": null,
    "ns": [
-    "ns1.thelinemedia.com",
-    "ns2.thelinemedia.com"
+    "jessica.ns.cloudflare.com",
+    "marty.ns.cloudflare.com"
    ],
-   "mx": true
+   "mx": false
   },
   "https": {
    "reachable": true,
@@ -8217,7 +8221,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:46:44Z",
+   "checked": "2026-12-24T06:47:05Z",
    "title": "The Line Homepage",
    "generator": null,
    "feeds": [],
@@ -8755,7 +8759,7 @@
   }
  },
  "thenewstack.io": {
-  "checked": "2026-11-23T06:45:19Z",
+  "checked": "2026-12-24T06:45:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8783,7 +8787,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:45:19Z",
+   "checked": "2026-12-24T06:45:37Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -8795,7 +8799,7 @@
   "rdap_error": "no RDAP service for .io"
  },
  "thenextweb.com": {
-  "checked": "2026-11-23T06:45:21Z",
+  "checked": "2026-12-24T06:45:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8823,7 +8827,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:45:21Z",
+   "checked": "2026-12-24T06:45:40Z",
    "title": "TNW | The heart of tech™",
    "generator": null,
    "feeds": [],
@@ -8930,14 +8934,14 @@
   }
  },
  "theoatmeal.com": {
-  "checked": "2026-11-23T06:47:03Z",
+  "checked": "2026-12-24T06:47:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "13.56.69.74",
-    "13.57.148.223"
+    "13.56.41.137",
+    "52.8.49.167"
    ],
    "aaaa": [],
    "cname": null,
@@ -8955,7 +8959,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:47:03Z",
+   "checked": "2026-12-24T06:47:09Z",
    "title": "The Oatmeal - Comics by Matthew Inman",
    "generator": null,
    "feeds": [
@@ -9783,7 +9787,7 @@
   }
  },
  "theregister.co.uk": {
-  "checked": "2026-11-23T06:48:10Z",
+  "checked": "2026-12-24T06:48:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9806,7 +9810,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:48:10Z",
+   "checked": "2026-12-24T06:48:13Z",
    "title": "Technology news and analysis | The Register",
    "generator": null,
    "feeds": [],
@@ -9833,7 +9837,7 @@
   }
  },
  "theregister.com": {
-  "checked": "2026-11-23T06:47:06Z",
+  "checked": "2026-12-24T06:47:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9856,7 +9860,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:47:06Z",
+   "checked": "2026-12-24T06:47:12Z",
    "title": "Technology news and analysis | The Register",
    "generator": null,
    "feeds": [],
@@ -13777,7 +13781,7 @@
   }
  },
  "time.com": {
-  "checked": "2026-11-23T06:43:49Z",
+  "checked": "2026-12-24T06:44:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13804,7 +13808,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:43:49Z",
+   "checked": "2026-12-24T06:44:10Z",
    "title": "TIME | Current & Breaking News | National & World Updates",
    "generator": null,
    "feeds": [],
@@ -15499,7 +15503,7 @@
   }
  },
  "todayandtomorrow.net": {
-  "checked": "2026-11-23T06:47:08Z",
+  "checked": "2026-12-24T06:47:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15522,7 +15526,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'todayandtomorrow.net'"
   },
   "home": {
-   "checked": "2026-11-23T06:47:08Z",
+   "checked": "2026-12-24T06:47:14Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -15702,7 +15706,7 @@
   }
  },
  "toggl.com": {
-  "checked": "2026-11-23T06:48:11Z",
+  "checked": "2026-12-24T06:48:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15726,7 +15730,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:48:11Z",
+   "checked": "2026-12-24T06:48:15Z",
    "title": "Toggl: Time Tracking Software & Capacity Planning Tool",
    "generator": "Webflow",
    "feeds": [],
@@ -16208,7 +16212,7 @@
   }
  },
  "tomcritchlow.com": {
-  "checked": "2026-11-23T06:50:08Z",
+  "checked": "2026-12-24T06:50:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16234,7 +16238,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:50:08Z",
+   "checked": "2026-12-24T06:50:14Z",
    "title": "Tom Critchlow. Move. Think. Create.",
    "generator": null,
    "feeds": [
@@ -16489,7 +16493,7 @@
   }
  },
  "tomsguide.com": {
-  "checked": "2026-11-23T06:47:11Z",
+  "checked": "2026-12-24T06:47:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16514,7 +16518,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:47:11Z",
+   "checked": "2026-12-24T06:47:16Z",
    "title": "Tom's Guide | Tech Product Reviews, Top Picks and How To",
    "generator": null,
    "feeds": [
@@ -18872,7 +18876,7 @@
   }
  },
  "troyhunt.com": {
-  "checked": "2026-11-23T06:50:11Z",
+  "checked": "2026-12-24T06:50:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -18898,9 +18902,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:50:11Z",
+   "checked": "2026-12-24T06:50:17Z",
    "title": "Troy Hunt: Troy Hunt",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.84",
    "feeds": [
     {
      "type": "rss",
@@ -20464,7 +20468,7 @@
   }
  },
  "twitter.com": {
-  "checked": "2026-11-23T06:30:52Z",
+  "checked": "2026-12-24T06:30:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -20492,8 +20496,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:30:52Z",
-   "title": "X. It’s what’s happening / X",
+   "checked": "2026-12-24T06:30:55Z",
+   "title": "X",
    "generator": null,
    "feeds": [],
    "hcard": false,

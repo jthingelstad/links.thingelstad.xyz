@@ -1548,7 +1548,7 @@
   }
  },
  "canonrumors.com": {
-  "checked": "2026-11-23T06:49:16Z",
+  "checked": "2026-12-24T06:49:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1572,9 +1572,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:49:16Z",
+   "checked": "2026-12-24T06:49:20Z",
    "title": "Canon Rumors - Your Best Source for Canon News, Rumors and More",
-   "generator": "Elementor 4.4.1; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap",
+   "generator": "Elementor 4.4.3; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap",
    "feeds": [
     {
      "type": "rss",
@@ -3436,7 +3436,7 @@
   }
  },
  "cbsnews.com": {
-  "checked": "2026-11-23T06:47:18Z",
+  "checked": "2026-12-24T06:47:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3465,7 +3465,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:47:18Z",
+   "checked": "2026-12-24T06:47:24Z",
    "title": "CBS News | Breaking News, Top Stories & Exclusive Coverage",
    "generator": null,
    "feeds": [
@@ -4927,7 +4927,7 @@
   }
  },
  "charity.wtf": {
-  "checked": "2026-11-23T06:45:49Z",
+  "checked": "2026-12-24T06:46:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4953,7 +4953,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:45:49Z",
+   "checked": "2026-12-24T06:46:06Z",
    "title": "Charity Majors | Substack",
    "generator": null,
    "feeds": [
@@ -8015,7 +8015,7 @@
   }
  },
  "cjchilvers.com": {
-  "checked": "2026-11-23T06:43:27Z",
+  "checked": "2026-12-24T06:43:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8037,9 +8037,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:43:27Z",
+   "checked": "2026-12-24T06:43:48Z",
    "title": "CJ Chilvers",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.84",
    "feeds": [
     {
      "type": "rss",
@@ -8067,7 +8067,7 @@
   }
  },
  "cjr.org": {
-  "checked": "2026-11-23T06:47:20Z",
+  "checked": "2026-12-24T06:47:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8090,7 +8090,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:47:20Z",
+   "checked": "2026-12-24T06:47:25Z",
    "title": "Columbia Journalism Review",
    "generator": null,
    "feeds": [
@@ -8377,7 +8377,7 @@
   }
  },
  "claude.com": {
-  "checked": "2026-11-23T06:47:22Z",
+  "checked": "2026-12-24T06:47:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8401,7 +8401,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:47:22Z",
+   "checked": "2026-12-24T06:47:28Z",
    "title": "Claude by Anthropic | The AI for problem solvers",
    "generator": null,
    "feeds": [],
@@ -8942,16 +8942,16 @@
   }
  },
  "cloud.google.com": {
-  "checked": "2026-11-23T06:35:25Z",
+  "checked": "2026-12-24T06:35:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.210.110"
+    "142.251.32.14"
    ],
    "aaaa": [
-    "2607:f8b0:4009:813::200e"
+    "2607:f8b0:4009:802::200e"
    ],
    "cname": null,
    "ns": [],
@@ -8963,7 +8963,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:35:25Z",
+   "checked": "2026-12-24T06:35:32Z",
    "title": "AI and Cloud Computing Services | Google Cloud",
    "generator": null,
    "feeds": [],
@@ -9285,16 +9285,16 @@
   }
  },
  "cloudplatform.googleblog.com": {
-  "checked": "2026-11-23T06:44:40Z",
+  "checked": "2026-12-24T06:45:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.32.1"
+    "142.250.177.65"
    ],
    "aaaa": [
-    "2607:f8b0:4009:813::2001"
+    "2607:f8b0:4009:802::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -9306,7 +9306,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:44:40Z",
+   "checked": "2026-12-24T06:45:01Z",
    "title": "Google Cloud | Google Cloud Blog",
    "generator": null,
    "feeds": [],
@@ -9479,7 +9479,7 @@
   }
  },
  "cnbc.com": {
-  "checked": "2026-11-23T06:30:16Z",
+  "checked": "2026-12-24T06:30:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9509,7 +9509,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:30:16Z",
+   "checked": "2026-12-24T06:30:17Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9577,7 +9577,7 @@
   }
  },
  "cnet.com": {
-  "checked": "2026-11-23T06:47:25Z",
+  "checked": "2026-12-24T06:47:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9603,7 +9603,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:47:25Z",
+   "checked": "2026-12-24T06:47:31Z",
    "title": "CNET: Product reviews, advice, how-tos and the latest news - CNET",
    "generator": "WordPress 6.9.12",
    "feeds": [
@@ -9663,7 +9663,7 @@
   }
  },
  "cnn.com": {
-  "checked": "2026-11-23T06:49:20Z",
+  "checked": "2026-12-24T06:49:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9695,7 +9695,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:49:20Z",
+   "checked": "2026-12-24T06:49:25Z",
    "title": "Breaking News, Latest News and Videos | CNN",
    "generator": null,
    "feeds": [],
@@ -10243,16 +10243,16 @@
   }
  },
  "code.google.com": {
-  "checked": "2026-11-23T06:32:20Z",
+  "checked": "2026-12-24T06:32:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.210.110"
+    "142.251.41.142"
    ],
    "aaaa": [
-    "2607:f8b0:4009:815::200e"
+    "2607:f8b0:4009:816::200e"
    ],
    "cname": "code.l.google.com",
    "ns": [],
@@ -10264,7 +10264,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:32:20Z",
+   "checked": "2026-12-24T06:32:21Z",
    "title": "Google Code",
    "generator": null,
    "feeds": [],
@@ -11499,7 +11499,7 @@
   }
  },
  "cogmap.com": {
-  "checked": "2026-11-23T06:49:22Z",
+  "checked": "2026-12-24T06:49:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -11522,7 +11522,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-23T06:49:22Z",
+   "checked": "2026-12-24T06:49:26Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -11701,7 +11701,7 @@
   }
  },
  "coindesk.com": {
-  "checked": "2026-11-23T06:44:43Z",
+  "checked": "2026-12-24T06:45:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -11723,7 +11723,7 @@
    "status": 429
   },
   "home": {
-   "checked": "2026-11-23T06:44:43Z",
+   "checked": "2026-12-24T06:45:03Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -11821,7 +11821,7 @@
   }
  },
  "coinmetrics.substack.com": {
-  "checked": "2026-11-23T06:35:27Z",
+  "checked": "2026-12-24T06:35:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -11844,7 +11844,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:35:27Z",
+   "checked": "2026-12-24T06:35:35Z",
    "title": "Coin Metrics State of the Network | Substack",
    "generator": null,
    "feeds": [

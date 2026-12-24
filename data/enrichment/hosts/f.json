@@ -290,7 +290,7 @@
   }
  },
  "facebook.com": {
-  "checked": "2026-11-23T06:49:31Z",
+  "checked": "2026-12-24T06:49:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -316,8 +316,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:49:31Z",
-   "title": "Facebook",
+   "checked": "2026-12-24T06:49:36Z",
+   "title": "Facebook - log in or sign up",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -1089,7 +1089,7 @@
   }
  },
  "fastcodesign.com": {
-  "checked": "2026-11-23T06:47:33Z",
+  "checked": "2026-12-24T06:47:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1116,7 +1116,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:47:33Z",
+   "checked": "2026-12-24T06:47:37Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1977,7 +1977,7 @@
   }
  },
  "feedbin.com": {
-  "checked": "2026-11-23T06:35:45Z",
+  "checked": "2026-12-24T06:35:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2001,7 +2001,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:35:45Z",
+   "checked": "2026-12-24T06:35:57Z",
    "title": "Feedbin",
    "generator": null,
    "feeds": [
@@ -2073,7 +2073,7 @@
   }
  },
  "feelthebyrn.blog": {
-  "checked": "2026-11-23T06:45:55Z",
+  "checked": "2026-12-24T06:46:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2097,7 +2097,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:45:55Z",
+   "checked": "2026-12-24T06:46:11Z",
    "title": "Feel The Byrn | Fitness, Family, Finances",
    "generator": "WordPress.com",
    "feeds": [
@@ -2163,14 +2163,14 @@
   }
  },
  "feld.com": {
-  "checked": "2026-11-23T06:30:17Z",
+  "checked": "2026-12-24T06:30:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "216.150.1.65",
-    "216.150.1.193"
+    "216.150.16.129",
+    "216.150.16.193"
    ],
    "aaaa": [],
    "cname": null,
@@ -2186,9 +2186,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:30:17Z",
+   "checked": "2026-12-24T06:30:18Z",
    "title": "Feld Thoughts",
-   "generator": "Hugo 0.169.0",
+   "generator": "Hugo 0.172.2",
    "feeds": [
     {
      "type": "rss",
@@ -3432,7 +3432,7 @@
   }
  },
  "firstround.com": {
-  "checked": "2026-11-23T06:43:30Z",
+  "checked": "2026-12-24T06:43:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3443,8 +3443,8 @@
    "aaaa": [],
    "cname": null,
    "ns": [
-    "ns12.zoneedit.com",
-    "ns15.zoneedit.com"
+    "jimmy.ns.cloudflare.com",
+    "meg.ns.cloudflare.com"
    ],
    "mx": true
   },
@@ -3454,7 +3454,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:43:30Z",
+   "checked": "2026-12-24T06:43:52Z",
    "title": "Home | First Round",
    "generator": null,
    "feeds": [],
@@ -3691,7 +3691,7 @@
   }
  },
  "fivethirtyeight.com": {
-  "checked": "2026-11-23T06:49:33Z",
+  "checked": "2026-12-24T06:49:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3714,7 +3714,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:49:33Z",
+   "checked": "2026-12-24T06:49:39Z",
    "title": "Politics News | Breaking Political News, Video & Analysis-ABC News - ABC News",
    "generator": null,
    "feeds": [],
@@ -5431,7 +5431,7 @@
   }
  },
  "forbes.com": {
-  "checked": "2026-11-23T06:35:34Z",
+  "checked": "2026-12-24T06:35:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5458,7 +5458,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:35:34Z",
+   "checked": "2026-12-24T06:35:41Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7719,7 +7719,7 @@
   }
  },
  "friday.com": {
-  "checked": "2026-11-23T06:49:37Z",
+  "checked": "2026-12-24T06:49:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7742,7 +7742,7 @@
    "error": "tls: unable to get local issuer certificate"
   },
   "home": {
-   "checked": "2026-11-23T06:49:37Z",
+   "checked": "2026-12-24T06:49:43Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7966,7 +7966,7 @@
   }
  },
  "fs.blog": {
-  "checked": "2026-11-23T06:35:35Z",
+  "checked": "2026-12-24T06:35:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7992,7 +7992,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:35:35Z",
+   "checked": "2026-12-24T06:35:42Z",
    "title": "Think better. Decide better. Live better.",
    "generator": null,
    "feeds": [

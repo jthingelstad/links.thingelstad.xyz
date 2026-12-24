@@ -32,7 +32,7 @@
   }
  },
  "a.wholelottanothing.org": {
-  "checked": "2026-11-23T06:44:20Z",
+  "checked": "2026-12-24T06:44:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -59,9 +59,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:44:20Z",
+   "checked": "2026-12-24T06:44:40Z",
    "title": "A Whole Lotta Nothing",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.84",
    "feeds": [
     {
      "type": "rss",
@@ -96,7 +96,7 @@
   }
  },
  "a16z.com": {
-  "checked": "2026-11-23T06:35:17Z",
+  "checked": "2026-12-24T06:35:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -122,7 +122,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:35:17Z",
+   "checked": "2026-12-24T06:35:24Z",
    "title": "Andreessen Horowitz | Software Is Eating the World",
    "generator": null,
    "feeds": [],
@@ -1816,13 +1816,13 @@
   }
  },
  "activewin.com": {
-  "checked": "2026-11-23T06:50:16Z",
+  "checked": "2026-12-24T06:50:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "172.93.54.236"
+    "74.50.83.3"
    ],
    "aaaa": [],
    "cname": null,
@@ -1840,7 +1840,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:50:16Z",
+   "checked": "2026-12-24T06:50:22Z",
    "title": "ActiveWin.com - The Most Activated Windows Resource",
    "generator": null,
    "feeds": [
@@ -4141,14 +4141,12 @@
   }
  },
  "ajaxian.com": {
-  "checked": "2026-11-23T06:36:11Z",
+  "checked": "2026-12-24T06:36:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
-   "resolves": true,
-   "a": [
-    "34.120.117.196"
-   ],
+   "resolves": false,
+   "a": [],
    "aaaa": [],
    "cname": null,
    "ns": [
@@ -4163,19 +4161,19 @@
   },
   "https": {
    "reachable": false,
-   "redirects_http": true,
+   "redirects_http": false,
    "status": null,
-   "error": "tls: UNEXPECTED_EOF_WHILE_READING"
+   "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-23T06:36:11Z",
+   "checked": "2026-12-24T06:36:22Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "tls: UNEXPECTED_EOF_WHILE_READING"
+   "error": "does not resolve"
   },
   "rdap": {
    "domain": "ajaxian.com",
@@ -5702,7 +5700,7 @@
   }
  },
  "allenpike.com": {
-  "checked": "2026-11-23T06:33:54Z",
+  "checked": "2026-12-24T06:33:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5724,7 +5722,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:33:54Z",
+   "checked": "2026-12-24T06:33:57Z",
    "title": "Allen Pike, pixel crafter",
    "generator": null,
    "feeds": [
@@ -5761,7 +5759,7 @@
   }
  },
  "allfacebook.com": {
-  "checked": "2026-11-23T06:30:30Z",
+  "checked": "2026-12-24T06:30:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5787,7 +5785,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:30:30Z",
+   "checked": "2026-12-24T06:30:32Z",
    "title": "Performance Marketing: Latest Trends, Agency Strategies & More",
    "generator": "WordPress 7.1.5",
    "feeds": [],
@@ -5915,7 +5913,7 @@
   }
  },
  "allthingsd.com": {
-  "checked": "2026-11-23T06:48:15Z",
+  "checked": "2026-12-24T06:48:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5942,7 +5940,7 @@
    "status": 401
   },
   "home": {
-   "checked": "2026-11-23T06:48:15Z",
+   "checked": "2026-12-24T06:48:19Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5969,7 +5967,7 @@
   }
  },
  "allthingsdistributed.com": {
-  "checked": "2026-11-23T06:36:45Z",
+  "checked": "2026-12-24T06:37:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5996,7 +5994,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:36:45Z",
+   "checked": "2026-12-24T06:37:06Z",
    "title": "All Things Distributed",
    "generator": "Hugo 0.163.1",
    "feeds": [
@@ -6307,7 +6305,7 @@
   }
  },
  "amazon.com": {
-  "checked": "2026-11-23T06:45:33Z",
+  "checked": "2026-12-24T06:45:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6333,8 +6331,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:45:33Z",
-   "title": "Amazon.com. Spend less. Smile more.",
+   "checked": "2026-12-24T06:45:52Z",
+   "title": "Amazon.com",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -8177,7 +8175,7 @@
   }
  },
  "anildash.com": {
-  "checked": "2026-11-23T06:36:13Z",
+  "checked": "2026-12-24T06:36:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8201,9 +8199,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:36:13Z",
-   "title": "Home - Anil Dash",
-   "generator": "Eleventy v3.1.2",
+   "checked": "2026-12-24T06:36:22Z",
+   "title": "Anil Dash",
+   "generator": "Eleventy v3.1.8",
    "feeds": [
     {
      "type": "atom",
@@ -8503,7 +8501,7 @@
   }
  },
  "anniemueller.com": {
-  "checked": "2026-11-23T06:36:47Z",
+  "checked": "2026-12-24T06:37:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8528,7 +8526,7 @@
    "error": "tls: TLSV1_ALERT_INTERNAL_ERROR"
   },
   "home": {
-   "checked": "2026-11-23T06:36:47Z",
+   "checked": "2026-12-24T06:37:09Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9063,7 +9061,7 @@
   }
  },
  "antirez.com": {
-  "checked": "2026-11-23T06:43:18Z",
+  "checked": "2026-12-24T06:43:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9087,7 +9085,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:43:18Z",
+   "checked": "2026-12-24T06:43:40Z",
    "title": "List of posts - <antirez>",
    "generator": null,
    "feeds": [
@@ -9420,7 +9418,7 @@
   }
  },
  "apenwarr.ca": {
-  "checked": "2026-11-23T06:50:21Z",
+  "checked": "2026-12-24T06:50:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9445,7 +9443,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:50:21Z",
+   "checked": "2026-12-24T06:50:27Z",
    "title": "thundersnap 0.01: an undo button for everything - apenwarr",
    "generator": null,
    "feeds": [
@@ -10228,7 +10226,7 @@
   }
  },
  "appleinsider.com": {
-  "checked": "2026-11-23T06:31:58Z",
+  "checked": "2026-12-24T06:32:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10256,7 +10254,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:31:58Z",
+   "checked": "2026-12-24T06:32:01Z",
    "title": "Apple News, Rumors, Reviews, Prices & Deals | AppleInsider",
    "generator": null,
    "feeds": [],
@@ -10393,7 +10391,7 @@
   }
  },
  "appleworld.today": {
-  "checked": "2026-11-23T06:30:03Z",
+  "checked": "2026-12-24T06:30:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10416,9 +10414,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:30:03Z",
+   "checked": "2026-12-24T06:30:03Z",
    "title": "Apple World Today – A news site about Apple, Inc. products",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -12633,7 +12631,7 @@
   }
  },
  "arxiv.org": {
-  "checked": "2026-11-23T06:48:19Z",
+  "checked": "2026-12-24T06:48:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12660,7 +12658,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:48:19Z",
+   "checked": "2026-12-24T06:48:23Z",
    "title": "arXiv.org e-Print archive",
    "generator": null,
    "feeds": [],
@@ -13704,16 +13702,16 @@
   }
  },
  "atlassian.com": {
-  "checked": "2026-11-23T06:50:27Z",
+  "checked": "2026-12-24T06:50:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "54.192.55.3",
-    "54.192.55.30",
-    "54.192.55.51",
-    "54.192.55.78"
+    "52.84.127.19",
+    "52.84.127.74",
+    "52.84.127.90",
+    "52.84.127.98"
    ],
    "aaaa": [],
    "cname": null,
@@ -13731,7 +13729,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:50:27Z",
+   "checked": "2026-12-24T06:50:33Z",
    "title": "Collaboration software for software, IT and business teams | Atlassian",
    "generator": null,
    "feeds": [],
@@ -14175,14 +14173,14 @@
   }
  },
  "austinmann.com": {
-  "checked": "2026-11-23T06:36:50Z",
+  "checked": "2026-12-24T06:37:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "216.150.1.1",
-    "216.150.16.1"
+    "216.150.1.193",
+    "216.150.16.193"
    ],
    "aaaa": [],
    "cname": null,
@@ -14198,7 +14196,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:36:50Z",
+   "checked": "2026-12-24T06:37:12Z",
    "title": "Austin Mann — Travel Photographer",
    "generator": null,
    "feeds": [],
@@ -15207,26 +15205,26 @@
   }
  },
  "axios.com": {
-  "checked": "2026-11-23T06:48:21Z",
+  "checked": "2026-12-24T06:48:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "52.85.40.2",
-    "52.85.40.53",
-    "52.85.40.80",
-    "52.85.40.94"
+    "52.84.127.8",
+    "52.84.127.60",
+    "52.84.127.84",
+    "52.84.127.119"
    ],
    "aaaa": [
-    "2600:9000:2203:e00:f:2743:2840:93a1",
-    "2600:9000:2203:1000:f:2743:2840:93a1",
-    "2600:9000:2203:3e00:f:2743:2840:93a1",
-    "2600:9000:2203:8a00:f:2743:2840:93a1",
-    "2600:9000:2203:9800:f:2743:2840:93a1",
-    "2600:9000:2203:a200:f:2743:2840:93a1",
+    "2600:9000:2203:1800:f:2743:2840:93a1",
+    "2600:9000:2203:3200:f:2743:2840:93a1",
+    "2600:9000:2203:4000:f:2743:2840:93a1",
+    "2600:9000:2203:5200:f:2743:2840:93a1",
     "2600:9000:2203:a800:f:2743:2840:93a1",
-    "2600:9000:2203:e800:f:2743:2840:93a1"
+    "2600:9000:2203:b600:f:2743:2840:93a1",
+    "2600:9000:2203:ca00:f:2743:2840:93a1",
+    "2600:9000:2203:da00:f:2743:2840:93a1"
    ],
    "cname": null,
    "ns": [
@@ -15240,16 +15238,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:48:21Z",
-   "title": "Axios - Breaking news, U.S. news and politics, and local news",
+   "checked": "2026-12-24T06:48:25Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403 (Cloudflare challenge)"
   },
   "rdap": {
    "domain": "axios.com",
@@ -15520,17 +15519,17 @@
   }
  },
  "azure.microsoft.com": {
-  "checked": "2026-11-23T06:48:24Z",
+  "checked": "2026-12-24T06:48:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "2.16.234.149"
+    "23.197.194.123"
    ],
    "aaaa": [
-    "2600:1407:3c00:880::439b",
-    "2600:1407:3c00:8a3::439b"
+    "2600:1418:1000:48e::439b",
+    "2600:1418:1000:493::439b"
    ],
    "cname": "azure.microsoft.com.edgekey.net",
    "ns": [],
@@ -15542,7 +15541,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:48:24Z",
+   "checked": "2026-12-24T06:48:28Z",
    "title": "Cloud Computing Services | Microsoft Azure",
    "generator": null,
    "feeds": [],

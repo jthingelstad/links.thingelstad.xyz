@@ -1792,7 +1792,7 @@
   }
  },
  "bbc.com": {
-  "checked": "2026-11-23T06:32:01Z",
+  "checked": "2026-12-24T06:32:04Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1828,7 +1828,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:32:01Z",
+   "checked": "2026-12-24T06:32:04Z",
    "title": "BBC Home | Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio",
    "generator": null,
    "feeds": [],
@@ -2857,7 +2857,7 @@
   }
  },
  "ben-evans.com": {
-  "checked": "2026-11-23T06:36:53Z",
+  "checked": "2026-12-24T06:37:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2882,7 +2882,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:36:53Z",
+   "checked": "2026-12-24T06:37:15Z",
    "title": "Benedict Evans",
    "generator": null,
    "feeds": [],
@@ -3723,7 +3723,7 @@
   }
  },
  "bernoff.com": {
-  "checked": "2026-11-23T06:50:31Z",
+  "checked": "2026-12-24T06:50:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3737,7 +3737,7 @@
     "dns101.register.com",
     "dns102.register.com"
    ],
-   "mx": true
+   "mx": false
   },
   "https": {
    "reachable": true,
@@ -3745,7 +3745,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:50:31Z",
+   "checked": "2026-12-24T06:50:36Z",
    "title": "Home - Josh Bernoff",
    "generator": null,
    "feeds": [
@@ -6032,7 +6032,7 @@
   }
  },
  "bits.blogs.nytimes.com": {
-  "checked": "2026-11-23T06:50:33Z",
+  "checked": "2026-12-24T06:50:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6051,22 +6051,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:50:33Z",
-   "title": "Bits - The New York Times",
+   "checked": "2026-12-24T06:50:39Z",
+   "title": null,
    "generator": null,
-   "feeds": [
-    {
-     "type": "rss",
-     "url": "https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/column/bits/rss.xml",
-     "title": "RSS"
-    }
-   ],
+   "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403 (DataDome)"
   },
   "rdap": {
    "domain": "nytimes.com",
@@ -7029,7 +7024,7 @@
   }
  },
  "blog.1password.com": {
-  "checked": "2026-11-23T06:47:12Z",
+  "checked": "2026-12-24T06:47:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7041,14 +7036,14 @@
     "99.84.203.74"
    ],
    "aaaa": [
-    "2600:9000:20c5::7b4d:cd80:93a1",
-    "2600:9000:20c5:1e00:0:7b4d:cd80:93a1",
-    "2600:9000:20c5:6000:0:7b4d:cd80:93a1",
-    "2600:9000:20c5:7400:0:7b4d:cd80:93a1",
-    "2600:9000:20c5:8e00:0:7b4d:cd80:93a1",
-    "2600:9000:20c5:9800:0:7b4d:cd80:93a1",
-    "2600:9000:20c5:aa00:0:7b4d:cd80:93a1",
-    "2600:9000:20c5:c600:0:7b4d:cd80:93a1"
+    "2600:9000:20c5:2000:0:7b4d:cd80:93a1",
+    "2600:9000:20c5:2600:0:7b4d:cd80:93a1",
+    "2600:9000:20c5:2800:0:7b4d:cd80:93a1",
+    "2600:9000:20c5:4800:0:7b4d:cd80:93a1",
+    "2600:9000:20c5:7c00:0:7b4d:cd80:93a1",
+    "2600:9000:20c5:b800:0:7b4d:cd80:93a1",
+    "2600:9000:20c5:c000:0:7b4d:cd80:93a1",
+    "2600:9000:20c5:ca00:0:7b4d:cd80:93a1"
    ],
    "cname": null,
    "ns": [
@@ -7065,7 +7060,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:47:12Z",
+   "checked": "2026-12-24T06:47:18Z",
    "title": "Blog | 1Password",
    "generator": null,
    "feeds": [],
@@ -7330,16 +7325,16 @@
   }
  },
  "blog.agilebits.com": {
-  "checked": "2026-11-23T06:36:15Z",
+  "checked": "2026-12-24T06:36:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "18.172.134.15",
-    "18.172.134.40",
-    "18.172.134.79",
-    "18.172.134.102"
+    "99.84.203.14",
+    "99.84.203.26",
+    "99.84.203.27",
+    "99.84.203.44"
    ],
    "aaaa": [],
    "cname": null,
@@ -7352,7 +7347,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:36:15Z",
+   "checked": "2026-12-24T06:36:26Z",
    "title": "Blog | 1Password",
    "generator": null,
    "feeds": [],
@@ -9219,7 +9214,7 @@
   }
  },
  "blog.codinghorror.com": {
-  "checked": "2026-11-23T06:35:20Z",
+  "checked": "2026-12-24T06:35:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9244,9 +9239,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:35:20Z",
+   "checked": "2026-12-24T06:35:27Z",
    "title": "Coding Horror",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.84",
    "feeds": [
     {
      "type": "rss",
@@ -9309,7 +9304,7 @@
   }
  },
  "blog.coinbase.com": {
-  "checked": "2026-11-23T06:30:13Z",
+  "checked": "2026-12-24T06:30:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9332,7 +9327,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:30:13Z",
+   "checked": "2026-12-24T06:30:14Z",
    "title": "Blog",
    "generator": null,
    "feeds": [],
@@ -10662,7 +10657,7 @@
   }
  },
  "blog.emojipedia.org": {
-  "checked": "2026-11-23T06:45:36Z",
+  "checked": "2026-12-24T06:45:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10689,9 +10684,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:45:36Z",
+   "checked": "2026-12-24T06:45:54Z",
    "title": "Emojipedia Blog - The Latest Emoji News & Analysis",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.84",
    "feeds": [
     {
      "type": "rss",
@@ -10955,7 +10950,7 @@
   }
  },
  "blog.ethereum.org": {
-  "checked": "2026-11-23T06:45:38Z",
+  "checked": "2026-12-24T06:45:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10978,7 +10973,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:45:38Z",
+   "checked": "2026-12-24T06:45:57Z",
    "title": "Home | Ethereum Foundation Blog",
    "generator": null,
    "feeds": [
@@ -11498,24 +11493,19 @@
   }
  },
  "blog.github.com": {
-  "checked": "2026-11-23T06:48:29Z",
+  "checked": "2026-12-24T06:48:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "185.199.108.153",
-    "185.199.109.153",
-    "185.199.110.153",
-    "185.199.111.153"
+    "185.199.108.105",
+    "185.199.109.105",
+    "185.199.110.105",
+    "185.199.111.105"
    ],
-   "aaaa": [
-    "2606:50c0:8000::153",
-    "2606:50c0:8001::153",
-    "2606:50c0:8002::153",
-    "2606:50c0:8003::153"
-   ],
-   "cname": "github.github.io",
+   "aaaa": [],
+   "cname": null,
    "ns": [],
    "mx": false
   },
@@ -11525,19 +11515,14 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:48:29Z",
+   "checked": "2026-12-24T06:48:33Z",
    "title": "Home - The GitHub Blog",
-   "generator": "WordPress 7.1.5",
+   "generator": null,
    "feeds": [
     {
      "type": "rss",
-     "url": "https://github.blog/feed/",
+     "url": "https://blog.github.com/feed/",
      "title": "The GitHub Blog » Feed"
-    },
-    {
-     "type": "rss",
-     "url": "https://github.blog/comments/feed/",
-     "title": "The GitHub Blog » Comments Feed"
     }
    ],
    "hcard": false,
@@ -12027,7 +12012,7 @@
   }
  },
  "blog.halide.cam": {
-  "checked": "2026-11-23T06:47:14Z",
+  "checked": "2026-12-24T06:47:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12047,7 +12032,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'blog.halide.cam'"
   },
   "home": {
-   "checked": "2026-11-23T06:47:14Z",
+   "checked": "2026-12-24T06:47:20Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -12150,7 +12135,7 @@
   }
  },
  "blog.hipchat.com": {
-  "checked": "2026-11-23T06:48:31Z",
+  "checked": "2026-12-24T06:48:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12170,7 +12155,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-23T06:48:31Z",
+   "checked": "2026-12-24T06:48:36Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -12297,7 +12282,7 @@
   }
  },
  "blog.iconfactory.com": {
-  "checked": "2026-11-23T06:48:48Z",
+  "checked": "2026-12-24T06:48:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12316,7 +12301,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:48:48Z",
+   "checked": "2026-12-24T06:48:54Z",
    "title": "The Breakroom • A blog for the Iconfactory",
    "generator": null,
    "feeds": [
@@ -13247,7 +13232,7 @@
   }
  },
  "blog.kagi.com": {
-  "checked": "2026-11-23T06:50:35Z",
+  "checked": "2026-12-24T06:50:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13266,7 +13251,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:50:35Z",
+   "checked": "2026-12-24T06:50:40Z",
    "title": "Kagi Blog",
    "generator": null,
    "feeds": [],
@@ -14367,7 +14352,7 @@
   }
  },
  "blog.mozilla.org": {
-  "checked": "2026-11-23T06:50:38Z",
+  "checked": "2026-12-24T06:50:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -14387,7 +14372,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:50:38Z",
+   "checked": "2026-12-24T06:50:43Z",
    "title": "The Mozilla Blog",
    "generator": "WPML ver:4.6.11 stt:59,1,4,3,25,27,28,40,42,45,2;",
    "feeds": [
@@ -15085,7 +15070,7 @@
   }
  },
  "blog.pinboard.in": {
-  "checked": "2026-11-23T06:43:51Z",
+  "checked": "2026-12-24T06:44:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15104,7 +15089,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:43:51Z",
+   "checked": "2026-12-24T06:44:12Z",
    "title": "Pinboard Blog",
    "generator": null,
    "feeds": [
@@ -15168,7 +15153,7 @@
   }
  },
  "blog.planet5d.com": {
-  "checked": "2026-11-23T06:48:50Z",
+  "checked": "2026-12-24T06:48:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15191,9 +15176,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:48:50Z",
+   "checked": "2026-12-24T06:48:57Z",
    "title": "Slot Oyunları 2024 - En Çok Free Spin Veren 16 Casino Sitesi",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -15295,7 +15280,7 @@
   }
  },
  "blog.poap.xyz": {
-  "checked": "2026-11-23T06:50:42Z",
+  "checked": "2026-12-24T06:50:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15320,9 +15305,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:50:42Z",
+   "checked": "2026-12-24T06:50:47Z",
    "title": "POAP University",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.84",
    "feeds": [
     {
      "type": "rss",
@@ -15350,7 +15335,7 @@
   }
  },
  "blog.pragmaticengineer.com": {
-  "checked": "2026-11-23T06:47:16Z",
+  "checked": "2026-12-24T06:47:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15377,9 +15362,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:47:16Z",
+   "checked": "2026-12-24T06:47:21Z",
    "title": "The Pragmatic Engineer - The Pragmatic Engineer",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.84",
    "feeds": [
     {
      "type": "rss",
@@ -16239,7 +16224,7 @@
   }
  },
  "blog.sanebox.com": {
-  "checked": "2026-11-23T06:43:53Z",
+  "checked": "2026-12-24T06:44:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16259,7 +16244,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:43:53Z",
+   "checked": "2026-12-24T06:44:14Z",
    "title": "SaneBox Blog: Email Productivity Tips and AI Email Tools",
    "generator": null,
    "feeds": [
@@ -16766,7 +16751,7 @@
   }
  },
  "blog.stephenwolfram.com": {
-  "checked": "2026-11-23T06:48:54Z",
+  "checked": "2026-12-24T06:49:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16785,7 +16770,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:48:54Z",
+   "checked": "2026-12-24T06:49:00Z",
    "title": "Stephen Wolfram Writings",
    "generator": null,
    "feeds": [
@@ -17501,13 +17486,13 @@
   }
  },
  "blog.twitter.com": {
-  "checked": "2026-11-23T06:32:38Z",
+  "checked": "2026-12-24T06:32:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "172.66.0.227"
+    "162.159.140.229"
    ],
    "aaaa": [],
    "cname": "s.twitter.com",
@@ -17517,16 +17502,17 @@
   "https": {
    "reachable": true,
    "redirects_http": false,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:32:38Z",
-   "title": "Homepage",
+   "checked": "2026-12-24T06:32:40Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403 (Cloudflare challenge)"
   },
   "rdap": {
    "domain": "twitter.com",
@@ -17869,7 +17855,7 @@
   }
  },
  "blog.wikimedia.org": {
-  "checked": "2026-11-23T06:30:38Z",
+  "checked": "2026-12-24T06:30:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17890,7 +17876,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:30:38Z",
+   "checked": "2026-12-24T06:30:40Z",
    "title": "Diff – News from the Wikimedia movement",
    "generator": "WordPress 7.1.5",
    "feeds": [
@@ -18411,7 +18397,7 @@
   }
  },
  "blogs.adobe.com": {
-  "checked": "2026-11-23T06:44:23Z",
+  "checked": "2026-12-24T06:44:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -18434,7 +18420,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'blogs.adobe.com'"
   },
   "home": {
-   "checked": "2026-11-23T06:44:23Z",
+   "checked": "2026-12-24T06:44:44Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -18468,7 +18454,7 @@
   }
  },
  "blogs.atlassian.com": {
-  "checked": "2026-11-23T06:48:57Z",
+  "checked": "2026-12-24T06:49:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -18487,7 +18473,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:48:57Z",
+   "checked": "2026-12-24T06:49:03Z",
    "title": "Home - Inside Atlassian",
    "generator": null,
    "feeds": [
@@ -18526,16 +18512,16 @@
   }
  },
  "blogs.aws.amazon.com": {
-  "checked": "2026-11-23T06:35:22Z",
+  "checked": "2026-12-24T06:35:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "3.171.22.40",
-    "3.171.22.59",
-    "3.171.22.76",
-    "3.171.22.120"
+    "99.84.203.21",
+    "99.84.203.46",
+    "99.84.203.71",
+    "99.84.203.112"
    ],
    "aaaa": [],
    "cname": "blogs.cname-proxy.amazon.com",
@@ -18548,7 +18534,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:35:22Z",
+   "checked": "2026-12-24T06:35:29Z",
    "title": "AWS News Blog",
    "generator": null,
    "feeds": [
@@ -18932,7 +18918,7 @@
   }
  },
  "blogs.harvard.edu": {
-  "checked": "2026-11-23T06:45:41Z",
+  "checked": "2026-12-24T06:45:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -18951,7 +18937,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:45:41Z",
+   "checked": "2026-12-24T06:45:59Z",
    "title": "Weblogs at Harvard",
    "generator": null,
    "feeds": [],
@@ -18963,14 +18949,14 @@
   "rdap_error": "no RDAP service for .edu"
  },
  "blogs.hbr.org": {
-  "checked": "2026-11-23T06:49:00Z",
+  "checked": "2026-12-24T06:49:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "100.28.29.50",
-    "100.63.9.14"
+    "52.201.199.32",
+    "107.21.15.224"
    ],
    "aaaa": [],
    "cname": "webfarm.hbr.org",
@@ -18983,7 +18969,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:49:00Z",
+   "checked": "2026-12-24T06:49:06Z",
    "title": "Harvard Business Review - Ideas and Advice for Leaders",
    "generator": null,
    "feeds": [],
@@ -19011,7 +18997,7 @@
   }
  },
  "blogs.law.harvard.edu": {
-  "checked": "2026-11-23T06:49:04Z",
+  "checked": "2026-12-24T06:49:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -19030,7 +19016,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:49:04Z",
+   "checked": "2026-12-24T06:49:10Z",
    "title": "Weblogs at Harvard",
    "generator": null,
    "feeds": [],
@@ -19042,7 +19028,7 @@
   "rdap_error": "no RDAP service for .edu"
  },
  "blogs.microsoft.com": {
-  "checked": "2026-11-23T06:36:54Z",
+  "checked": "2026-12-24T06:37:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -19062,7 +19048,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:36:54Z",
+   "checked": "2026-12-24T06:37:16Z",
    "title": "The Official Microsoft Blog",
    "generator": null,
    "feeds": [
@@ -19805,7 +19791,7 @@
   }
  },
  "blogs.wsj.com": {
-  "checked": "2026-11-23T06:43:25Z",
+  "checked": "2026-12-24T06:43:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -19827,7 +19813,7 @@
    "status": 401
   },
   "home": {
-   "checked": "2026-11-23T06:43:25Z",
+   "checked": "2026-12-24T06:43:47Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -20691,7 +20677,7 @@
   }
  },
  "bobulate.com": {
-  "checked": "2026-11-23T06:49:06Z",
+  "checked": "2026-12-24T06:49:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -20717,7 +20703,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:49:06Z",
+   "checked": "2026-12-24T06:49:11Z",
    "title": "Bobulate - for Intentional Organization",
    "generator": null,
    "feeds": [
@@ -20927,7 +20913,7 @@
   }
  },
  "boingboing.net": {
-  "checked": "2026-11-23T06:44:35Z",
+  "checked": "2026-12-24T06:44:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -20950,24 +20936,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:44:35Z",
-   "title": "Boing Boing - A Directory of Mostly Wonderful Things",
-   "generator": "Site Kit by Google 1.191.0",
-   "feeds": [
-    {
-     "type": "rss",
-     "url": "https://boingboing.net/feed",
-     "title": "Boing Boing » Feed"
-    }
-   ],
+   "checked": "2026-12-24T06:44:56Z",
+   "title": null,
+   "generator": null,
+   "feeds": [],
    "hcard": false,
-   "rel_me": [
-    "https://mastodon.cloud/@boingboing"
-   ],
-   "webmention": null
+   "rel_me": [],
+   "webmention": null,
+   "error": "HTTP 403 (Cloudflare challenge)"
   },
   "rdap": {
    "domain": "boingboing.net",
@@ -21709,7 +21688,7 @@
   }
  },
  "boston.com": {
-  "checked": "2026-11-23T06:44:37Z",
+  "checked": "2026-12-24T06:44:58Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -21735,7 +21714,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:44:37Z",
+   "checked": "2026-12-24T06:44:58Z",
    "title": "Boston.com: Local breaking news, sports, weather, and things to do",
    "generator": null,
    "feeds": [
@@ -21832,18 +21811,18 @@
   }
  },
  "bothsidesofthetable.com": {
-  "checked": "2026-11-23T06:49:09Z",
+  "checked": "2026-12-24T06:49:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.25.235",
-    "172.67.134.227"
+    "104.21.16.1",
+    "104.21.32.1"
    ],
    "aaaa": [
-    "2606:4700:3033::6815:19eb",
-    "2606:4700:3033::ac43:86e3"
+    "2606:4700:3030::6815:1001",
+    "2606:4700:3030::6815:2001"
    ],
    "cname": null,
    "ns": [
@@ -21858,7 +21837,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:49:09Z",
+   "checked": "2026-12-24T06:49:14Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -23332,7 +23311,7 @@
   }
  },
  "brettterpstra.com": {
-  "checked": "2026-11-23T06:33:56Z",
+  "checked": "2026-12-24T06:33:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23358,7 +23337,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:33:56Z",
+   "checked": "2026-12-24T06:33:59Z",
    "title": "BrettTerpstra.com",
    "generator": null,
    "feeds": [
@@ -23372,7 +23351,7 @@
    "rel_me": [
     "https://brett.trpstra.net/brettterpstra",
     "https://github.com/ttscoff",
-    "https://bookmarks.scoffb.in/bookmarks/shared?user=ttscoff",
+    "https://bookmarks.brettterpstra.com/bookmarks/shared?user=ttscoff",
     "https://hachyderm.io/@ttscoff/",
     "https://signal.me/#eu/N87TCkLNIzbLmBvkF8VlSwzmMK0gJPL4pBHdmfwveKoBuQ2egD5IIYEB4bO5z_RC",
     "https://github.com/ttscoff/",
@@ -25518,7 +25497,7 @@
   }
  },
  "businessweek.com": {
-  "checked": "2026-11-23T06:45:44Z",
+  "checked": "2026-12-24T06:46:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25543,16 +25522,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:45:44Z",
-   "title": "Bloomberg Businessweek - Bloomberg",
+   "checked": "2026-12-24T06:46:03Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   },
   "rdap": {
    "domain": "businessweek.com",
@@ -25958,7 +25938,7 @@
   }
  },
  "buzzfeed.com": {
-  "checked": "2026-11-23T06:44:38Z",
+  "checked": "2026-12-24T06:44:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25985,7 +25965,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:44:38Z",
+   "checked": "2026-12-24T06:44:59Z",
    "title": "BuzzFeed",
    "generator": null,
    "feeds": [],
@@ -26016,7 +25996,7 @@
   }
  },
  "buzzfeednews.com": {
-  "checked": "2026-11-23T06:36:57Z",
+  "checked": "2026-12-24T06:37:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -26043,7 +26023,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:36:57Z",
+   "checked": "2026-12-24T06:37:19Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -26071,7 +26051,7 @@
   }
  },
  "buzzmachine.com": {
-  "checked": "2026-11-23T06:36:18Z",
+  "checked": "2026-12-24T06:36:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -26095,9 +26075,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:36:18Z",
+   "checked": "2026-12-24T06:36:29Z",
    "title": "BuzzMachine by Jeff Jarvis",
-   "generator": "Site Kit by Google 1.192.0",
+   "generator": "Site Kit by Google 1.194.0",
    "feeds": [
     {
      "type": "rss",

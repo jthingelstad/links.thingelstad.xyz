@@ -269,7 +269,7 @@
   }
  },
  "vanityfair.com": {
-  "checked": "2026-11-23T06:31:54Z",
+  "checked": "2026-12-24T06:31:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -297,7 +297,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:31:54Z",
+   "checked": "2026-12-24T06:31:57Z",
    "title": "Vanity Fair - Entertainment, Politics, and Fashion News | Vanity Fair",
    "generator": null,
    "feeds": [
@@ -1581,7 +1581,7 @@
   }
  },
  "vice.com": {
-  "checked": "2026-11-23T06:36:42Z",
+  "checked": "2026-12-24T06:36:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1600,29 +1600,20 @@
    "mx": true
   },
   "https": {
-   "reachable": true,
+   "reachable": false,
    "redirects_http": true,
-   "status": 200
+   "status": null,
+   "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-23T06:36:42Z",
-   "title": "VICE - VICE is the definitive guide to enlightening information.",
-   "generator": "WordPress 7.0.9",
-   "feeds": [
-    {
-     "type": "rss",
-     "url": "https://www.vice.com/feed/",
-     "title": "VICE » Feed"
-    },
-    {
-     "type": "rss",
-     "url": "https://www.vice.com/comments/feed/",
-     "title": "VICE » Comments Feed"
-    }
-   ],
+   "checked": "2026-12-24T06:36:50Z",
+   "title": null,
+   "generator": null,
+   "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "timeout"
   },
   "rdap": {
    "domain": "vice.com",
@@ -3030,7 +3021,7 @@
   }
  },
  "vitalik.ca": {
-  "checked": "2026-11-23T06:44:20Z",
+  "checked": "2026-12-24T06:44:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3051,7 +3042,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-23T06:44:20Z",
+   "checked": "2026-12-24T06:44:40Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3076,7 +3067,7 @@
   }
  },
  "vitalik.eth.limo": {
-  "checked": "2026-11-23T06:36:06Z",
+  "checked": "2026-12-24T06:36:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3101,7 +3092,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:36:06Z",
+   "checked": "2026-12-24T06:36:17Z",
    "title": "Vitalik Buterin's website",
    "generator": null,
    "feeds": [
@@ -3490,7 +3481,7 @@
   }
  },
  "vox.com": {
-  "checked": "2026-11-23T06:32:18Z",
+  "checked": "2026-12-24T06:32:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3517,7 +3508,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:32:18Z",
+   "checked": "2026-12-24T06:32:19Z",
    "title": "Vox",
    "generator": null,
    "feeds": [

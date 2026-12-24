@@ -587,7 +587,7 @@
   }
  },
  "dailykos.com": {
-  "checked": "2026-11-23T06:30:41Z",
+  "checked": "2026-12-24T06:30:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -613,7 +613,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:30:41Z",
+   "checked": "2026-12-24T06:30:43Z",
    "title": "Daily Kos - The Liberal Media",
    "generator": null,
    "feeds": [
@@ -1695,7 +1695,7 @@
   }
  },
  "danielmiessler.com": {
-  "checked": "2026-11-23T06:49:22Z",
+  "checked": "2026-12-24T06:49:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1723,7 +1723,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:49:22Z",
+   "checked": "2026-12-24T06:49:26Z",
    "title": "Home | Daniel Miessler",
    "generator": "VitePress v1.6.4",
    "feeds": [],
@@ -1930,7 +1930,7 @@
   }
  },
  "danluu.com": {
-  "checked": "2026-11-23T06:49:25Z",
+  "checked": "2026-12-24T06:49:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1952,11 +1952,11 @@
   },
   "https": {
    "reachable": true,
-   "redirects_http": false,
+   "redirects_http": true,
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:49:25Z",
+   "checked": "2026-12-24T06:49:30Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2629,7 +2629,7 @@
   }
  },
  "dashes.com": {
-  "checked": "2026-11-23T06:43:56Z",
+  "checked": "2026-12-24T06:44:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2654,9 +2654,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:43:56Z",
-   "title": "Home - Anil Dash",
-   "generator": "Eleventy v3.1.2",
+   "checked": "2026-12-24T06:44:17Z",
+   "title": "Anil Dash",
+   "generator": "Eleventy v3.1.8",
    "feeds": [
     {
      "type": "atom",
@@ -4222,7 +4222,7 @@
   }
  },
  "dayoneapp.com": {
-  "checked": "2026-11-23T06:49:27Z",
+  "checked": "2026-12-24T06:49:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4247,7 +4247,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:49:27Z",
+   "checked": "2026-12-24T06:49:32Z",
    "title": "Day One Journal App | Your Journal For Life",
    "generator": null,
    "feeds": [
@@ -7106,14 +7106,14 @@
   }
  },
  "developer.apple.com": {
-  "checked": "2026-11-23T06:47:28Z",
+  "checked": "2026-12-24T06:47:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "17.253.27.144",
-    "17.253.27.154"
+    "17.253.49.201",
+    "17.253.49.202"
    ],
    "aaaa": [
     "2620:149:a28:f000::1",
@@ -7129,7 +7129,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:47:28Z",
+   "checked": "2026-12-24T06:47:32Z",
    "title": "Apple Developer",
    "generator": null,
    "feeds": [],
@@ -7490,7 +7490,7 @@
   }
  },
  "developers.facebook.com": {
-  "checked": "2026-11-23T06:35:30Z",
+  "checked": "2026-12-24T06:35:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7499,7 +7499,7 @@
     "157.240.254.12"
    ],
    "aaaa": [
-    "2a03:2880:f366:8d:face:b00c:0:2"
+    "2a03:2880:f03a:12:face:b00c:0:2"
    ],
    "cname": "developers.c10r.facebook.com",
    "ns": [],
@@ -7511,7 +7511,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:35:30Z",
+   "checked": "2026-12-24T06:35:37Z",
    "title": "Social technologies | Meta for Developers",
    "generator": null,
    "feeds": [],
@@ -7542,16 +7542,16 @@
   }
  },
  "developers.google.com": {
-  "checked": "2026-11-23T06:45:51Z",
+  "checked": "2026-12-24T06:46:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.250.177.238"
+    "142.251.210.238"
    ],
    "aaaa": [
-    "2607:f8b0:4009:80d::200e"
+    "2607:f8b0:4009:80f::200e"
    ],
    "cname": null,
    "ns": [],
@@ -7563,7 +7563,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:45:51Z",
+   "checked": "2026-12-24T06:46:08Z",
    "title": "Google for Developers | Build with Gemini",
    "generator": null,
    "feeds": [],
@@ -8942,7 +8942,7 @@
   }
  },
  "dilbert.com": {
-  "checked": "2026-11-23T06:47:30Z",
+  "checked": "2026-12-24T06:47:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8965,7 +8965,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:47:30Z",
+   "checked": "2026-12-24T06:47:34Z",
    "title": "Dilbert.com",
    "generator": "Starfield Technologies; Go Daddy Website Builder 8.0.0000",
    "feeds": [],
@@ -12228,7 +12228,7 @@
   }
  },
  "dpreview.com": {
-  "checked": "2026-11-23T06:35:43Z",
+  "checked": "2026-12-24T06:35:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12251,9 +12251,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:35:43Z",
+   "checked": "2026-12-24T06:35:51Z",
    "title": "Home | DPReview | Photography News, Gear Reviews & Community",
-   "generator": "dominant-color-images 1.2.1",
+   "generator": "dominant-color-images 1.3.0",
    "feeds": [
     {
      "type": "rss",
@@ -14077,7 +14077,7 @@
   }
  },
  "duncandavidson.com": {
-  "checked": "2026-11-23T06:44:45Z",
+  "checked": "2026-12-24T06:45:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -14103,7 +14103,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:44:45Z",
+   "checked": "2026-12-24T06:45:06Z",
    "title": "Duncan Davidson — Notes on AI, craft, systems, and the web",
    "generator": null,
    "feeds": [
