@@ -83,6 +83,14 @@ const crawlers = await crawlerFunction();
 const robots = (uri, type) =>
   crawlers(viewerResponse(uri, type)).headers['x-robots-tag']?.value;
 
+test('a redirect never leaves this site', () => {
+  // "//host/x" and "/\\host/x" in a Location header name another host.
+  assert.equal(redirected('//example.com/x'), '/example.com/x/');
+  assert.equal(redirected('/\\example.com/x'), '/example.com/x/');
+  assert.equal(redirected('//example.com/index.html'), '/example.com/');
+  assert.equal(redirected('//example.com/x?a=1'), '/example.com/x/?a=1');
+});
+
 test('only HTML pages may be indexed', () => {
   assert.equal(
     robots('/links/0123456789ab/index.html', 'text/html; charset=utf-8'),
