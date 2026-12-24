@@ -1,6 +1,7 @@
 // The one place the site's URLs are formed. data.ts re-exports all of it for
-// the pages; the MCP server (src/mcp/) imports it directly, since it cannot
-// read data/. Permalinks and twins depend on these never changing.
+// the pages. (The site's own MCP server, src/mcp/, imported it directly until
+// it was retired on 2026-12-05.) Permalinks and twins depend on these never
+// changing.
 //
 // No Node imports and no data: pure functions of what they are given.
 import type { Kind } from './kinds.ts';

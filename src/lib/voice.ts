@@ -6,9 +6,10 @@
 // page's own words as bare text; on 2026-10-24 those notes were quoted at
 // the source, so one rule covers every year. The one reading left is a note
 // of a single paragraph that opens with a quote mark, taken as a quotation.
-// "agent" is provenance, not a reading: the agent tags a bookmark whose note
-// it writes (~/.openclaw/workspace/skills/pinboard-enrichment), and the label
-// is read from that tag alone, never from the text.
+// "agent" is provenance, not a reading: the agent tagged a bookmark whose note
+// it wrote (OpenClaw's pinboard-enrichment skill, until OpenClaw was retired
+// on 2026-12-06), and the label is read from that tag alone, never from the
+// text.
 //
 // data.ts labels every link with it at build.
 import { prepare } from './markdown.ts';

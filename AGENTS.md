@@ -62,8 +62,9 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   alone: bare text is Jamie's (`jamie`), a `>` blockquote is the page's words
   (`excerpt`), a blockquote inside Jamie's text is `mixed`. There is no year rule:
   the page excerpts the bookmarklet saved before 2017 were quoted at the source on
-  2026-10-24. `agent` is provenance, read from the `_agent` tag the OpenClaw
-  `pinboard-enrichment` skill adds to every note it writes, never from the text. The
+  2026-10-24. `agent` is provenance, read from the `_agent` tag, never from the text;
+  the OpenClaw `pinboard-enrichment` skill added it to every note it wrote, until
+  OpenClaw was retired on 2026-12-06. The
   site, the twins and the llms files label with it.
 - **The database.** `npm run db` (`tools/build_db.py`, stdlib only) writes
   `public/links.db` from the JSON; `npm run build` runs it first. It is gitignored,
@@ -172,9 +173,10 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   `links-site` distribution uses the shared `edge` web ACL (projects-sysadmin `edge-waf`
   stack; rules count only until tuned). A new
   file extension needs its Content-Type in `tools/delivery-plan.mjs` or the deploy
-  stops. The sync and the enrichment run on the Mac as the nightly launchd job
-  `com.thingelstad.links-nightly` (`tools/nightly.sh` at 00:30 Central; the plist is in
-  `launchd/`), which commits `data/` and `public/media` as "Nightly: sync and
+  stops. The sync and the enrichment run on the Mac as the nightly Dagu job
+  `build-linking-things-nightly` (`tools/nightly.sh` at 00:30 Central; the job is
+  `dags/build-linking-things-nightly.yaml` in `otto-ops`, moved there from launchd on
+  2026-11-01), which commits `data/` and `public/media` as "Nightly: sync and
   enrichment, <date>" and pushes, and the push releases to the AWS publisher. CI never holds the token. The
   job needs the main checkout on `main` and clean, so work in a worktree. A night
   does a night's share of the host recheck (250 hosts for the 30-day check;

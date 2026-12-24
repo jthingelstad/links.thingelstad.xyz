@@ -74,8 +74,8 @@ records are there:
 | CNAME | `links`                                                     | the CloudFront domain in `infra/deployment.json` |
 | CNAME | the ACM validation host (`_<hash>.links`, printed by apply) | the ACM validation value (keep it for renewal)   |
 
-The bootstrap script still prints them formatted for Namecheap; put them in the zone
-stack instead. The certificate stack can own its validation record later
+The bootstrap script still prints them as host and target, the form Namecheap's panel
+took at launch; put them in the zone stack instead. The certificate stack can own its validation record later
 (`DomainValidationOptions` with the zone's `HostedZoneId`); until then it stays in the
 zone stack.
 
@@ -237,9 +237,12 @@ validation exits 1 and leaves the tree as it is for a look. A run that publishes
 `sky.py`, `enrich_hosts.py` or `enrich_facts.py` failed ends with exit 4 and names them in
 the log's last line, so the scheduler does not record a clean night.
 
-**When:** 00:30 Mac time (US Central), from
-`launchd/com.thingelstad.links-nightly.plist` (`StartCalendarInterval`; a Mac asleep at
-00:30 runs it on waking). A first pass over the 7,064 hosts and 16,524 Wayback lookups
+**When:** 00:30 Mac time (US Central), from Dagu, the scheduler in the `otto-ops`
+repository: the job is `build-linking-things-nightly`
+(`dags/build-linking-things-nightly.yaml` there, schedule `30 0 * * *`, a three-hour
+timeout), which runs `/bin/bash tools/nightly.sh` from the main checkout. It ran from
+launchd (`com.thingelstad.links-nightly`) until 2026-11-01; that plist is no longer in
+this repository and no launchd job is loaded. A first pass over the 7,064 hosts and 16,524 Wayback lookups
 takes about three weeks of nights of about three hours each (2026-10-24: 1,000 hosts in
 75 minutes, 800 Wayback lookups in 97 minutes at the 6 s pace, committed at 03:21
 Central). That pass ended on 2026-11-17. Since 2026-11-29 the per-night host limit in
@@ -251,7 +254,10 @@ failed and the step took most of an hour. The answers already recorded stay; not
 the archive again.
 
 **Logs:** `~/Library/Logs/links/nightly.log`, every line stamped in US Central, with each
-tool's full output; launchd's own `nightly.out` and `nightly.err` beside it. The lock is
+tool's full output. Dagu keeps each run's status and output too (`dagu status
+build-linking-things-nightly`, `dagu history build-linking-things-nightly`, or its UI).
+The `nightly.out` and `nightly.err` beside the log are launchd's, last written on
+2026-11-01. The lock is
 `~/Library/Logs/links/nightly.lock`.
 
 **The checkout must be left on `main` and clean.** Do other work in a separate worktree
@@ -259,17 +265,10 @@ or clone. A checkout on another branch, with an uncommitted change or an untrack
 or diverged from origin, makes the job exit 2 without touching anything; the log says
 why, and the next night tries again.
 
-**Install**, once:
-
-```sh
-mkdir -p ~/Library/Logs/links
-cp launchd/com.thingelstad.links-nightly.plist ~/Library/LaunchAgents/
-launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.thingelstad.links-nightly.plist
-launchctl print gui/$(id -u)/com.thingelstad.links-nightly | head -20
-```
-
-To change it, `launchctl bootout gui/$(id -u)/com.thingelstad.links-nightly`, edit,
-and bootstrap again. To run it now, `launchctl kickstart gui/$(id -u)/com.thingelstad.links-nightly`.
+**Install and changes:** nothing is installed from this repository. The schedule, the
+timeout and the command are the job file in `otto-ops`, changed by a pull request there
+(its `AGENTS.md` has how a job goes live and how to check runs). The script makes its
+own log directory.
 
 **A bounded trial by hand**, from the checkout, on main and clean:
 

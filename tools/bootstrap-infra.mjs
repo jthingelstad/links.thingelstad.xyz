@@ -13,7 +13,9 @@
 // The certificate goes last because
 // its stack does not finish until the ACM validation record is in DNS: apply
 // prints that record as soon as ACM has it, together with the site's record,
-// so Jamie adds both at Namecheap in one visit while apply waits. If apply is
+// so both go into the thingelstad.xyz Route 53 zone stack in one change while
+// apply waits (projects-sysadmin, config/dns-thingelstad-xyz-stack.yaml; they
+// were Jamie's Namecheap step until DNS moved on 2026-10-27). If apply is
 // cut off, run it again: finished stacks report no changes and a stack still
 // in progress is waited for. Each apply or attach rewrites
 // infra/deployment.json from the live stacks. Infrastructure changes after
@@ -345,8 +347,8 @@ if (site.DistributionDomain)
 const cert = outputs(await converge(stacks.certificate, 'certificate'));
 await record({ certificateArn: cert.CertificateArn || null });
 
-// The records for Namecheap again, now that everything has run (host values
-// are relative to thingelstad.xyz).
+// The records for the zone stack again, now that everything has run (host
+// values are relative to thingelstad.xyz).
 let certificateStatus = null;
 if (cert.CertificateArn) {
   const { Certificate } = await acm.send(
