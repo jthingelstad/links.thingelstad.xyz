@@ -147,7 +147,8 @@ export function linkMarkdown(link: Link) {
   const c = connectionsOf(link);
   const appears = appearances.get(link.id) ?? [];
   const out = [
-    `# ${link.title}`,
+    // A saved title may hold line breaks, which would leave the heading empty.
+    `# ${link.title.replace(/\s+/g, ' ').trim() || link.url}`,
     '',
     `<${link.url}>`,
     '',

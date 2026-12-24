@@ -7,6 +7,7 @@ import { test } from 'node:test';
 import * as data from '../src/lib/data.ts';
 import * as feeds from '../src/lib/feeds.ts';
 import * as dataset from '../src/lib/dataset.ts';
+import * as twins from '../src/lib/twins.ts';
 import { kindOf } from '../src/lib/kinds.ts';
 import { publicRecords } from './public-records.mjs';
 
@@ -287,4 +288,30 @@ test('a year llms record: title, URL, date and host, issues, permalink, note', (
   );
   const bare = data.links.find((l) => !l.hasNote);
   assert.ok(dataset.llmsRecord(bare).trimEnd().endsWith('/'));
+});
+
+test("feeds say whose words a note is, and only when they are not Jamie's", () => {
+  const content = (voice) => {
+    const link = data.links.findLast((l) => l.voice === voice);
+    const feed = { ...feeds.siteFeed, links: [link] };
+    const [item] = feeds.jsonFeed(feed).items;
+    return { ...item, rss: feeds.rssFeed(feed) };
+  };
+  for (const [voice, label] of [
+    ['excerpt', 'From the page (quoted, not Jamie'],
+    ['agent', "From an agent that works Jamie's reading queue"],
+  ]) {
+    const item = content(voice);
+    assert.ok(item.content_text.includes(label), voice);
+    assert.ok(item.rss.includes(label.split("'")[0]), voice);
+  }
+  assert.ok(!content('jamie').content_text.includes('From an agent'));
+  assert.ok(!content('jamie').content_text.includes('From the page'));
+});
+
+test('every Markdown twin opens with its title on one line', () => {
+  for (const link of data.links.filter(
+    (l) => /[\r\n]/.test(l.title) || !l.title.trim(),
+  ))
+    assert.match(twins.linkMarkdown(link), /^# \S/, link.id);
 });
