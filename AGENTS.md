@@ -198,6 +198,12 @@ is `docs/DATA.md`; read them before changing structure, URLs or data.
   A failed ping never fails the deploy. Only the publisher's deploy pings;
   `npm run deploy:plan` shows the list. `public/<key>.txt` is the key file, public by
   design: never remove it or put it behind a redirect.
+- The site sends a Content-Security-Policy (`infra/site.json`, 2026-12-24): its own
+  files, Tinylytics, WebAssembly for Pagefind, each inline script by its hash, and
+  frames only from the two video hosts. `npm run validate:site` fails when a built page
+  has an inline script or a video host the policy does not name, so the nightly build
+  stops before it publishes a page browsers would break. Add the hash it prints (or the
+  host) to the policy and run `npm run infra:apply` before the page change merges.
 - Infrastructure changes go through reviewed CloudFormation change sets with the
   `cloud-engineer` identity (`npm run infra:plan` to review, `npm run infra:apply` on
   Jamie's go, `npm run infra:attach` once for the certificate), never through the

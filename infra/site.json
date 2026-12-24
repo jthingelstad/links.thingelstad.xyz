@@ -75,6 +75,10 @@
             "Fn::Sub": "${AWS::StackName}-headers"
           },
           "SecurityHeadersConfig": {
+            "ContentSecurityPolicy": {
+              "ContentSecurityPolicy": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' https://tinylytics.app 'sha256-i20y9Mbe21/1iRaDUZonKuPwo4pqUhDAkRO6SIDdEdg=' 'sha256-Hz3govGz7lQizRPjQIpHr7gr/iyLXSOVmJiCvd9JZTU=' 'sha256-+T+g2X2Pb0n7usXkJ4qslSFsTL6hNoB4obeZmKwrPQk=' 'sha256-vC42bs19SO2cbrdzszpNpVZMZBHk7dpVjmkfF6Jq1jA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://avatars.micro.blog; font-src 'self'; media-src 'self'; connect-src 'self' https://tinylytics.app; frame-src https://www.youtube-nocookie.com https://player.vimeo.com; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
+              "Override": true
+            },
             "ContentTypeOptions": {
               "Override": true
             },

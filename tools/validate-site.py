@@ -90,6 +90,7 @@ Adapted from poap.thingelstad.xyz's validator. It checks:
   names the shards the build read, as it does for the build.
 """
 
+import base64
 import hashlib
 import json
 import math
@@ -116,7 +117,9 @@ SITE = "https://links.thingelstad.xyz"
 SHARE_IMAGE = "/share.jpg"
 # A record's card, from cards.thingelstad.com: /links/<id>/ draws at
 # /links/links/<id>.png, at the v the page hashed from what the card shows.
-RECORD_CARD = re.compile(r"https://cards\.thingelstad\.com/links/links/([0-9a-f]{12})\.png\?v=[0-9a-f]{10}")
+RECORD_CARD = re.compile(
+    r"https://cards\.thingelstad\.com/links/links/([0-9a-f]{12})\.png\?v=[0-9a-f]{10}"
+)
 # A lens page's sky card: /issues/354/ draws at /links/issues/354.png, the
 # front page at /links/index.png; the card maker reads its h-feed.
 SKY_CARD = re.compile(r"https://cards\.thingelstad\.com/links/([a-z0-9./-]+)\.png\?v=[0-9a-f]{10}")
@@ -143,8 +146,18 @@ KINDS = ["video", "repository", "book", "paper", "article", "newsletter", "podca
 KIND_PAGE_LIMIT = 1000
 # Keys that would say whether a link or a host works; never in a twin.
 LIVENESS_KEYS = {
-    "alive", "status", "final_url", "redirects", "redirects_http", "reachable", "resolves",
-    "dns", "https", "error", "rdap_error", "content_type",
+    "alive",
+    "status",
+    "final_url",
+    "redirects",
+    "redirects_http",
+    "reachable",
+    "resolves",
+    "dns",
+    "https",
+    "error",
+    "rdap_error",
+    "content_type",
 }
 # Words of the enrichment's liveness that no built file names.
 LIVENESS_WORDS = {"final_url", "redirects_http", "rdap_error"}
@@ -154,8 +167,17 @@ DB_TABLES = {
     "hosts": ["host", "links", "first", "last"],
     "issues": ["key", "number", "slug", "title", "date", "url"],
     "appearances": ["issue_key", "position", "id", "url", "text", "section"],
-    "host_facts": ["host", "registered", "registrar", "expires", "home_title", "generator",
-                   "hcard", "webmention", "feeds"],
+    "host_facts": [
+        "host",
+        "registered",
+        "registrar",
+        "expires",
+        "home_title",
+        "generator",
+        "hcard",
+        "webmention",
+        "feeds",
+    ],
     "wayback": ["id", "first", "last", "count", "count_capped"],
     "facts": ["id", "method", "kind", "json"],
     "meta": ["key", "value"],
@@ -346,8 +368,10 @@ def off_site(ref):
     parts = urlsplit(ref)
     if ref.startswith("//"):
         return True
-    return bool(parts.scheme) and parts.scheme in ("http", "https") and (
-        f"{parts.scheme}://{parts.netloc}" != SITE
+    return (
+        bool(parts.scheme)
+        and parts.scheme in ("http", "https")
+        and (f"{parts.scheme}://{parts.netloc}" != SITE)
     )
 
 
@@ -356,7 +380,7 @@ RECORD_PATH = re.compile(r"^/links/([0-9a-f]{12})/$")
 
 def record_id(url):
     """The id of a record permalink (absolute or a path), or None."""
-    path = url[len(SITE):] if url.startswith(SITE + "/") else url
+    path = url[len(SITE) :] if url.startswith(SITE + "/") else url
     match = RECORD_PATH.match(path)
     return match and match.group(1)
 
@@ -382,9 +406,7 @@ def check_sky_card(rel, url, parser, problems):
         problems.append(f"{rel}: the sky card's u-sky is {said.get('u-sky')}, not {SKY_MAP}")
     counts = said.get("p-link-count", [])
     year = re.fullmatch(r"/years/(\d{4})/", url)
-    fixed = url.startswith("/issues/") or (
-        year and int(year.group(1)) < datetime.now(CENTRAL).year
-    )
+    fixed = url.startswith("/issues/") or (year and int(year.group(1)) < datetime.now(CENTRAL).year)
     if counts and (not fixed or len(counts) != 1 or not re.fullmatch(r"[1-9]\d*", counts[0] or "")):
         problems.append(f"{rel}: a count {counts} on a sky card whose number is not fixed")
     if fixed and not counts and parser.row_records:
@@ -411,9 +433,11 @@ def check_card_map(ids, topics, problems):
         problems.append(f"{where}: a star's light or warmth out of 0 to 1")
     glows = card.get("glows", [])
     if len(glows) != topics or not all(
-        isinstance(g, list) and len(g) == 4
+        isinstance(g, list)
+        and len(g) == 4
         and all(isinstance(v, (int, float)) and math.isfinite(v) for v in g[:3])
-        and isinstance(g[3], str) and re.fullmatch(r"#[0-9a-f]{6}", g[3])
+        and isinstance(g[3], str)
+        and re.fullmatch(r"#[0-9a-f]{6}", g[3])
         for g in glows
     ):
         problems.append(f"{where}: not one glow a topic, [x, y, r, #colour]")
@@ -438,7 +462,9 @@ def check_microformats(rel, url, parser, saved, problems):
         # lists links.
         if SKY_PAGE.fullmatch(url):
             if parser.feeds != ["main"] or parser.feed_urls != [SITE + url] or parser.entries:
-                problems.append(f"{rel}: main is not its one h-feed, with the page as u-url and no entry")
+                problems.append(
+                    f"{rel}: main is not its one h-feed, with the page as u-url and no entry"
+                )
         elif parser.feeds or parser.entries:
             problems.append(f"{rel}: an h-feed or h-entry on a page that lists no records")
         return
@@ -455,8 +481,10 @@ def check_microformats(rel, url, parser, saved, problems):
 
 def central_moment(moment):
     """True when an aware datetime carries the offset Central had then."""
-    return moment is not None and moment.tzinfo is not None and (
-        moment.utcoffset() == moment.astimezone(CENTRAL).utcoffset()
+    return (
+        moment is not None
+        and moment.tzinfo is not None
+        and (moment.utcoffset() == moment.astimezone(CENTRAL).utcoffset())
     )
 
 
@@ -663,9 +691,9 @@ def check_parts(problems):
     if index.get("version") != 2 or index.get("site") != SITE or index.get("count") != len(joined):
         problems.append("years/links.json: version, site or count wrong")
     saved = [row.get("saved") for row in joined]
-    if index.get("first_saved") != min(saved, default=None) or index.get(
-        "last_saved"
-    ) != max(saved, default=None):
+    if index.get("first_saved") != min(saved, default=None) or index.get("last_saved") != max(
+        saved, default=None
+    ):
         problems.append("years/links.json: first_saved or last_saved wrong")
     return index, joined
 
@@ -682,8 +710,10 @@ def check_dataset(data_links, newest, host_pages, twin_kinds, problems):
     for row in rows:
         link = by_id.get(row.get("id"))
         same = link is not None and all(row.get(f) == link[f] for f in MIRROR_FIELDS)
-        if not same or list(row) != MIRROR_FIELDS + ["permalink", "kind"] or (
-            row["permalink"] != f"{SITE}/links/{row['id']}/"
+        if (
+            not same
+            or list(row) != MIRROR_FIELDS + ["permalink", "kind"]
+            or (row["permalink"] != f"{SITE}/links/{row['id']}/")
         ):
             problems.append(f"parts: {row.get('id')} is not its record as data/links has it")
         elif row["kind"] != twin_kinds.get(row["id"]):
@@ -798,7 +828,9 @@ def check_suggest(data_links, twin_kinds, twin_hosts, problems):
         counts = by_host.get(row[0], {})
         first, last = (min(counts), max(counts)) if counts else (0, -1)
         if len(row) != 3 or row[2] != [first] + [counts.get(y, 0) for y in range(first, last + 1)]:
-            problems.append(f"search/suggest.json: {row[0]}'s years are not its links' Central years")
+            problems.append(
+                f"search/suggest.json: {row[0]}'s years are not its links' Central years"
+            )
             break
     joined = sorted(
         load_json("issues.json", problems).get("issues", []),
@@ -820,7 +852,9 @@ def check_suggest(data_links, twin_kinds, twin_hosts, problems):
         year = central_year(link["saved"])
         years[year] = years.get(year, 0) + 1
     if suggest["years"] != [[y, years[y]] for y in sorted(years, reverse=True)]:
-        problems.append("search/suggest.json: years are not each Central year's count, newest first")
+        problems.append(
+            "search/suggest.json: years are not each Central year's count, newest first"
+        )
     kinds = [[kind, sum(1 for k in twin_kinds.values() if k == kind)] for kind in KINDS]
     if suggest["kinds"] != kinds:
         problems.append("search/suggest.json: kinds are not each kind's count, in order")
@@ -854,8 +888,17 @@ def check_sky(data_links, problems):
     strays = [i for i in ids if i not in by_id]
     if strays:
         problems.append(f"{where}: {len(strays)} stars are no record (first {strays[0]})")
-    lengths = {"titles": n, "host": n, "kind": n, "day": n, "note": n, "topic": n,
-               "neighbors": n, "meaning": 3 * n, "time": 2 * n}
+    lengths = {
+        "titles": n,
+        "host": n,
+        "kind": n,
+        "day": n,
+        "note": n,
+        "topic": n,
+        "neighbors": n,
+        "meaning": 3 * n,
+        "time": 2 * n,
+    }
     for key, size in lengths.items():
         if len(sky.get(key, [])) != size:
             problems.append(f"{where}: {key} holds {len(sky.get(key, []))}, not {size}")
@@ -870,8 +913,10 @@ def check_sky(data_links, problems):
     if sum(t["size"] for t in sky.get("topics", [])) != n:
         problems.append(f"{where}: the topics' sizes do not add up to the stars")
     for i, near in enumerate(sky["neighbors"]):
-        if len(near) > 10 or len(set(near)) != len(near) or any(
-            not 0 <= j < n or j == i for j in near
+        if (
+            len(near) > 10
+            or len(set(near)) != len(near)
+            or any(not 0 <= j < n or j == i for j in near)
         ):
             problems.append(f"{where}: {ids[i]}'s neighbours are out of range")
             break
@@ -886,10 +931,7 @@ def check_sky(data_links, problems):
         if sky["day"][i] != (saved.astimezone(CENTRAL).date() - epoch).days:
             problems.append(f"{where}: {star}'s day is not its Central day")
             break
-    return {
-        star: [ids[j] for j in near if 0 <= j < n]
-        for star, near in zip(ids, sky["neighbors"])
-    }
+    return {star: [ids[j] for j in near if 0 <= j < n] for star, near in zip(ids, sky["neighbors"])}
 
 
 NEAREST = re.compile(r'<section class="section meaning">(.*?)</section>', re.S)
@@ -960,12 +1002,16 @@ def check_llms(data_links, problems):
     file = DIST / "llms.txt"
     llms = file.read_text() if file.exists() else ""
     lines = llms.splitlines()
-    if not lines or not lines[0].startswith("# ") or not any(line.startswith("> ") for line in lines):
+    if (
+        not lines
+        or not lines[0].startswith("# ")
+        or not any(line.startswith("> ") for line in lines)
+    ):
         problems.append("llms.txt: needs an H1 and a blockquote summary")
     problems += llms_shape_problems(llms)
     targets = re.findall(r"\]\(([^)\s]+)\)", llms)
     for target in targets:
-        path = target[len(SITE):] if target.startswith(SITE + "/") else None
+        path = target[len(SITE) :] if target.startswith(SITE + "/") else None
         if path is None or not built(unquote(urlsplit(path).path)):
             problems.append(f"llms.txt: {target} is not a built file on this site")
     if (DIST / "llms-full.txt").exists():
@@ -986,7 +1032,9 @@ def check_llms(data_links, problems):
             problems.append(f"llms.txt: does not link {rel}")
         text = f.read_text()
         if len(text.encode()) > LLMS_YEAR_LIMIT:
-            problems.append(f"{rel}: over {LLMS_YEAR_LIMIT // 1_000_000} MB; split the year by month")
+            problems.append(
+                f"{rel}: over {LLMS_YEAR_LIMIT // 1_000_000} MB; split the year by month"
+            )
         if not text.startswith("# ") or "\n> " not in text:
             problems.append(f"{rel}: needs an H1 and a blockquote summary")
         ids = [record_id(url) for url in RECORD_LINE.findall(text)]
@@ -999,7 +1047,10 @@ def check_llms(data_links, problems):
             moment = saved.get(i)
             if moment is None:
                 problems.append(f"{rel}: {i} is not a saved link")
-            elif datetime.fromisoformat(moment.replace("Z", "+00:00")).astimezone(CENTRAL).year != year:
+            elif (
+                datetime.fromisoformat(moment.replace("Z", "+00:00")).astimezone(CENTRAL).year
+                != year
+            ):
                 problems.append(f"{rel}: {i} was not saved in {year}")
         moments = [saved[i] for i in ids if i in saved]
         if moments != sorted(moments, reverse=True):
@@ -1066,7 +1117,8 @@ def liveness_words(data_links):
                     if isinstance(value, str) and len(value.strip()) >= 6:
                         words.add(value.strip())
     saved = "\n".join(
-        f"{link['url']} {link['title']} {link['note']} {' '.join(link['tags'])}" for link in data_links
+        f"{link['url']} {link['title']} {link['note']} {' '.join(link['tags'])}"
+        for link in data_links
     )
     return sorted(word for word in words if word not in saved)
 
@@ -1083,7 +1135,11 @@ def check_kinds(twin_kinds, record_kinds, newest, kind_pages, alternates, listed
         by_kind[kind].append(record)
         if record_kinds.get(record) != kind:
             problems.append(f"links/{record}/: its Pagefind kind is not its twin's, {kind}")
-    built = {p.name for p in (DIST / "kinds").iterdir() if p.is_dir()} if (DIST / "kinds").exists() else set()
+    built = (
+        {p.name for p in (DIST / "kinds").iterdir() if p.is_dir()}
+        if (DIST / "kinds").exists()
+        else set()
+    )
     if built != set(KINDS):
         problems.append(f"kinds/: pages for {sorted(built)}, not {KINDS}")
     index = kind_pages.get("/kinds/")
@@ -1094,7 +1150,11 @@ def check_kinds(twin_kinds, record_kinds, newest, kind_pages, alternates, listed
     for kind, records in by_kind.items():
         url = f"/kinds/{kind}/"
         page = kind_pages.get(url)
-        if counts.get(kind) != str(len(records)) or not page or page.lede_count != str(len(records)):
+        if (
+            counts.get(kind) != str(len(records))
+            or not page
+            or page.lede_count != str(len(records))
+        ):
             problems.append(f"{url}: does not count its {len(records)} links")
         if listed_records.get(url) != records[:KIND_PAGE_LIMIT]:
             problems.append(
@@ -1201,6 +1261,80 @@ def robots_allows(rules, path):
     return max(matches, default=(0, True))[1]
 
 
+# Script types a browser does not run: data blocks, which no policy governs.
+DATA_SCRIPT_TYPES = {"application/json", "application/ld+json"}
+
+
+class InlineCode(HTMLParser):
+    """What the Content-Security-Policy has to allow on a page: the inline scripts a
+    browser would run, the hosts of its video embeds, and any inline event handler."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=False)
+        self.scripts = []
+        self.embeds = set()
+        self.handler = False
+        self._body = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        self.handler = self.handler or any(name.startswith("on") for name in attrs)
+        if attrs.get("data-embed"):
+            parts = urlsplit(attrs["data-embed"])
+            self.embeds.add(f"{parts.scheme}://{parts.netloc}")
+        kind = (attrs.get("type") or "").strip().lower()
+        if tag == "script" and "src" not in attrs and kind not in DATA_SCRIPT_TYPES:
+            self._body = []
+
+    def handle_data(self, data):
+        if self._body is not None:
+            self._body.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "script" and self._body is not None:
+            self.scripts.append("".join(self._body))
+            self._body = None
+
+
+def policy_problems(pages):
+    """The Content-Security-Policy in infra/site.json names each inline script by its
+    hash and each video host in frame-src. A script or host that changes must change
+    there too, through npm run infra:apply, before the page is published, or browsers
+    refuse it."""
+    policy = json.loads((ROOT / "infra/site.json").read_text())["Resources"]["Headers"][
+        "Properties"
+    ]["ResponseHeadersPolicyConfig"]["SecurityHeadersConfig"]["ContentSecurityPolicy"][
+        "ContentSecurityPolicy"
+    ]
+    directives = {part.split()[0]: part.split()[1:] for part in policy.split(";") if part.strip()}
+    problems = set()
+    seen = set()
+    for page in pages:
+        code = InlineCode()
+        code.feed(page.read_text())
+        for body in code.scripts:
+            if body in seen:
+                continue
+            seen.add(body)
+            digest = base64.b64encode(hashlib.sha256(body.encode()).digest()).decode()
+            if f"'sha256-{digest}'" not in directives["script-src"]:
+                problems.add(
+                    f"an inline script the Content-Security-Policy does not name: add "
+                    f"'sha256-{digest}' to script-src in infra/site.json and apply it first"
+                )
+        for host in code.embeds - set(directives["frame-src"]):
+            problems.add(
+                f"{host} embeds are not in the Content-Security-Policy's frame-src "
+                "(infra/site.json)"
+            )
+        if code.handler:
+            problems.add(
+                f"{page.relative_to(DIST).as_posix()}: an inline event handler, "
+                "which the Content-Security-Policy refuses"
+            )
+    return sorted(problems)
+
+
 def main():
     problems = []
     if not (DIST / SHARE_IMAGE.lstrip("/")).is_file():
@@ -1213,11 +1347,15 @@ def main():
     pages = sorted(DIST.rglob("*.html"))
     if not pages:
         sys.exit("No pages in dist/. Run npm run build first.")
-    data_links = merge_bookmarks([
-        link
-        for file in sorted((ROOT / "data/links").glob("[0-9][0-9][0-9][0-9].json"))
-        for link in json.loads(file.read_text())
-    ], ROOT / "data")
+    problems += policy_problems(pages)
+    data_links = merge_bookmarks(
+        [
+            link
+            for file in sorted((ROOT / "data/links").glob("[0-9][0-9][0-9][0-9].json"))
+            for link in json.loads(file.read_text())
+        ],
+        ROOT / "data",
+    )
     # A saved link about Tinylytics would put its name in the content; then
     # only the fetch checks apply, and this says so.
     content_names_tinylytics = any(
@@ -1251,13 +1389,13 @@ def main():
         if parser.noindex and rel != "404.html":
             noindex.add(url)
             if not re.fullmatch(r"/(links|hosts)/[^/]+/|/surprise/", url):
-                problems.append(f"{rel}: marked noindex, but only records, host pages and /surprise/ may be")
+                problems.append(
+                    f"{rel}: marked noindex, but only records, host pages and /surprise/ may be"
+                )
         alternates[url] = parser.alternates
         kudos[url] = parser.kudos
         if url.startswith(("/hosts/", "/kinds/")) or url == "/newest/":
-            listed_records[url] = [
-                record_id(ref) for ref in parser.refs if record_id(ref)
-            ]
+            listed_records[url] = [record_id(ref) for ref in parser.refs if record_id(ref)]
         if record_id(url):
             record_kinds[record_id(url)] = parser.kind
             nearest[record_id(url)] = nearest_listed(text)
@@ -1286,9 +1424,13 @@ def main():
         if PRODUCTION and loaded != 1:
             problems.append(f"{rel}: loads the Tinylytics script {loaded} times, not once")
         if PRODUCTION and loaded and text.count(TINYLYTICS_SITE) != 1:
-            problems.append(f"{rel}: the Tinylytics loader does not set data-site to this site once")
-        if mentions and not content_names_tinylytics and (
-            not PRODUCTION or mentions != text.count(TINYLYTICS) or mentions != loaded
+            problems.append(
+                f"{rel}: the Tinylytics loader does not set data-site to this site once"
+            )
+        if (
+            mentions
+            and not content_names_tinylytics
+            and (not PRODUCTION or mentions != text.count(TINYLYTICS) or mentions != loaded)
         ):
             problems.append(
                 f"{rel}: mentions tinylytics.app"
@@ -1321,7 +1463,7 @@ def main():
             parts = urlsplit(ref)
             if parts.scheme or ref.startswith(("//", "data:", "mailto:")):
                 if ref.startswith(SITE + "/"):
-                    parts = urlsplit(ref[len(SITE):])
+                    parts = urlsplit(ref[len(SITE) :])
                 else:
                     continue
             if ref.startswith("#"):
@@ -1420,8 +1562,13 @@ def main():
         image = (doc.get("facts") or {}).get("image")
         if image:
             images += 1
-            if not image.startswith(SITE + "/media/") or not target_file(image[len(SITE):]).exists():
-                problems.append(f"links/{record}.json: its image {image} is not built under /media/")
+            if (
+                not image.startswith(SITE + "/media/")
+                or not target_file(image[len(SITE) :]).exists()
+            ):
+                problems.append(
+                    f"links/{record}.json: its image {image} is not built under /media/"
+                )
         md_text = markdown.read_text() if markdown.exists() else None
         if md_text is None:
             problems.append(f"links/{record}/: no Markdown twin")
@@ -1433,8 +1580,7 @@ def main():
         missing = sorted(set(saved) - set(records))[:5]
         extra = sorted(set(records) - set(saved))[:5]
         problems.append(
-            f"{len(records)} record pages for {len(saved)} links"
-            f" (missing {missing}, extra {extra})"
+            f"{len(records)} record pages for {len(saved)} links (missing {missing}, extra {extra})"
         )
 
     # Pagefind.
@@ -1456,8 +1602,7 @@ def main():
 
     check_tinylytics(records, kudos, loaders, content_names_tinylytics, problems)
     newest = [
-        link["id"]
-        for link in sorted(data_links, key=lambda r: (r["saved"], r["id"]), reverse=True)
+        link["id"] for link in sorted(data_links, key=lambda r: (r["saved"], r["id"]), reverse=True)
     ]
     host_pages = sorted((DIST / "hosts").glob("*/index.html"))
     feeds = check_feeds(newest, host_pages, alternates, listed_records, problems)
