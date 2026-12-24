@@ -22,6 +22,7 @@ import enrich_pages  # noqa: E402
 from linking import dns, jsonio, web  # noqa: E402
 from linking import wayback as wb  # noqa: E402
 from linking.urls import md5_hex  # noqa: E402
+from linking.validate import Report, check_enrichment, check_links  # noqa: E402
 from test_enrich_dns import APEX, NXDOMAIN  # noqa: E402
 from test_enrich_web import FakeClock, FakeTransport, public_resolver  # noqa: E402
 
@@ -39,6 +40,11 @@ LINKS = {
     "2026": [record("https://www.macstories.net/b", "2026-10-01T00:00:00Z")],
 }
 ALIVE, DEAD, NEW = (LINKS["2005"][0]["id"], LINKS["2005"][1]["id"], LINKS["2026"][0]["id"])
+
+WAYBACK_ONLY = {
+    "checked": "2026-11-01T06:21:32Z", "method": "enrich_pages", "version": 1,
+    "wayback": {"first": "2015-03-10T13:28:42Z", "last": "2026-03-05T21:38:58Z", "count": 41, "checked": "2026-11-01T06:21:32Z"},
+}
 
 
 class Clock:
@@ -79,6 +85,41 @@ class Base(unittest.TestCase):
         with contextlib.redirect_stdout(out):
             code = function(argv, **deps)
         return code, out.getvalue()
+
+
+class PrunePages(Base):
+    """A bookmark made private or deleted takes its page record with it, or validation stops every night."""
+
+    def setUp(self):
+        super().setUp()
+        self.pages = self.data / "enrichment" / "pages"
+        for year, links in LINKS.items():
+            jsonio.write_json(self.pages / f"{year}.json", {link["id"]: WAYBACK_ONLY for link in links})
+        jsonio.write_json(self.data / "links" / "2005.json", [LINKS["2005"][0]])
+
+    def errors(self):
+        report = Report()
+        links = check_links(report, self.data / "links")
+        check_enrichment(report, self.data / "enrichment", dict(links), self.data / "no-media")
+        return report.errors
+
+    def test_a_removed_link_leaves_and_validation_passes_without_a_request(self):
+        self.assertEqual(len(self.errors()), 1, self.errors())
+        code, out = self.quiet(enrich_pages.main, ["--data", str(self.data), "--prune", "--dry-run"])
+        self.assertEqual(code, 0)
+        self.assertEqual(len(self.errors()), 1, "a dry run writes nothing")
+        code, out = self.quiet(enrich_pages.main, ["--data", str(self.data), "--prune"], web_client=None)
+        self.assertEqual(code, 0)
+        self.assertIn("prune: 1 dropped, 0 moved; 1 shard file(s) changed", out)
+        self.assertEqual(self.errors(), [])
+        self.assertEqual(list(jsonio.load(self.pages / "2005.json")), [ALIVE])
+        self.assertEqual(list(jsonio.load(self.pages / "2026.json")), [NEW])
+
+    def test_the_nightly_prunes_before_it_validates(self):
+        text = (TOOLS / "nightly.sh").read_text()
+        prune = text.index('step pages "0" "${PY[@]}" tools/enrich_pages.py --prune')
+        self.assertLess(text.index('step sync "0,3"'), prune)
+        self.assertLess(prune, text.index('step validate "0"'))
 
 
 class FakeResolver:

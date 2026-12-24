@@ -9,7 +9,9 @@ for the site. Wayback is one CDX request per link at a six-second pace;
 --wayback-only picks links with no Wayback answer, then answers older than
 a year, whatever their liveness. A link the archive refuses to answer for
 (a 403 that says so) is recorded as refused and never asked about again;
-only --ids, a person naming the link, asks once more. Writes only under <data>/enrichment/pages/.
+only --ids, a person naming the link, asks once more. --prune observes nothing:
+it takes out the records of links that are no longer public, which the nightly
+needs before it validates. Writes only under <data>/enrichment/pages/.
 See tools/README.md.
 """
 
@@ -63,6 +65,11 @@ def parse_args(argv):
         action="store_true",
         help="Wayback only: links with no Wayback answer first, in saved order, then answers older than a year",
     )
+    mode.add_argument(
+        "--prune",
+        action="store_true",
+        help="observe nothing: only drop the records of links no longer public (no network)",
+    )
     parser.add_argument("--dry-run", action="store_true", help="print the selection; no network, no writes")
     args = parser.parse_args(argv)
     if args.year is not None and not re.fullmatch(r"\d{4}", args.year):
@@ -105,6 +112,11 @@ def run(args, *, web_client=None, now=now_utc, clock=time.monotonic):
         log(f"left alone (not shard files): {', '.join(store.ignored)}")
     if store.dropped or store.moved:
         log(f"{store.dropped} record(s) for links no longer public dropped, {store.moved} moved")
+    if args.prune:
+        verb = "would change" if args.dry_run else "changed"
+        changed = [] if args.dry_run else store.flush()
+        log(f"prune: {store.dropped} dropped, {store.moved} moved; {len(changed)} shard file(s) {verb}")
+        return EXIT_OK
 
     mode = "wayback" if args.wayback_only else "liveness"
     when = now()

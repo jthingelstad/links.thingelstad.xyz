@@ -226,7 +226,8 @@ loads `.env` and `GITHUB_TOKEN` from `gh auth token` without echoing either; run
 archive, never the active local Weekly checkout); `sky.py`, which embeds the new links
 on Bedrock as `cloud-engineer` (the profile's `credential_process` needs no login) and
 makes them stars, keeping the vectors in
-`~/Library/Application Support/links.thingelstad.xyz/vectors/`; then, one after another, `enrich_hosts.py --limit 250`,
+`~/Library/Application Support/links.thingelstad.xyz/vectors/`; `enrich_pages.py --prune`, which drops what was observed about links that are
+no longer public (offline); then, one after another, `enrich_hosts.py --limit 250`,
 and `enrich_facts.py --limit 500`;
 validates `data/`; commits `data/` and `public/media/` as `Linking Things nightly` with
 the message `Nightly: sync and enrichment, <YYYY-MM-DD>` and each step's summary in the

@@ -1,8 +1,8 @@
 #!/bin/bash
 # The nightly job (docs/deployment.md, "The nightly job"): sync Pinboard, join
-# the issues, bring the sky up to date, run the two enrichment tools one after
-# another, validate data/, then commit data/ and public/media/ and push to main,
-# which deploys.
+# the issues, bring the sky up to date, drop the page records of links no longer
+# public, run the two enrichment tools one after another, validate data/, then
+# commit data/ and public/media/ and push to main, which deploys.
 #
 #   tools/nightly.sh [--dry-run] [--hosts N] [--facts N] [repo]
 #
@@ -12,9 +12,9 @@
 # even the log or the lock), and no secret is read.
 #
 # Exit codes: 0 done (or nothing to commit); 1 a step failed (sync, join,
-# validation or the push; the tree is left as it is); 2 the preflight refused
-# (wrong branch, a dirty tree, diverged from origin, another run holds the
-# lock); 4 the run finished (validated, and committed and pushed if anything
+# the page records, validation or the push; the tree is left as it is); 2 the
+# preflight refused (wrong branch, a dirty tree, diverged from origin, another
+# run holds the lock); 4 the run finished (validated, and committed and pushed if anything
 # changed) but a best-effort step failed (the sky, enrich_hosts or
 # enrich_facts; the log's last line names which); 64 a bad argument.
 #
@@ -40,7 +40,7 @@ PUSH_WAITS=(2 4 8 16)
 COMMITTER=(-c "user.name=Linking Things nightly" -c "user.email=links-nightly@thingelstad.com")
 
 usage() {
-	sed -n '2,21p' "$0" | sed 's/^# \{0,1\}//' >&2
+	sed -n '2,23p' "$0" | sed 's/^# \{0,1\}//' >&2
 	exit "${1:-64}"
 }
 
@@ -239,6 +239,7 @@ if ((DRY_RUN)); then
 		last="its dry run exited $code: $last"
 	fi
 	log "plan: tools/sky.py (Bedrock as cloud-engineer; a failure is logged, the run goes on and ends with exit 4): $last"
+	log "plan: tools/enrich_pages.py --prune (offline; drops what was observed about links no longer public)"
 	# The enrichment tools' own dry runs: offline, no writes (-B: no bytecode either).
 	for planned in "enrich_hosts.py --limit $HOSTS_LIMIT" "enrich_facts.py --limit $FACTS_LIMIT"; do
 		read -r -a words <<<"$planned"
@@ -287,6 +288,13 @@ step join "0" "${PY[@]}" tools/join_issues.py
 # New links become stars. Exit 1 (Bedrock or the identity check failed) still
 # takes removed links out of the sky; the new ones wait for the next night.
 best_effort sky "${PY[@]}" tools/sky.py
+
+# What was observed about a page leaves with its link. The two tools below prune
+# their own records; nothing else in the nightly loads this folder, and
+# validation refuses a record for a link that is no longer public, so without
+# this a link made private or deleted would stop every night and stay up.
+step pages "0" "${PY[@]}" tools/enrich_pages.py --prune
+((STEP_CODE == 0)) || fail "tools/enrich_pages.py --prune exited $STEP_CODE; nothing committed"
 
 # One after another, never in parallel. A tool that stops early (a rate limit,
 # a bot wall) has already written what it learned; the
