@@ -469,6 +469,7 @@ python3 -I tools/enrich_pages.py --wayback-only --limit 800   # Wayback, the old
 python3 -I tools/enrich_pages.py --sample 150 --no-wayback    # a spread across every year
 python3 -I tools/enrich_pages.py --year 2009 --dry-run
 python3 -I tools/enrich_pages.py --ids 8b8dc6b42f12,5029bebcaf78
+python3 -I tools/enrich_pages.py --prune                      # no network: drop records of links no longer public (nightly)
 ```
 
 Selection: links never observed first, in saved order; then links due again by
