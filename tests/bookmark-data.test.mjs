@@ -59,6 +59,7 @@ test('the static reader publishes fast arrivals and a later snapshot controls ed
           record,
         },
       },
+      skipped: ['c'.repeat(64)],
     });
     const read = () => {
       const result = spawnSync(
@@ -66,7 +67,7 @@ test('the static reader publishes fast arrivals and a later snapshot controls ed
         [
           '--input-type=module',
           '-e',
-          "import {links,bookmarkStars,importedChange} from './src/lib/data.ts'; console.log(JSON.stringify({links,bookmarkStars,importedChange}));",
+          "import {links,bookmarkStars,bookmarkCaptureIds,importedChange} from './src/lib/data.ts'; console.log(JSON.stringify({links,bookmarkStars,bookmarkCaptureIds,importedChange}));",
         ],
         { env: { ...process.env, LINKS_ROOT: root }, encoding: 'utf8' },
       );
@@ -76,6 +77,10 @@ test('the static reader publishes fast arrivals and a later snapshot controls ed
     assert.equal(read().links[0].title, 'Captured');
     assert.equal(read().bookmarkStars[0].id, '123');
     assert.equal(read().importedChange, state.updated);
+    assert.deepEqual(read().bookmarkCaptureIds, [
+      'b'.repeat(64),
+      'c'.repeat(64),
+    ]);
     await json('data/links/2026.json', [{ ...record, title: 'Edited later' }]);
     assert.equal(read().links[0].title, 'Edited later');
     await json('data/links/2026.json', []);

@@ -109,16 +109,21 @@ interface BookmarkCapture {
   imported: boolean;
   record: MirrorLink;
 }
-const bookmarkLedger: Record<string, BookmarkCapture> = (() => {
-  try {
-    return read<{ version: number; captures: Record<string, BookmarkCapture> }>(
-      'data/derived/bookmarks.json',
-    ).captures;
-  } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return {};
-    throw error;
-  }
-})();
+interface BookmarkLedger {
+  version: number;
+  captures: Record<string, BookmarkCapture>;
+  skipped?: string[]; // digests of captures that cannot be pages
+}
+const { captures: bookmarkLedger, skipped: skippedCaptures = [] } =
+  ((): BookmarkLedger => {
+    try {
+      return read<BookmarkLedger>('data/derived/bookmarks.json');
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === 'ENOENT')
+        return { version: 1, captures: {} };
+      throw error;
+    }
+  })();
 
 // Dates, in Central.
 const zone = 'America/Chicago';
@@ -299,7 +304,12 @@ export const newest = [...links].reverse();
 export const linkById = new Map(links.map((link) => [link.id, link]));
 // A later full sync may remove or privatise an imported bookmark. Such a
 // record must disappear from the public arrival fact too.
-export const bookmarkCaptureIds = Object.keys(bookmarkLedger);
+// Every capture this build dealt with, the ones left out too, so the job that
+// sent them stops asking for a build.
+export const bookmarkCaptureIds = [
+  ...Object.keys(bookmarkLedger),
+  ...skippedCaptures,
+];
 export const bookmarkStars = Object.values(bookmarkLedger)
   .filter(
     (capture) =>

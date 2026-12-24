@@ -13,12 +13,36 @@ from pathlib import Path
 
 from linking import jsonio
 from linking.pinboard import SyncError, parse_posts, parse_stamp, read_state, shard
-from linking.validate import Report, check_record
+from linking.urls import web_url_problem
+from linking.validate import Report, check_record, credential_label
 
 LEDGER = "data/derived/bookmarks.json"
 
 
-def import_bookmarks(root, inbox):
+def unpublishable(post):
+    """Why this bookmark cannot be a page here, or None.
+
+    A capture stays in the inbox, and every build replays it, so refusing the
+    whole batch over one would stop every publication, a privacy removal too,
+    until its object was deleted by hand. It is left out and named instead. The
+    nightly's full sync still stops on the same bookmark, which is where Jamie
+    hears of it. Never repeats the URL or the note.
+    """
+    problem = web_url_problem(post["href"])
+    if problem:
+        return problem
+    # As validation reads it: a line of the ledger at a time.
+    label = next(filter(None, map(credential_label, jsonio.dumps(post).split("\n"))), None)
+    return f"looks like a credential ({label})" if label else None
+
+
+def import_bookmarks(root, inbox, skipped=None):
+    """Returns how many bookmarks were added. Appends (digest, reason) to skipped.
+
+    The ledger lists the digests left out, so the site reports them as handled
+    and the half-hourly job stops waking the publisher for them.
+    """
+    skipped = [] if skipped is None else skipped
     root, inbox = Path(root), Path(inbox)
     ledger_path = root / LEDGER
     ledger = jsonio.load(ledger_path) if ledger_path.exists() else {"version": 1, "captures": {}}
@@ -46,6 +70,10 @@ def import_bookmarks(root, inbox):
         posts = parse_posts(json.dumps([capture["post"]]))
         if posts[0]["shared"] != "yes" or posts[0]["href"] != star.get("url"):
             raise SyncError("capture is not an exact public bookmark")
+        problem = unpublishable(posts[0])
+        if problem:
+            skipped.append((path.stem, problem))
+            continue
         records = [record for group in shard(posts).values() for record in group]
         record = records[0]
         report = Report()
@@ -67,6 +95,10 @@ def import_bookmarks(root, inbox):
             additions.append(record)
             by_id[record["id"]] = record
         # Existing canonical records keep all fields, including later edits.
+    if skipped:
+        ledger["skipped"] = sorted(digest for digest, _problem in skipped)
+    else:
+        ledger.pop("skipped", None)
     jsonio.write_json(ledger_path, ledger)
     return len(additions)
 
@@ -77,6 +109,9 @@ if __name__ == "__main__":
     parser.add_argument("--inbox", required=True)
     args = parser.parse_args()
     try:
-        print(f"Imported {import_bookmarks(args.root, args.inbox)} public bookmarks.")
+        skipped = []
+        print(f"Imported {import_bookmarks(args.root, args.inbox, skipped)} public bookmarks.")
+        for digest, problem in skipped:
+            print(f"Left out capture {digest[:12]}: {problem}.")
     except (SyncError, ValueError, KeyError, TypeError, IndexError):
         parser.exit(1, "Invalid public bookmark capture; no publication attempted.\n")

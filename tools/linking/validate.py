@@ -28,6 +28,11 @@ CREDENTIAL_PATTERNS = (
 )
 
 
+def credential_label(text):
+    """What in text looks like a credential, or None. The answer never repeats the text."""
+    return next((label for label, pattern in CREDENTIAL_PATTERNS if pattern.search(text)), None)
+
+
 class Report:
     def __init__(self):
         self.errors = []

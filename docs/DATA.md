@@ -33,7 +33,11 @@ inside the single AWS publisher (2026-10-27, Feedbin to Pinboard to Linking Thin
 maps to `id` (Feedbin), `url`, `link_id`, `observed_at`, `imported` and `record`.
 `record` has exactly the canonical public bookmark fields above. The input
 must explicitly say `shared=yes`; no private record or full raw export enters
-this file. All captures are validated before the ledger is written.
+this file. All captures are validated before the ledger is written: a tampered,
+private or malformed one stops the build. A bookmark that cannot be a page here (not
+an http(s) link with a host name, or text that looks like a credential) is left out,
+and its digest alone goes in `skipped`, so it neither blocks other publications nor
+keeps waking the publisher. The nightly's full sync still stops on it.
 
 The build and Python tools combine this ledger with the nightly year files.
 Canonical records win every field. An absent capture is visible only if its
