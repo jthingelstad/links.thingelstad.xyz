@@ -14,7 +14,9 @@
 # Exit codes: 0 done (or nothing to commit); 1 a step failed (sync, join,
 # validation or the push; the tree is left as it is); 2 the preflight refused
 # (wrong branch, a dirty tree, diverged from origin, another run holds the
-# lock); 64 a bad argument.
+# lock); 4 the run finished (validated, and committed and pushed if anything
+# changed) but a best-effort step failed (the sky, enrich_hosts or
+# enrich_facts; the log's last line names which); 64 a bad argument.
 #
 # Neither .env nor the GitHub token is ever echoed: no `set -x`, and every tool
 # reads its secret from the environment.
@@ -38,7 +40,7 @@ PUSH_WAITS=(2 4 8 16)
 COMMITTER=(-c "user.name=Linking Things nightly" -c "user.email=links-nightly@thingelstad.com")
 
 usage() {
-	sed -n '2,19p' "$0" | sed 's/^# \{0,1\}//' >&2
+	sed -n '2,21p' "$0" | sed 's/^# \{0,1\}//' >&2
 	exit "${1:-64}"
 }
 
@@ -108,6 +110,7 @@ if ((!DRY_RUN)); then
 fi
 
 WORK="$(mktemp -d "${TMPDIR:-/tmp}/links-nightly.XXXXXX")"
+# shellcheck disable=SC2329 # run by the EXIT trap; shellcheck misses that when the script ends in an explicit exit
 cleanup() {
 	rm -rf "$WORK"
 	if ((!DRY_RUN)) && [[ "$(cat "$LOCK/pid" 2>/dev/null || true)" == "$$" ]]; then
@@ -173,6 +176,10 @@ fi
 cd "$REPO"
 PY=(python3 -I)
 STEPS=()
+# The best-effort steps that failed. They never stop the run, since a night
+# without new stars or facts still has links to publish, but the run then
+# ends with exit 4 so the scheduler does not record a clean night.
+SOFT_FAILED=()
 
 # step <label> <ok exit codes, comma-separated> <command...>
 # Runs one tool with its output in the log, keeps its last line for the commit
@@ -197,6 +204,31 @@ step() {
 	fi
 }
 
+# best_effort <label> <command...>
+# A step whose failure is logged and remembered, never fatal.
+best_effort() {
+	local label="$1"
+	shift
+	step "$label" "0" "$@"
+	if ((STEP_CODE)); then
+		SOFT_FAILED+=("$label (exit $STEP_CODE)")
+	fi
+}
+
+# The last line of a run that got as far as validation, and its exit status in
+# FINAL: 0, or 4 with the names of the best-effort steps that failed.
+finish() {
+	FINAL=0
+	if ((${#SOFT_FAILED[@]})); then
+		local names
+		names="$(printf '%s, ' "${SOFT_FAILED[@]}")"
+		FINAL=4
+		log "nightly: $1, but FAILED best-effort step(s): ${names%, }; exit $FINAL"
+	else
+		log "nightly: $1"
+	fi
+}
+
 if ((DRY_RUN)); then
 	log "plan: load .env and GITHUB_TOKEN from gh auth token (not read in a dry run)"
 	log "plan: tools/sync.py (exit 3, rate limited, is logged and the run goes on), then tools/join_issues.py from isolated pinned Weekly main (not fetched in a dry run)"
@@ -206,7 +238,7 @@ if ((DRY_RUN)); then
 	if ((code)); then
 		last="its dry run exited $code: $last"
 	fi
-	log "plan: tools/sky.py (Bedrock as cloud-engineer; exit 1 is logged and the run goes on): $last"
+	log "plan: tools/sky.py (Bedrock as cloud-engineer; a failure is logged, the run goes on and ends with exit 4): $last"
 	# The enrichment tools' own dry runs: offline, no writes (-B: no bytecode either).
 	for planned in "enrich_hosts.py --limit $HOSTS_LIMIT" "enrich_facts.py --limit $FACTS_LIMIT"; do
 		read -r -a words <<<"$planned"
@@ -216,7 +248,7 @@ if ((DRY_RUN)); then
 		if ((code)); then
 			last="its dry run exited $code: $last"
 		fi
-		log "plan: tools/$planned: $last"
+		log "plan: tools/$planned (a failure is logged, the run goes on and ends with exit 4): $last"
 	done
 	log "plan: tools/validate_data.py; a failure stops the run before the commit"
 	log "plan: git add data public/media; commit as Linking Things nightly, \"Nightly: sync and enrichment, $(TZ=America/Chicago date +%F)\"; push to origin main (retries after ${PUSH_WAITS[*]} s)"
@@ -230,6 +262,9 @@ if [[ -f .env ]]; then
 	# shellcheck disable=SC1091
 	source .env
 	set +a
+	# .env also holds model keys for tools run by hand (DIRECTION.md). Nothing
+	# the nightly runs reads them, so they do not go to its child processes.
+	unset CLAUDE_API_KEY OPENAI_API_KEY
 else
 	log "no .env: tools/sync.py will say PINBOARD_API_TOKEN is not set"
 fi
@@ -246,15 +281,18 @@ fi
 step join "0" "${PY[@]}" tools/join_issues.py
 ((STEP_CODE == 0)) || fail "tools/join_issues.py exited $STEP_CODE; nothing committed"
 
+# The three best-effort steps: a failure is logged and the run goes on to
+# validate, commit and push, then ends with exit 4 (finish, above).
+#
 # New links become stars. Exit 1 (Bedrock or the identity check failed) still
 # takes removed links out of the sky; the new ones wait for the next night.
-step sky "0,1" "${PY[@]}" tools/sky.py
+best_effort sky "${PY[@]}" tools/sky.py
 
 # One after another, never in parallel. A tool that stops early (a rate limit,
 # a bot wall) has already written what it learned; the
 # validation below decides whether that is committed.
-step hosts "0" "${PY[@]}" tools/enrich_hosts.py --limit "$HOSTS_LIMIT"
-step facts "0" "${PY[@]}" tools/enrich_facts.py --limit "$FACTS_LIMIT"
+best_effort hosts "${PY[@]}" tools/enrich_hosts.py --limit "$HOSTS_LIMIT"
+best_effort facts "${PY[@]}" tools/enrich_facts.py --limit "$FACTS_LIMIT"
 
 step validate "0" "${PY[@]}" tools/validate_data.py
 ((STEP_CODE == 0)) || fail "tools/validate_data.py found problems; the tree is left as it is for a look"
@@ -263,8 +301,8 @@ paths=(data)
 [[ -d public/media ]] && paths+=(public/media)
 git add -- "${paths[@]}"
 if git diff --cached --quiet; then
-	log "nightly: done, nothing changed"
-	exit 0
+	finish "done, nothing changed"
+	exit "$FINAL"
 fi
 day="$(TZ=America/Chicago date +%F)"
 message="$WORK/message"
@@ -290,4 +328,5 @@ if ! push_with_retries; then
 	fi
 	push_with_retries || fail "git push failed after every retry; the next run pushes it first"
 fi
-log "nightly: done, pushed $(git rev-parse --short HEAD) to origin main"
+finish "done, pushed $(git rev-parse --short HEAD) to origin main"
+exit "$FINAL"
