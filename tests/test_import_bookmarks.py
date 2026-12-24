@@ -10,6 +10,7 @@ from import_bookmarks import import_bookmarks  # noqa: E402
 from linking import jsonio  # noqa: E402
 from linking.bookmarks import merge_bookmarks  # noqa: E402
 from linking.pinboard import SyncError, to_record  # noqa: E402
+from linking.validate import Report, scan_credentials  # noqa: E402
 
 
 def post(url="https://example.com/bookmark", **changes):
@@ -71,17 +72,38 @@ class CaptureImport(unittest.TestCase):
                 with self.assertRaises(SyncError):
                     import_bookmarks(self.root, self.inbox)
                 self.assertFalse((self.root / "data/derived/bookmarks.json").exists())
-        for url in ("javascript:alert(1)", "mailto:someone@example.com", "https:///no-host"):
-            with self.subTest(url=url):
-                for file in self.inbox.iterdir():
-                    file.unlink()
-                self.capture(post(url))
-                with self.assertRaises(SyncError):
-                    import_bookmarks(self.root, self.inbox)
-                self.assertFalse((self.root / "data/derived/bookmarks.json").exists())
         for file in self.inbox.iterdir():
             file.unlink()
         file = self.capture()
         file.write_text('{}')
         with self.assertRaises(SyncError):
             import_bookmarks(self.root, self.inbox)
+
+    def test_a_bookmark_that_cannot_be_a_page_is_left_out_and_the_rest_publish(self):
+        bad = [
+            post("javascript:alert(1)"),
+            post("mailto:someone@example.com"),
+            post("https:///no-host"),
+            post("http://a..b/"),
+            post("https://example.com/read?token=0123456789abcdef0123456789abcdef"),
+            post("https://example.com/read?auth_token=x"),
+            post("https://example.com/how-to", extended="Call it with ?auth_token=YOUR_TOKEN"),
+        ]
+        for value in bad:
+            self.capture(value)
+        good = self.capture()
+        skipped = []
+        self.assertEqual(import_bookmarks(self.root, self.inbox, skipped), 1)
+        self.assertEqual(len(skipped), len(bad))
+        for digest, problem in skipped:
+            self.assertNotIn("example.com", problem)
+        ledger = jsonio.load(self.root / "data/derived/bookmarks.json")
+        self.assertEqual(list(ledger["captures"]), [good.stem])
+        self.assertEqual(ledger["skipped"], sorted(digest for digest, _problem in skipped))
+        before = (self.root / "data/derived/bookmarks.json").read_bytes()
+        self.assertEqual(import_bookmarks(self.root, self.inbox), 0)
+        self.assertEqual((self.root / "data/derived/bookmarks.json").read_bytes(), before)
+        report = Report()
+        scan_credentials(report, self.root / "data")
+        self.assertTrue(report.ok, report.errors)
+        self.assertEqual(merge_bookmarks([], self.root / "data"), [to_record(post())])

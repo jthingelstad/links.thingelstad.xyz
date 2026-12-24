@@ -52,7 +52,10 @@ const read = async (Bucket, Key) => {
 const revision = await read(config.siteBucket, 'revision.json');
 const fact = await read(config.siteBucket, 'sync-fact.json');
 const success = await read(config.publisherBucket, 'publisher/success.json');
-const captures = Object.keys(ledger.captures).sort();
+const captures = [
+  ...Object.keys(ledger.captures),
+  ...(ledger.skipped ?? []),
+].sort();
 if (completedPublication(context.release, captures, revision, fact, success)) {
   console.log('All public bookmark captures are already published.');
   process.exit(0);
