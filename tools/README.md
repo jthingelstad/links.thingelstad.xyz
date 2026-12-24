@@ -683,9 +683,10 @@ tools/nightly.sh --hosts 20 --facts 10              # a bounded trial by hand
 tools/nightly.sh [--hosts N] [--facts N] [repo]
 ```
 
-`launchd/com.thingelstad.links-nightly.plist` runs it at 00:30 Mac time (US
+The Dagu job `build-linking-things-nightly` (in the `otto-ops` repository; launchd
+until 2026-11-01) runs it at 00:30 Mac time (US
 Central) against `/Users/otto/Projects/thingelstad.com/links.thingelstad.xyz`; docs/deployment.md
-has the install. In order, each step's output going to the log:
+has the schedule and the logs. In order, each step's output going to the log:
 
 1. **Preflight.** The checkout must be on `main` with a clean tree (no change, no
    untracked file). `git fetch origin main`; an earlier run's unpushed commit is

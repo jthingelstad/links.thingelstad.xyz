@@ -998,8 +998,9 @@ the mirror is kept lossless and Pinboard-shaped, not merely sufficient for pages
 - **Repository** `jthingelstad/links.thingelstad.xyz`, public like its siblings.
   `pinboard/`, `archive/` and `.env*` ignored; the Pinboard token lives only in `.env`
   on the Mac, and CI never holds it.
-- **Nightly sync** (decided 2026-10-23): `tools/nightly.sh` runs on the Mac as the
-  launchd job `com.thingelstad.links-nightly` at 00:30 Central: the Pinboard sync, the
+- **Nightly sync** (decided 2026-10-23): `tools/nightly.sh` runs on the Mac at 00:30
+  Central (as the launchd job `com.thingelstad.links-nightly` until 2026-11-01, since
+  then as the Dagu job `build-linking-things-nightly` in `otto-ops`): the Pinboard sync, the
   issues join, then bounded slices of the host, facts and Wayback enrichment. It
   commits `data/` and `public/media` as "Linking Things nightly" and pushes, and the
   push deploys. The GitHub Actions shape was not taken: the token stays on the Mac,
@@ -1148,7 +1149,7 @@ Jamie, 2026-10-23, with the design's response:
 | Deleted bookmarks | Tombstone, "that could be fun" | Decided; not built yet. A deleted link's page is removed until it is. |
 | RDAP | "I don't know what that is", then "RDAP yes, for sure" | In, phase 2, for the 428 hosts with five or more links first, the rest after. |
 | Joins the sites strip | 99% yes | Done: one registry line in `shared/sites.json`. |
-| Where the weekly sync runs | Defer; consider the Librarian's timing | Decided 2026-10-23: nightly on the Mac at 00:30 Central (`tools/nightly.sh`, launchd); the `links-published` dispatch settles the ordering with the Librarian either way. |
+| Where the weekly sync runs | Defer; consider the Librarian's timing | Decided 2026-10-23: nightly on the Mac at 00:30 Central (`tools/nightly.sh`, from launchd then, from Dagu since 2026-11-01); the `links-published` dispatch settles the ordering with the Librarian either way. |
 | A private Like, or a public count | "The kudos button (let's use that name instead of like) is of course public. That is how that feature of tinylytics works." | Named Kudos everywhere. The count shows: the embed's `?kudos=custom` writes it into a button the site draws, and `validate:site` fails a private one. `design/tinylytics.md`. |
 | `llms-full.txt` at 36 MB | "Trim. Probably by year or even year month?" | By year: `/years/<yyyy>/llms.txt`, slim rows, 22 files and 10.6 MB together, the largest 0.8 MB, so no month split; `llms.txt` lists them with counts and sizes. A year past 4 MB fails validation and would split by month. |
 | On this day | "I'm not sure on-this-day is meaningful for this data set?"; then, 2026-10-31, "lens pages at their own URLs with on-this-day and topic lenses" | Removed 2026-10-23: the 366 day pages, the grid, their checks and their helpers. Back 2026-10-31 as a lens on the sky, `/on/MM-DD/` (section "The sky", Phase 2), with no grid. |
