@@ -134,8 +134,10 @@
               "    for (var i = 0; i < values.length; i++) query.push(key + '=' + values[i].value);",
               "  }",
               "  var search = query.length ? '?' + query.join('&') : '';",
+              "  // A Location that starts with two slashes, or slash then backslash, names another host.",
+              "  var path = uri.replace(/^[\\/\\\\]+/, '/');",
               "  if (uri.endsWith('/index.html')) {",
-              "    return { statusCode: 301, statusDescription: 'Moved Permanently', headers: { location: { value: uri.slice(0, -10) + search } } };",
+              "    return { statusCode: 301, statusDescription: 'Moved Permanently', headers: { location: { value: path.slice(0, -10) + search } } };",
               "  }",
               "  if (uri.endsWith('/')) {",
               "    request.uri = uri + 'index.html';",
@@ -145,7 +147,7 @@
               "  var name = parts[parts.length - 1];",
               "  var hostPage = parts.length === 3 && parts[1] === 'hosts';",
               "  if (name.indexOf('.') !== -1 && !hostPage) return request;",
-              "  var location = uri + '/' + search;",
+              "  var location = path + '/' + search;",
               "  return { statusCode: 301, statusDescription: 'Moved Permanently', headers: { location: { value: location } } };",
               "}"
             ]
