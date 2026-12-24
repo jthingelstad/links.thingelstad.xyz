@@ -233,7 +233,9 @@ the message `Nightly: sync and enrichment, <YYYY-MM-DD>` and each step's summary
 body; and pushes to main with retries after 2, 4, 8 and 16 seconds. A Pinboard rate
 limit, a Bedrock failure or a GitHub rate limit is logged and the
 run goes on (after a Bedrock failure the new links wait a night for their stars); a failed
-validation exits 1 and leaves the tree as it is for a look.
+validation exits 1 and leaves the tree as it is for a look. A run that publishes after
+`sky.py`, `enrich_hosts.py` or `enrich_facts.py` failed ends with exit 4 and names them in
+the log's last line, so the scheduler does not record a clean night.
 
 **When:** 00:30 Mac time (US Central), from
 `launchd/com.thingelstad.links-nightly.plist` (`StartCalendarInterval`; a Mac asleep at

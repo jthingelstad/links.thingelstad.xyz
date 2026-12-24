@@ -694,15 +694,17 @@ has the install. In order, each step's output going to the log:
    before a file is touched.
 2. **Secrets.** `set -a; source .env` (for `PINBOARD_API_TOKEN`) and
    `GITHUB_TOKEN` from `gh auth token`, into the environment only; never echoed.
+   `CLAUDE_API_KEY` and `OPENAI_API_KEY`, which `.env` holds for tools run by hand,
+   are unset again: no nightly step reads them.
 3. **Sync.** `sync.py` (exit 3, rate limited, is logged and the run goes on; any
    other failure exits 1), then `join_issues.py`.
 4. **Sky.** `sky.py`: new links become stars. Exit 1 (Bedrock or the identity check
    failed) is logged and the run goes on; removed links have still left the sky, and
-   the new ones wait for the next night.
+   the new ones wait for the next night. The run then ends with exit 4.
 5. **Enrichment**, one after another: `enrich_hosts.py --limit 250` and
    `enrich_facts.py --limit 500` (`--hosts` and `--facts` change the limits). No
    Wayback since 2026-12-10. A tool that stops early (a GitHub rate limit) has saved what it learned; the exit is
-   logged and the run goes on.
+   logged and the run goes on, and then ends with exit 4.
 6. **Validation.** `validate_data.py`. A failure exits 1 and leaves the tree as it
    is for a look (the next night's preflight then refuses until it is cleaned up).
 7. **Commit and push.** `git add data public/media`, a commit as `Linking Things
@@ -718,7 +720,11 @@ whose pid is gone is removed). `--dry-run` runs the preflight without fetching,
 runs `sky.py`'s and the enrichment tools' own offline `--dry-run`s, prints the plan, and writes
 nothing (no log, no lock, no bytecode), reads no secret and makes no request.
 Exit codes: 0 done or nothing to commit, 1 a step failed, 2 the preflight refused,
-64 a bad argument.
+4 the run finished (validated, and committed and pushed if anything changed) but the
+sky or an enrichment tool failed, 64 a bad argument. With exit 4 the log's last line
+names the steps, so the scheduler records a failed night while the site still got its
+links: `nightly: done, pushed <commit> to origin main, but FAILED best-effort step(s):
+facts (exit 1); exit 4`.
 
 ## Confirmed public bookmark captures
 
