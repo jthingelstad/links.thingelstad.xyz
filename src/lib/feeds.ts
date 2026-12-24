@@ -107,7 +107,11 @@ const xmlText = (text: string) =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 
-const EXCERPT_LABEL = "From the page (quoted, not Jamie's words):";
+const VOICE_LABELS: Partial<Record<string, string>> = {
+  excerpt: "From the page (quoted, not Jamie's words):",
+  agent:
+    "From an agent that works Jamie's reading queue (a summary, not Jamie's words):",
+};
 
 // One item's content, rendered once however many feeds carry it.
 const contents = new Map<string, { html: string; text: string }>();
@@ -119,9 +123,10 @@ function contentOf(link: Link) {
   ];
   const text = [link.url];
   if (link.hasNote) {
-    if (link.voice === 'excerpt') {
-      html.push(`<p>${xmlText(EXCERPT_LABEL)}</p>`);
-      text.push(EXCERPT_LABEL);
+    const label = VOICE_LABELS[link.voice ?? ''];
+    if (label) {
+      html.push(`<p>${xmlText(label)}</p>`);
+      text.push(label);
     }
     html.push(noteHtml(link, true).trim());
     text.push(prepare(link.note));
