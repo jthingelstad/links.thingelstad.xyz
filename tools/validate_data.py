@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Fail (exit 1) when anything under data/ breaks docs/DATA.md.
 
-Checks every links record (fields and their order, id and hash against the
-URL, year file, sort order, types, uniqueness), issues.json (fields, ids that
+Checks every links record (fields and their order, an http(s) URL with a
+host, id and hash against the URL, year file, sort order, types, uniqueness), issues.json (fields, ids that
 exist, positions, order), data/sync.json, the enrichment shards (keys that are
 public hosts or ids, filed in the right shard, only the contract's fields, no
 string over 2,000 characters, images that exist) and public/media/ (only images

@@ -12,7 +12,7 @@ bookmarks only (`shared: yes` at Pinboard); private ones never enter the reposit
 | --- | --- | --- | --- |
 | `id` | string, 12 hex | `hash[:12]` | md5 of `url` exactly as saved, first 12 hex characters. Unique. The permalink is `/links/<id>/`. |
 | `hash` | string, 32 hex | `hash` | md5 of `url`. |
-| `url` | string | `href` | Exactly as saved. Never normalised here. |
+| `url` | string | `href` | Exactly as saved. Never normalised here. Always an `http://` or `https://` URL with a host: the sync and the capture import stop on a public bookmark that is anything else (`javascript:`, `mailto:`), and `validate_data.py` fails on one. |
 | `title` | string | `description` | May equal the URL for a handful of old saves. |
 | `note` | string | `extended` | Markdown-ish text, may be empty. Jamie's commentary; a passage from the page is a `>` blockquote (the pre-2017 bookmarklet excerpts were quoted at the source on 2026-10-24). |
 | `saved` | string | `time` | ISO 8601 UTC, `YYYY-MM-DDTHH:MM:SSZ`. Display in US Central. |
