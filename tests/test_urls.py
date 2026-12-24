@@ -57,6 +57,12 @@ class WebUrlTest(unittest.TestCase):
         for url in ("https://", "http:///path", "https://:443/", "https://user@/"):
             self.assertEqual(web_url_problem(url), "url has no host", url)
 
+    def test_a_host_that_could_be_read_as_a_path_fails(self):
+        for url in ("http://../x", "http://..\\..\\x/", "https://a..b/", "https://exa%2e%2e/"):
+            self.assertEqual(web_url_problem(url), "url has a host that is not a host name", url)
+        for url in ("https://example.com./", "https://a_b.example.com:8080/x", "https://[::1]/", "https://bücher.example/"):
+            self.assertIsNone(web_url_problem(url), url)
+
     def test_unparseable_fails(self):
         self.assertEqual(web_url_problem("https://[::1/"), "url is not a parseable http:// or https:// URL")
 
