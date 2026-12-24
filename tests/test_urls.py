@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 
-from linking.urls import link_id, md5_hex, normalise  # noqa: E402
+from linking.urls import link_id, md5_hex, normalise, web_url_problem  # noqa: E402
 
 
 class IdTest(unittest.TestCase):
@@ -22,6 +22,47 @@ class IdTest(unittest.TestCase):
     def test_id_is_never_normalised(self):
         self.assertNotEqual(link_id("http://wheregoes.com/"), link_id("https://wheregoes.com/"))
         self.assertEqual(normalise("http://wheregoes.com/"), normalise("https://wheregoes.com/"))
+
+
+class WebUrlTest(unittest.TestCase):
+    def test_http_and_https_urls_with_a_host_pass(self):
+        for url in (
+            "http://wheregoes.com/",
+            "https://example.com",
+            "HTTPS://Example.COM/Path?q=1#top",
+            "https://user@example.com:8080/a",
+            "http://[::1]:8000/",
+            "https://example.com/€",
+        ):
+            self.assertIsNone(web_url_problem(url), url)
+
+    def test_other_schemes_fail_and_the_message_names_the_scheme_not_the_url(self):
+        for url, scheme in (
+            ("javascript:alert(document.cookie)", "javascript"),
+            ("JavaScript:void(0)", "javascript"),
+            ("mailto:someone@example.com", "mailto"),
+            ("data:text/html,<script>1</script>", "data"),
+            ("file:///etc/passwd", "file"),
+            ("ftp://example.com/file", "ftp"),
+        ):
+            problem = web_url_problem(url)
+            self.assertEqual(problem, f"url is not an http:// or https:// URL (its scheme is {scheme})")
+            self.assertNotIn(url.split(":", 1)[1], problem)
+
+    def test_no_scheme_fails(self):
+        for url in ("example.com/page", "//example.com/page", "/just/a/path", " https://example.com/"):
+            self.assertEqual(web_url_problem(url), "url is not an http:// or https:// URL (it has no scheme)", url)
+
+    def test_no_host_fails(self):
+        for url in ("https://", "http:///path", "https://:443/", "https://user@/"):
+            self.assertEqual(web_url_problem(url), "url has no host", url)
+
+    def test_unparseable_fails(self):
+        self.assertEqual(web_url_problem("https://[::1/"), "url is not a parseable http:// or https:// URL")
+
+    def test_not_a_string_fails(self):
+        for url in ("", None, 5):
+            self.assertEqual(web_url_problem(url), "url is not a non-empty string")
 
 
 class NormaliseTest(unittest.TestCase):

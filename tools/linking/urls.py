@@ -6,7 +6,13 @@ contract, so every edge case decided here is listed in tools/README.md.
 """
 
 import hashlib
+import re
 from urllib.parse import unquote, urlsplit
+
+# A saved link is a web page: the URL as saved starts with one of these and
+# names a host. Anything else (javascript:, mailto:, data:, file:, a bare
+# word) has no host to file it under and no page to link to.
+WEB_URL_RE = re.compile(r"https?://", re.IGNORECASE)
 
 # Query parameters dropped by name (exact, case-sensitive), plus any name that
 # starts with "utm_".
@@ -21,6 +27,27 @@ def md5_hex(text):
 def link_id(url):
     """The Linking Things id: the first 12 hex characters of md5(url as saved)."""
     return md5_hex(url)[:12]
+
+
+def web_url_problem(url):
+    """Why url is not an http(s) URL with a host, or None when it is one.
+
+    The answer names the fault and never repeats the URL, which may be long
+    or, for javascript: and data:, a whole program.
+    """
+    if not isinstance(url, str) or not url:
+        return "url is not a non-empty string"
+    if not WEB_URL_RE.match(url):
+        scheme = re.match(r"[A-Za-z][A-Za-z0-9+.-]*(?=:)", url)
+        found = f"its scheme is {scheme.group(0).lower()}" if scheme else "it has no scheme"
+        return f"url is not an http:// or https:// URL ({found})"
+    try:
+        host = urlsplit(url).hostname
+    except ValueError:
+        return "url is not a parseable http:// or https:// URL"
+    if not host:
+        return "url has no host"
+    return None
 
 
 def is_tracking_param(name):

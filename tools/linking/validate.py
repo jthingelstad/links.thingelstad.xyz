@@ -11,7 +11,7 @@ from . import jsonio
 from .check_enrichment import check_enrichment
 from .check_sky import check_sky
 from .pinboard import RECORD_FIELDS, STATE_FIELDS
-from .urls import md5_hex
+from .urls import md5_hex, web_url_problem
 from .bookmarks import merge_bookmarks
 
 HEX12 = re.compile(r"[0-9a-f]{12}")
@@ -74,6 +74,9 @@ def check_record(report, where, record, year):
     if not isinstance(url, str) or not url:
         report.error(where, "url is not a non-empty string")
         return False
+    problem = web_url_problem(url)
+    if problem:
+        report.error(where, problem)
     digest = md5_hex(url)
     if not isinstance(record["id"], str) or not HEX12.fullmatch(record["id"]):
         report.error(where, f"id {record['id']!r} is not 12 lower-case hex characters")

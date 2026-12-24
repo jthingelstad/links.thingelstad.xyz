@@ -178,6 +178,21 @@ class ValidateTest(Base):
         self.fixture.years["2019"][1] = dict(B, hash=md5_hex("other"))
         self.assertFails("2019.json[1]: hash is not md5(url)")
 
+    def test_a_url_that_is_not_an_http_link_fails(self):
+        script = record("javascript:alert(1)", "2019-03-01T10:00:00Z")
+        mail = record("mailto:someone@example.com", "2019-07-04T08:30:00Z")
+        self.fixture.years["2019"] = [script, mail]
+        self.fixture.state["public"] = 3
+        errors = self.assertFails(
+            "2019.json[0]: url is not an http:// or https:// URL (its scheme is javascript)",
+            "2019.json[1]: url is not an http:// or https:// URL (its scheme is mailto)",
+        )
+        self.assertFalse(any("alert(1)" in line for line in errors))
+
+    def test_a_url_with_no_host_fails(self):
+        self.fixture.years["2019"][0] = record("https:///path", "2019-03-01T10:00:00Z")
+        self.assertFails("2019.json[0]: url has no host")
+
     def test_a_duplicate_across_years_fails(self):
         self.fixture.years["2020"].insert(0, copy.deepcopy(B))
         self.assertFails(f"2020.json[0]: duplicate id {B['id']}", "is not in 2020, the year of its file")

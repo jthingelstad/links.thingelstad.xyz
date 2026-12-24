@@ -86,6 +86,21 @@ class ShardTest(unittest.TestCase):
         with self.assertRaises(pb.SyncError):
             pb.shard([bad])
 
+    def test_a_public_bookmark_that_is_not_an_http_link_stops_the_sync(self):
+        for url in ("javascript:alert(1)", "mailto:someone@example.com", "https:///no-host"):
+            with self.subTest(url=url):
+                bad = post(url, "2026-01-02T00:00:00Z")
+                with self.assertRaises(pb.SyncError) as caught:
+                    pb.shard(POSTS + [bad])
+                message = str(caught.exception)
+                self.assertIn("1 public bookmark(s) that are not http(s) links", message)
+                self.assertIn(bad["hash"][:12], message)
+                self.assertNotIn("alert(1)", message)
+
+    def test_a_private_bookmark_that_is_not_an_http_link_is_left_alone(self):
+        bookmarklet = post("javascript:alert(1)", "2026-01-02T00:00:00Z", shared="no")
+        self.assertEqual(pb.shard(POSTS + [bookmarklet]), pb.shard(POSTS))
+
     def test_canonical_format(self):
         text = jsonio.dumps(pb.shard(POSTS)["2026"])
         self.assertTrue(text.startswith('[\n {\n  "id": '))

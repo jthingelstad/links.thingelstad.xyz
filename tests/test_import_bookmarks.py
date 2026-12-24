@@ -71,6 +71,16 @@ class CaptureImport(unittest.TestCase):
                 with self.assertRaises(SyncError):
                     import_bookmarks(self.root, self.inbox)
                 self.assertFalse((self.root / "data/derived/bookmarks.json").exists())
+        for url in ("javascript:alert(1)", "mailto:someone@example.com", "https:///no-host"):
+            with self.subTest(url=url):
+                for file in self.inbox.iterdir():
+                    file.unlink()
+                self.capture(post(url))
+                with self.assertRaises(SyncError):
+                    import_bookmarks(self.root, self.inbox)
+                self.assertFalse((self.root / "data/derived/bookmarks.json").exists())
+        for file in self.inbox.iterdir():
+            file.unlink()
         file = self.capture()
         file.write_text('{}')
         with self.assertRaises(SyncError):

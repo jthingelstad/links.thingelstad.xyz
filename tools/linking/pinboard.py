@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 from urllib.parse import quote
 
 from . import jsonio
-from .urls import md5_hex
+from .urls import md5_hex, web_url_problem
 
 API_BASE = "https://api.pinboard.in/v1/"
 USER_AGENT = "links.thingelstad.xyz-sync/1 (+https://links.thingelstad.xyz/)"
@@ -174,15 +174,23 @@ def shard(posts):
     """Public bookmarks grouped by year saved, each year sorted by saved then id.
 
     Returns {"2005": [record, ...], ...}. Private bookmarks never reach a record.
+    A public bookmark that is not an http(s) URL with a host (a javascript:
+    bookmarklet, a mailto:) stops the sync, like a bad hash: nothing is
+    dropped quietly, and the site cannot build a page for it.
     """
     years = {}
     seen = {}
     bad_hash = []
+    bad_url = []
     for post in posts:
         if not is_public(post):
             continue
         if md5_hex(post["href"]) != post["hash"] or not HEX32_RE.fullmatch(post["hash"]):
             bad_hash.append(post["hash"][:12])
+            continue
+        problem = web_url_problem(post["href"])
+        if problem:
+            bad_url.append(f"{post['hash'][:12]} ({problem})")
             continue
         record = to_record(post)
         if record["id"] in seen:
@@ -193,6 +201,11 @@ def shard(posts):
         raise SyncError(
             f"{len(bad_hash)} public bookmark(s) whose hash is not md5 of href: "
             + ", ".join(bad_hash[:10])
+        )
+    if bad_url:
+        raise SyncError(
+            f"{len(bad_url)} public bookmark(s) that are not http(s) links, nothing written "
+            "(fix the URL at Pinboard or make the bookmark private): " + "; ".join(bad_url[:10])
         )
     for records in years.values():
         records.sort(key=lambda record: (record["saved"], record["id"]))
