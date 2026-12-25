@@ -1,6 +1,6 @@
 {
  "cacm.acm.org": {
-  "checked": "2026-11-23T06:52:55Z",
+  "checked": "2026-12-25T06:32:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17,27 +17,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:52:55Z",
-   "title": "Communications of the ACM",
-   "generator": "WordPress 7.1.5",
-   "feeds": [
-    {
-     "type": "rss",
-     "url": "https://cacm.acm.org/feed/",
-     "title": "Communications of the ACM » Feed"
-    },
-    {
-     "type": "rss",
-     "url": "https://cacm.acm.org/comments/feed/",
-     "title": "Communications of the ACM » Comments Feed"
-    }
-   ],
+   "checked": "2026-12-25T06:32:15Z",
+   "title": null,
+   "generator": null,
+   "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403 (Cloudflare challenge)"
   },
   "rdap": {
    "domain": "acm.org",
@@ -2111,7 +2101,7 @@
   }
  },
  "caringbridge.org": {
-  "checked": "2026-11-23T06:56:43Z",
+  "checked": "2026-12-25T06:36:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2135,7 +2125,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:56:43Z",
+   "checked": "2026-12-25T06:36:03Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2599,7 +2589,7 @@
   }
  },
  "caseyaccidental.com": {
-  "checked": "2026-11-23T06:52:58Z",
+  "checked": "2026-12-25T06:32:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2621,7 +2611,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:52:58Z",
+   "checked": "2026-12-25T06:32:18Z",
    "title": "Casey Accidental | Substack",
    "generator": null,
    "feeds": [
@@ -7417,7 +7407,7 @@
   }
  },
  "ciechanow.ski": {
-  "checked": "2026-11-23T06:53:00Z",
+  "checked": "2026-12-25T06:32:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7442,7 +7432,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:53:00Z",
+   "checked": "2026-12-25T06:32:20Z",
    "title": "Bartosz Ciechanowski",
    "generator": null,
    "feeds": [
@@ -8120,15 +8110,15 @@
   }
  },
  "ckarchive.com": {
-  "checked": "2026-11-23T06:56:46Z",
+  "checked": "2026-12-25T06:36:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "3.135.253.96",
-    "3.136.10.180",
-    "18.216.154.33"
+    "3.143.126.98",
+    "16.58.191.85",
+    "52.14.24.75"
    ],
    "aaaa": [],
    "cname": null,
@@ -8146,7 +8136,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:56:46Z",
+   "checked": "2026-12-25T06:36:05Z",
    "title": "Kit: The Platform for Creators - Email Marketing, Automation & Newsletters to Grow Your Business",
    "generator": null,
    "feeds": [],
@@ -9540,7 +9530,7 @@
   }
  },
  "cncf.io": {
-  "checked": "2026-11-23T06:56:49Z",
+  "checked": "2026-12-25T06:36:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9567,7 +9557,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:56:49Z",
+   "checked": "2026-12-25T06:36:08Z",
    "title": "Cloud Native Computing Foundation",
    "generator": null,
    "feeds": [],
@@ -10170,13 +10160,13 @@
   }
  },
  "code.facebook.com": {
-  "checked": "2026-11-23T06:56:50Z",
+  "checked": "2026-12-25T06:36:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "57.144.204.141"
+    "157.240.26.18"
    ],
    "aaaa": [
     "2a03:2880:f03a:12:face:b00c:0:2"
@@ -10191,19 +10181,14 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:56:50Z",
+   "checked": "2026-12-25T06:36:10Z",
    "title": "Engineering at Meta - Engineering at Meta Blog",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
      "url": "https://engineering.fb.com/feed/",
      "title": "Engineering at Meta » Feed"
-    },
-    {
-     "type": "rss",
-     "url": "https://engineering.fb.com/comments/feed/",
-     "title": "Engineering at Meta » Comments Feed"
     }
    ],
    "hcard": false,
@@ -10363,7 +10348,7 @@
   }
  },
  "codeascraft.com": {
-  "checked": "2026-11-23T06:50:54Z",
+  "checked": "2026-12-25T06:30:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10387,7 +10372,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:50:54Z",
+   "checked": "2026-12-25T06:30:12Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -11874,7 +11859,7 @@
   }
  },
  "cointelegraph.com": {
-  "checked": "2026-11-23T06:53:04Z",
+  "checked": "2026-12-25T06:32:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -11900,7 +11885,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:53:04Z",
+   "checked": "2026-12-25T06:32:24Z",
    "title": "Cointelegraph Bitcoin & Ethereum Blockchain News",
    "generator": null,
    "feeds": [
@@ -12991,7 +12976,7 @@
   }
  },
  "commoncog.com": {
-  "checked": "2026-11-23T06:53:06Z",
+  "checked": "2026-12-25T06:32:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13014,9 +12999,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:53:06Z",
+   "checked": "2026-12-25T06:32:27Z",
    "title": "Commoncog",
-   "generator": "Ghost 6.61",
+   "generator": "Ghost 6.83",
    "feeds": [
     {
      "type": "rss",
@@ -13627,7 +13612,7 @@
   }
  },
  "computerworld.com": {
-  "checked": "2026-11-23T06:53:12Z",
+  "checked": "2026-12-25T06:32:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13649,9 +13634,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:53:12Z",
+   "checked": "2026-12-25T06:32:32Z",
    "title": "Computerworld",
-   "generator": "WordPress 6.8.13",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -16094,7 +16079,7 @@
   }
  },
  "craigmod.com": {
-  "checked": "2026-11-23T06:53:15Z",
+  "checked": "2026-12-25T06:32:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16122,7 +16107,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:53:15Z",
+   "checked": "2026-12-25T06:32:36Z",
    "title": "Craig Mod — Writer + Photographer",
    "generator": "Hugo 0.166.0",
    "feeds": [
@@ -16251,7 +16236,7 @@
   }
  },
  "crazystupidtech.com": {
-  "checked": "2026-11-23T06:56:53Z",
+  "checked": "2026-12-25T06:36:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16274,7 +16259,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:56:53Z",
+   "checked": "2026-12-25T06:36:12Z",
    "title": "Crazy Stupid Tech – Crazy Stupid Tech is a weekly newsletter about innovation and new technologies",
    "generator": null,
    "feeds": [
@@ -16338,7 +16323,7 @@
   }
  },
  "creativecommons.org": {
-  "checked": "2026-11-23T06:56:56Z",
+  "checked": "2026-12-25T06:36:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16364,7 +16349,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:56:56Z",
+   "checked": "2026-12-25T06:36:15Z",
    "title": "Building tools for shared knowledge - Creative Commons",
    "generator": null,
    "feeds": [],

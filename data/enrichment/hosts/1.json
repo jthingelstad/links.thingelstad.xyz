@@ -351,7 +351,7 @@
   }
  },
  "1843magazine.com": {
-  "checked": "2026-11-23T06:55:39Z",
+  "checked": "2026-12-25T06:34:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -379,18 +379,18 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:55:39Z",
+   "checked": "2026-12-25T06:34:56Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "HTTP 403 (DataDome)"
+   "error": "HTTP 403 (Cloudflare challenge)"
   }
  },
  "1password.com": {
-  "checked": "2026-11-23T07:02:15Z",
+  "checked": "2026-12-25T06:41:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -414,7 +414,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:02:15Z",
+   "checked": "2026-12-25T06:41:24Z",
    "title": "Password Manager, Secrets, and Access Management | 1Password",
    "generator": null,
    "feeds": [],

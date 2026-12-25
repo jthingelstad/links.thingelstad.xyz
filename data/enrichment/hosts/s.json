@@ -1831,16 +1831,16 @@
   }
  },
  "scaledagileframework.com": {
-  "checked": "2026-11-23T07:00:20Z",
+  "checked": "2026-12-25T06:39:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "13.249.141.77",
-    "13.249.141.112",
-    "13.249.141.116",
-    "13.249.141.126"
+    "65.8.27.55",
+    "65.8.27.61",
+    "65.8.27.72",
+    "65.8.27.117"
    ],
    "aaaa": [],
    "cname": null,
@@ -1858,7 +1858,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:00:20Z",
+   "checked": "2026-12-25T06:39:33Z",
    "title": "Framework - Scaled Agile Framework",
    "generator": "Powered by LayerSlider 8.2.0 - Build Heros, Sliders, and Popups. Create Animations and Beautiful, Rich Web Content as Easy as Never Before on WordPress.",
    "feeds": [
@@ -3975,17 +3975,17 @@
   }
  },
  "sec.gov": {
-  "checked": "2026-11-23T06:51:38Z",
+  "checked": "2026-12-25T06:30:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "23.214.124.62"
+    "23.197.192.71"
    ],
    "aaaa": [
-    "2600:1418:1000:38d::17b2",
-    "2600:1418:1000:39b::17b2"
+    "2600:1418:1000:492::17b2",
+    "2600:1418:1000:498::17b2"
    ],
    "cname": null,
    "ns": [
@@ -4019,7 +4019,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:38Z",
+   "checked": "2026-12-25T06:30:57Z",
    "title": "SEC.gov | Home",
    "generator": null,
    "feeds": [],
@@ -7542,7 +7542,7 @@
   }
  },
  "shopify.com": {
-  "checked": "2026-11-23T06:55:09Z",
+  "checked": "2026-12-25T06:34:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7565,7 +7565,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:55:09Z",
+   "checked": "2026-12-25T06:34:26Z",
    "title": "Shopify: The All-in-One Commerce Platform for Businesses - Shopify",
    "generator": null,
    "feeds": [],
@@ -9691,7 +9691,7 @@
   }
  },
  "simpable.com": {
-  "checked": "2026-11-23T06:55:10Z",
+  "checked": "2026-12-25T06:34:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9714,7 +9714,7 @@
    "error": "tls: unable to get local issuer certificate"
   },
   "home": {
-   "checked": "2026-11-23T06:55:10Z",
+   "checked": "2026-12-25T06:34:27Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -14957,7 +14957,7 @@
   }
  },
  "soundcloud.com": {
-  "checked": "2026-11-23T06:51:40Z",
+  "checked": "2026-12-25T06:31:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -14984,7 +14984,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:40Z",
+   "checked": "2026-12-25T06:31:00Z",
    "title": "Stream and listen to music online for free with SoundCloud",
    "generator": null,
    "feeds": [],
@@ -15111,7 +15111,7 @@
   }
  },
  "sourceforge.net": {
-  "checked": "2026-11-23T07:00:23Z",
+  "checked": "2026-12-25T06:39:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15141,7 +15141,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:00:23Z",
+   "checked": "2026-12-25T06:39:35Z",
    "title": "Compare B2B Software, Download, & Develop Open Source & Business Software - SourceForge",
    "generator": null,
    "feeds": [
@@ -15158,6 +15158,27 @@
     "https://sourceforge.net/reviews"
    ],
    "webmention": null
+  },
+  "rdap": {
+   "domain": "sourceforge.net",
+   "registrar": "GoDaddy.com, LLC",
+   "registered": "1999-08-08",
+   "expires": "2027-08-08",
+   "status": [
+    "client delete prohibited",
+    "client renew prohibited",
+    "client transfer prohibited",
+    "client update prohibited"
+   ],
+   "nameservers": [
+    "ns11.constellix.com",
+    "ns21.constellix.com",
+    "ns31.constellix.com",
+    "ns41.constellix.net",
+    "ns51.constellix.net",
+    "ns61.constellix.net"
+   ],
+   "checked": "2026-12-25T06:39:35Z"
   }
  },
  "southernminn.com": {
@@ -15266,7 +15287,7 @@
   }
  },
  "southwestminneapolis.patch.com": {
-  "checked": "2026-11-23T06:51:43Z",
+  "checked": "2026-12-25T06:31:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15288,7 +15309,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:43Z",
+   "checked": "2026-12-25T06:31:03Z",
    "title": "Southwest Minneapolis News, Breaking News in Southwest Minneapolis, MN",
    "generator": null,
    "feeds": [],
@@ -16163,7 +16184,7 @@
   }
  },
  "speirs.org": {
-  "checked": "2026-11-23T07:00:26Z",
+  "checked": "2026-12-25T06:39:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16189,7 +16210,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:00:26Z",
+   "checked": "2026-12-25T06:39:39Z",
    "title": "Fraser Speirs | Website of Fraser Speirs (not the harmonica guy).",
    "generator": "Jekyll v3.8.5",
    "feeds": [
@@ -17419,7 +17440,7 @@
   }
  },
  "stackoverflow.blog": {
-  "checked": "2026-11-23T06:55:14Z",
+  "checked": "2026-12-25T06:34:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17444,7 +17465,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:55:14Z",
+   "checked": "2026-12-25T06:34:31Z",
    "title": "The Stack Overflow Blog - Stack Overflow",
    "generator": null,
    "feeds": [
@@ -17476,7 +17497,7 @@
   }
  },
  "stackoverflow.com": {
-  "checked": "2026-11-23T06:55:17Z",
+  "checked": "2026-12-25T06:34:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17498,7 +17519,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:55:17Z",
+   "checked": "2026-12-25T06:34:33Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -18540,7 +18561,7 @@
   }
  },
  "statnews.com": {
-  "checked": "2026-11-23T06:51:48Z",
+  "checked": "2026-12-25T06:31:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -18566,9 +18587,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:48Z",
+   "checked": "2026-12-25T06:31:07Z",
    "title": "STAT | Reporting from the frontiers of health and medicine",
-   "generator": "WordPress 7.0.8",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -19196,7 +19217,7 @@
   }
  },
  "steve-yegge.medium.com": {
-  "checked": "2026-11-23T07:00:28Z",
+  "checked": "2026-12-25T06:39:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -19219,7 +19240,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:00:28Z",
+   "checked": "2026-12-25T06:39:41Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -22110,7 +22131,7 @@
   }
  },
  "sumologic.com": {
-  "checked": "2026-11-23T06:55:22Z",
+  "checked": "2026-12-25T06:34:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22132,7 +22153,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:55:22Z",
+   "checked": "2026-12-25T06:34:38Z",
    "title": "Cloud log management, monitoring, SIEM tools Sumo Logic",
    "generator": "WordPress 7.1.5",
    "feeds": [
@@ -22575,14 +22596,14 @@
   }
  },
  "support.apple.com": {
-  "checked": "2026-11-23T07:00:36Z",
+  "checked": "2026-12-25T06:39:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "23.193.200.210",
-    "23.193.200.214"
+    "23.46.30.139",
+    "23.46.30.148"
    ],
    "aaaa": [
     "2600:1418:1000:7::173b:a98c",
@@ -22598,7 +22619,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:00:36Z",
+   "checked": "2026-12-25T06:39:46Z",
    "title": "Official Apple Support",
    "generator": null,
    "feeds": [],

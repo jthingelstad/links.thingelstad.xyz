@@ -518,7 +518,7 @@
   }
  },
  "talkingpointsmemo.com": {
-  "checked": "2026-11-23T06:51:49Z",
+  "checked": "2026-12-25T06:31:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -544,7 +544,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:49Z",
+   "checked": "2026-12-25T06:31:08Z",
    "title": "TPM: Talking Points Memo - Breaking News and Analysis",
    "generator": null,
    "feeds": [
@@ -3599,7 +3599,7 @@
   }
  },
  "tedium.co": {
-  "checked": "2026-11-23T06:51:52Z",
+  "checked": "2026-12-25T06:31:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3625,10 +3625,16 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:52Z",
+   "checked": "2026-12-25T06:31:10Z",
    "title": "Tedium | An Offbeat Digital Newsletter",
    "generator": null,
-   "feeds": [],
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://feed.tedium.co/",
+     "title": "Tedium"
+    }
+   ],
    "hcard": false,
    "rel_me": [
     "https://writing.exchange/@ernie"
@@ -5846,7 +5852,7 @@
   }
  },
  "theawl.com": {
-  "checked": "2026-11-23T06:51:54Z",
+  "checked": "2026-12-25T06:31:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5872,7 +5878,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'theawl.com'"
   },
   "home": {
-   "checked": "2026-11-23T06:51:54Z",
+   "checked": "2026-12-25T06:31:14Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9096,7 +9102,7 @@
   }
  },
  "theonion.com": {
-  "checked": "2026-11-23T06:51:57Z",
+  "checked": "2026-12-25T06:31:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9120,9 +9126,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:57Z",
+   "checked": "2026-12-25T06:31:16Z",
    "title": "Home - The Onion",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -12731,16 +12737,16 @@
   }
  },
  "thoughtworks.com": {
-  "checked": "2026-11-23T06:55:23Z",
+  "checked": "2026-12-25T06:34:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "18.154.110.52",
-    "18.154.110.61",
-    "18.154.110.108",
-    "18.154.110.119"
+    "18.160.181.20",
+    "18.160.181.24",
+    "18.160.181.31",
+    "18.160.181.73"
    ],
    "aaaa": [],
    "cname": null,
@@ -12758,7 +12764,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:55:23Z",
+   "checked": "2026-12-25T06:34:40Z",
    "title": "Thoughtworks: A leading technology consultancy | Thoughtworks",
    "generator": null,
    "feeds": [],
@@ -13707,7 +13713,7 @@
   }
  },
  "tim.blog": {
-  "checked": "2026-11-23T07:00:38Z",
+  "checked": "2026-12-25T06:39:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13730,9 +13736,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:00:38Z",
+   "checked": "2026-12-25T06:39:48Z",
    "title": "The Blog of Author Tim Ferriss - Tim Ferriss is the author of five #1 New York Times bestsellers and host of The Tim Ferriss Show podcast.",
-   "generator": "WP Rocket 3.23.5.1",
+   "generator": "WP Rocket 3.24.3",
    "feeds": [
     {
      "type": "rss",
@@ -20709,7 +20715,7 @@
   }
  },
  "twobithistory.org": {
-  "checked": "2026-11-23T07:00:41Z",
+  "checked": "2026-12-25T06:39:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -20734,7 +20740,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:00:41Z",
+   "checked": "2026-12-25T06:39:51Z",
    "title": "Two-Bit History",
    "generator": null,
    "feeds": [

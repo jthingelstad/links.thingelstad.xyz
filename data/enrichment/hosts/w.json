@@ -1,6 +1,6 @@
 {
  "w3.org": {
-  "checked": "2026-11-23T07:01:26Z",
+  "checked": "2026-12-25T06:40:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -26,7 +26,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:01:26Z",
+   "checked": "2026-12-25T06:40:36Z",
    "title": "W3C",
    "generator": null,
    "feeds": [],
@@ -658,7 +658,7 @@
   }
  },
  "wapo.st": {
-  "checked": "2026-11-23T07:01:27Z",
+  "checked": "2026-12-25T06:40:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -682,7 +682,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-23T07:01:27Z",
+   "checked": "2026-12-25T06:40:38Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -755,7 +755,7 @@
   }
  },
  "warrenellis.ltd": {
-  "checked": "2026-11-23T06:55:28Z",
+  "checked": "2026-12-25T06:34:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -779,7 +779,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:55:28Z",
+   "checked": "2026-12-25T06:34:45Z",
    "title": "WARREN ELLIS LTD – a writer's notebook",
    "generator": null,
    "feeds": [
@@ -2291,7 +2291,7 @@
   }
  },
  "weblogtoolscollection.com": {
-  "checked": "2026-11-23T06:55:31Z",
+  "checked": "2026-12-25T06:34:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2313,9 +2313,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:55:31Z",
+   "checked": "2026-12-25T06:34:48Z",
    "title": "Weblog Tools Collection",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -4157,36 +4157,36 @@
   }
  },
  "whereslou.com": {
-  "checked": "2026-11-23T07:01:59Z",
+  "checked": "2026-12-25T06:41:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
-   "resolves": false,
-   "a": [],
+   "resolves": true,
+   "a": [
+    "99.83.224.181",
+    "166.117.53.61"
+   ],
    "aaaa": [],
    "cname": "ip.dejardin.tech",
    "ns": [
     "dns1.registrar-servers.com",
     "dns2.registrar-servers.com"
    ],
-   "mx": true,
-   "error": "SERVFAIL"
+   "mx": true
   },
   "https": {
-   "reachable": false,
+   "reachable": true,
    "redirects_http": false,
-   "status": null,
-   "error": "does not resolve"
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:01:59Z",
+   "checked": "2026-12-25T06:41:09Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "does not resolve"
+   "webmention": null
   }
  },
  "wheresyoured.at": {
@@ -7160,16 +7160,16 @@
   }
  },
  "wnyc.org": {
-  "checked": "2026-11-23T07:02:00Z",
+  "checked": "2026-12-25T06:41:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "13.249.141.10",
-    "13.249.141.23",
-    "13.249.141.78",
-    "13.249.141.107"
+    "99.84.203.119",
+    "99.84.203.125",
+    "99.84.203.126",
+    "99.84.203.127"
    ],
    "aaaa": [],
    "cname": null,
@@ -7187,7 +7187,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:02:00Z",
+   "checked": "2026-12-25T06:41:10Z",
    "title": "WNYC | New York Public Radio, Podcasts, Live Streaming Radio, News",
    "generator": null,
    "feeds": [],
@@ -7400,7 +7400,7 @@
   }
  },
  "woothemes.com": {
-  "checked": "2026-11-23T06:52:00Z",
+  "checked": "2026-12-25T06:31:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7423,9 +7423,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:52:00Z",
+   "checked": "2026-12-25T06:31:19Z",
    "title": "WooCommerce",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -8488,7 +8488,7 @@
   }
  },
  "worrydream.com": {
-  "checked": "2026-11-23T07:02:06Z",
+  "checked": "2026-12-25T06:41:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8500,14 +8500,14 @@
     "99.84.203.113"
    ],
    "aaaa": [
-    "2600:9000:2617:200:6:3fc6:26c0:93a1",
-    "2600:9000:2617:2e00:6:3fc6:26c0:93a1",
-    "2600:9000:2617:6a00:6:3fc6:26c0:93a1",
-    "2600:9000:2617:a000:6:3fc6:26c0:93a1",
-    "2600:9000:2617:ca00:6:3fc6:26c0:93a1",
-    "2600:9000:2617:d000:6:3fc6:26c0:93a1",
-    "2600:9000:2617:d200:6:3fc6:26c0:93a1",
-    "2600:9000:2617:fa00:6:3fc6:26c0:93a1"
+    "2600:9000:20c5:1000:6:3fc6:26c0:93a1",
+    "2600:9000:20c5:3c00:6:3fc6:26c0:93a1",
+    "2600:9000:20c5:5800:6:3fc6:26c0:93a1",
+    "2600:9000:20c5:7600:6:3fc6:26c0:93a1",
+    "2600:9000:20c5:7a00:6:3fc6:26c0:93a1",
+    "2600:9000:20c5:9200:6:3fc6:26c0:93a1",
+    "2600:9000:20c5:d400:6:3fc6:26c0:93a1",
+    "2600:9000:20c5:e200:6:3fc6:26c0:93a1"
    ],
    "cname": null,
    "ns": [
@@ -8524,7 +8524,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:02:06Z",
+   "checked": "2026-12-25T06:41:15Z",
    "title": "Bret Victor, human being",
    "generator": null,
    "feeds": [
@@ -9109,7 +9109,7 @@
   }
  },
  "writings.stephenwolfram.com": {
-  "checked": "2026-11-23T06:55:34Z",
+  "checked": "2026-12-25T06:34:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9128,7 +9128,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:55:34Z",
+   "checked": "2026-12-25T06:34:51Z",
    "title": "Stephen Wolfram Writings",
    "generator": null,
    "feeds": [

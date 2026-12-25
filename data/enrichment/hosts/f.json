@@ -527,16 +527,16 @@
   }
  },
  "fakesteve.blogspot.com": {
-  "checked": "2026-11-23T06:53:32Z",
+  "checked": "2026-12-25T06:32:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.210.225"
+    "142.250.217.97"
    ],
    "aaaa": [
-    "2607:f8b0:4009:803::2001"
+    "2607:f8b0:4009:80c::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -548,7 +548,7 @@
    "status": 404
   },
   "home": {
-   "checked": "2026-11-23T06:53:32Z",
+   "checked": "2026-12-25T06:32:49Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1333,7 +1333,7 @@
   }
  },
  "fastmail.blog": {
-  "checked": "2026-11-23T06:57:33Z",
+  "checked": "2026-12-25T06:36:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1359,7 +1359,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:57:33Z",
+   "checked": "2026-12-25T06:36:54Z",
    "title": "Blog | Fastmail",
    "generator": null,
    "feeds": [
@@ -2827,7 +2827,7 @@
   }
  },
  "filecoin.io": {
-  "checked": "2026-11-23T06:51:03Z",
+  "checked": "2026-12-25T06:30:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2851,7 +2851,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:03Z",
+   "checked": "2026-12-25T06:30:22Z",
    "title": "Filecoin · Storing the internet's most valuable information",
    "generator": null,
    "feeds": [],
@@ -4156,7 +4156,7 @@
   }
  },
  "flickr.com": {
-  "checked": "2026-11-23T06:53:34Z",
+  "checked": "2026-12-25T06:32:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4183,7 +4183,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:53:34Z",
+   "checked": "2026-12-25T06:32:51Z",
    "title": "Flickr | The best place to be a photographer online.",
    "generator": null,
    "feeds": [],
@@ -5640,7 +5640,7 @@
   }
  },
  "forge.medium.com": {
-  "checked": "2026-11-23T06:57:35Z",
+  "checked": "2026-12-25T06:36:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5663,7 +5663,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:57:35Z",
+   "checked": "2026-12-25T06:36:56Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -5967,16 +5967,16 @@
   }
  },
  "fortune.com": {
-  "checked": "2026-11-23T06:53:37Z",
+  "checked": "2026-12-25T06:32:53Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "18.172.134.59",
-    "18.172.134.98",
-    "18.172.134.112",
-    "18.172.134.121"
+    "99.84.203.59",
+    "99.84.203.73",
+    "99.84.203.106",
+    "99.84.203.129"
    ],
    "aaaa": [],
    "cname": null,
@@ -5994,7 +5994,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:53:37Z",
+   "checked": "2026-12-25T06:32:53Z",
    "title": "Fortune - Fortune 500 Daily & Breaking Business News",
    "generator": null,
    "feeds": [],
@@ -7064,7 +7064,7 @@
   }
  },
  "frankchimero.com": {
-  "checked": "2026-11-23T06:53:39Z",
+  "checked": "2026-12-25T06:32:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7089,8 +7089,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:53:39Z",
-   "title": "Frank Chimero · Frank Chimero",
+   "checked": "2026-12-25T06:32:56Z",
+   "title": "Frank Chimero",
    "generator": null,
    "feeds": [
     {
@@ -8137,26 +8137,26 @@
   }
  },
  "ft.com": {
-  "checked": "2026-11-23T06:57:41Z",
+  "checked": "2026-12-25T06:37:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "108.156.107.48",
-    "108.156.107.67",
-    "108.156.107.70",
-    "108.156.107.100"
+    "52.84.127.28",
+    "52.84.127.48",
+    "52.84.127.99",
+    "52.84.127.127"
    ],
    "aaaa": [
-    "2600:9000:2203:1400:8:c5e2:6700:93a1",
-    "2600:9000:2203:2000:8:c5e2:6700:93a1",
-    "2600:9000:2203:4800:8:c5e2:6700:93a1",
-    "2600:9000:2203:5200:8:c5e2:6700:93a1",
-    "2600:9000:2203:5e00:8:c5e2:6700:93a1",
-    "2600:9000:2203:6a00:8:c5e2:6700:93a1",
-    "2600:9000:2203:7000:8:c5e2:6700:93a1",
-    "2600:9000:2203:8400:8:c5e2:6700:93a1"
+    "2600:9000:2203:800:8:c5e2:6700:93a1",
+    "2600:9000:2203:6200:8:c5e2:6700:93a1",
+    "2600:9000:2203:9600:8:c5e2:6700:93a1",
+    "2600:9000:2203:b800:8:c5e2:6700:93a1",
+    "2600:9000:2203:e200:8:c5e2:6700:93a1",
+    "2600:9000:2203:ec00:8:c5e2:6700:93a1",
+    "2600:9000:2203:f400:8:c5e2:6700:93a1",
+    "2600:9000:2203:fa00:8:c5e2:6700:93a1"
    ],
    "cname": null,
    "ns": [
@@ -8173,7 +8173,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:57:41Z",
+   "checked": "2026-12-25T06:37:02Z",
    "title": "Home - Financial Times",
    "generator": null,
    "feeds": [
@@ -8189,13 +8189,13 @@
   }
  },
  "ftc.gov": {
-  "checked": "2026-11-23T06:57:43Z",
+  "checked": "2026-12-25T06:37:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "2.17.95.173"
+    "23.43.220.111"
    ],
    "aaaa": [
     "2600:1407:3c00:882::2031",
@@ -8218,7 +8218,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:57:43Z",
+   "checked": "2026-12-25T06:37:03Z",
    "title": "Federal Trade Commission | Protecting America's Consumers",
    "generator": "Drupal 10 (https://www.drupal.org)",
    "feeds": [],
@@ -8535,7 +8535,7 @@
   }
  },
  "furbo.org": {
-  "checked": "2026-11-23T06:57:44Z",
+  "checked": "2026-12-25T06:37:04Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8557,7 +8557,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:57:44Z",
+   "checked": "2026-12-25T06:37:04Z",
    "title": "furbo.org by Craig Hockenberry",
    "generator": null,
    "feeds": [
@@ -8904,7 +8904,7 @@
   }
  },
  "futurism.com": {
-  "checked": "2026-11-23T06:57:47Z",
+  "checked": "2026-12-25T06:37:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8928,7 +8928,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:57:47Z",
+   "checked": "2026-12-25T06:37:07Z",
    "title": "Futurism | Science and Technology News",
    "generator": null,
    "feeds": [
@@ -8941,6 +8941,22 @@
    "hcard": false,
    "rel_me": [],
    "webmention": null
+  },
+  "rdap": {
+   "domain": "futurism.com",
+   "registrar": "NameCheap, Inc.",
+   "registered": "1996-08-22",
+   "expires": "2027-08-21",
+   "status": [
+    "client transfer prohibited"
+   ],
+   "nameservers": [
+    "ns-1055.awsdns-03.org",
+    "ns-1735.awsdns-24.co.uk",
+    "ns-62.awsdns-07.com",
+    "ns-665.awsdns-19.net"
+   ],
+   "checked": "2026-12-25T06:37:07Z"
   }
  },
  "fuzzlogic.com": {

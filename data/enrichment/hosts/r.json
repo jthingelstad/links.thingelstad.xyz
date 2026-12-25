@@ -71,7 +71,7 @@
   }
  },
  "rachelbythebay.com": {
-  "checked": "2026-11-23T07:00:08Z",
+  "checked": "2026-12-25T06:39:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -97,7 +97,7 @@
    "error": "network: No route to host"
   },
   "home": {
-   "checked": "2026-11-23T07:00:08Z",
+   "checked": "2026-12-25T06:39:21Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2206,7 +2206,7 @@
   }
  },
  "realpython.com": {
-  "checked": "2026-11-23T06:55:01Z",
+  "checked": "2026-12-25T06:34:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2232,7 +2232,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:55:01Z",
+   "checked": "2026-12-25T06:34:18Z",
    "title": "Real Python: Build Real-World Python Skills",
    "generator": null,
    "feeds": [
@@ -3788,7 +3788,7 @@
   }
  },
  "regex.info": {
-  "checked": "2026-11-23T07:00:10Z",
+  "checked": "2026-12-25T06:39:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3811,7 +3811,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:00:10Z",
+   "checked": "2026-12-25T06:39:22Z",
    "title": "Jeffrey Friedl's Web Sites",
    "generator": null,
    "feeds": [],
@@ -5841,20 +5841,22 @@
   }
  },
  "review.firstround.com": {
-  "checked": "2026-11-23T07:00:12Z",
+  "checked": "2026-12-25T06:39:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.20.31.143",
-    "172.66.161.17"
+    "104.26.8.24",
+    "104.26.9.24",
+    "172.67.69.254"
    ],
    "aaaa": [
-    "2606:4700:10::6814:1f8f",
-    "2606:4700:10::ac42:a111"
+    "2606:4700:20::681a:818",
+    "2606:4700:20::681a:918",
+    "2606:4700:20::ac43:45fe"
    ],
-   "cname": "review.firstround.com.cdn.cloudflare.net",
+   "cname": "customers.outpost-sites.net",
    "ns": [],
    "mx": false
   },
@@ -5864,9 +5866,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:00:12Z",
+   "checked": "2026-12-25T06:39:25Z",
    "title": "First Round Review",
-   "generator": "Ghost 6.77",
+   "generator": "Ghost 6.85",
    "feeds": [
     {
      "type": "rss",
@@ -6131,7 +6133,7 @@
   }
  },
  "ribbonfarm.com": {
-  "checked": "2026-11-23T06:55:04Z",
+  "checked": "2026-12-25T06:34:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6157,7 +6159,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:55:04Z",
+   "checked": "2026-12-25T06:34:21Z",
    "title": "Ribbonfarm",
    "generator": null,
    "feeds": [],
@@ -7624,7 +7626,7 @@
   }
  },
  "robinrendle.com": {
-  "checked": "2026-11-23T07:00:15Z",
+  "checked": "2026-12-25T06:39:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7649,7 +7651,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:00:15Z",
+   "checked": "2026-12-25T06:39:27Z",
    "title": "Photos • Robin Rendle",
    "generator": null,
    "feeds": [
@@ -7675,20 +7677,18 @@
   }
  },
  "robinsloan.com": {
-  "checked": "2026-11-23T07:00:18Z",
+  "checked": "2026-12-25T06:39:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.26.14.215",
-    "104.26.15.215",
-    "172.67.75.79"
+    "104.21.32.90",
+    "172.67.185.79"
    ],
    "aaaa": [
-    "2606:4700:20::681a:ed7",
-    "2606:4700:20::681a:fd7",
-    "2606:4700:20::ac43:4b4f"
+    "2606:4700:3030::ac43:b94f",
+    "2606:4700:3036::6815:205a"
    ],
    "cname": null,
    "ns": [
@@ -7703,7 +7703,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:00:18Z",
+   "checked": "2026-12-25T06:39:30Z",
    "title": "Robin Sloan",
    "generator": "The very hands of Sloan",
    "feeds": [
@@ -8938,7 +8938,7 @@
   }
  },
  "roughtype.com": {
-  "checked": "2026-11-23T06:55:07Z",
+  "checked": "2026-12-25T06:34:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8961,9 +8961,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:55:07Z",
+   "checked": "2026-12-25T06:34:23Z",
    "title": "ROUGH TYPE | Nicholas Carr's blog",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",

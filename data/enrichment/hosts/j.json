@@ -779,7 +779,7 @@
   }
  },
  "jamesg.blog": {
-  "checked": "2026-11-23T06:54:03Z",
+  "checked": "2026-12-25T06:33:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -805,8 +805,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:54:03Z",
-   "title": "home ;; with words, wonder",
+   "checked": "2026-12-25T06:33:20Z",
+   "title": "with words, wonder",
    "generator": null,
    "feeds": [
     {
@@ -923,16 +923,16 @@
   }
  },
  "jamesshelley.com": {
-  "checked": "2026-11-23T06:54:06Z",
+  "checked": "2026-12-25T06:33:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "54.192.55.9",
-    "54.192.55.13",
-    "54.192.55.95",
-    "54.192.55.109"
+    "52.84.127.32",
+    "52.84.127.80",
+    "52.84.127.100",
+    "52.84.127.119"
    ],
    "aaaa": [],
    "cname": null,
@@ -950,7 +950,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:54:06Z",
+   "checked": "2026-12-25T06:33:23Z",
    "title": "James Shelley",
    "generator": "Publii Open-Source CMS for Static Site",
    "feeds": [
@@ -3137,7 +3137,7 @@
   }
  },
  "jimmymow.medium.com": {
-  "checked": "2026-11-23T06:58:03Z",
+  "checked": "2026-12-25T06:37:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3160,7 +3160,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:58:03Z",
+   "checked": "2026-12-25T06:37:25Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -4052,7 +4052,7 @@
   }
  },
  "joelonsoftware.com": {
-  "checked": "2026-11-23T06:51:18Z",
+  "checked": "2026-12-25T06:30:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4077,7 +4077,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:18Z",
+   "checked": "2026-12-25T06:30:38Z",
    "title": "Joel on Software",
    "generator": null,
    "feeds": [
@@ -5164,7 +5164,7 @@
   }
  },
  "jordanmerrick.com": {
-  "checked": "2026-11-23T06:58:07Z",
+  "checked": "2026-12-25T06:37:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5185,7 +5185,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-23T06:58:07Z",
+   "checked": "2026-12-25T06:37:29Z",
    "title": null,
    "generator": null,
    "feeds": [],

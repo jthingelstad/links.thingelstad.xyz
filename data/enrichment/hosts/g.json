@@ -4453,13 +4453,13 @@
   }
  },
  "gist.github.com": {
-  "checked": "2026-11-23T06:53:42Z",
+  "checked": "2026-12-25T06:32:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "140.82.112.3"
+    "140.82.113.4"
    ],
    "aaaa": [],
    "cname": "github.com",
@@ -4472,7 +4472,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:53:42Z",
+   "checked": "2026-12-25T06:32:59Z",
    "title": "Discover gists · GitHub",
    "generator": null,
    "feeds": [
@@ -4742,7 +4742,7 @@
   }
  },
  "githubengineering.com": {
-  "checked": "2026-11-23T06:51:06Z",
+  "checked": "2026-12-25T06:30:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4774,7 +4774,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:06Z",
+   "checked": "2026-12-25T06:30:25Z",
    "title": "GitHub Engineering | The Blog of the GitHub Engineering Team",
    "generator": "Jekyll v3.9.0",
    "feeds": [
@@ -6456,7 +6456,7 @@
   }
  },
  "goldenhillsoftware.com": {
-  "checked": "2026-11-23T06:53:47Z",
+  "checked": "2026-12-25T06:33:04Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6483,7 +6483,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:53:47Z",
+   "checked": "2026-12-25T06:33:04Z",
    "title": "Unread: An RSS Reader",
    "generator": null,
    "feeds": [
@@ -6898,7 +6898,7 @@
   }
  },
  "google.github.io": {
-  "checked": "2026-11-23T06:57:49Z",
+  "checked": "2026-12-25T06:37:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6925,7 +6925,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:57:49Z",
+   "checked": "2026-12-25T06:37:10Z",
    "title": "Redirecting to https://github.com/google",
    "generator": null,
    "feeds": [],
@@ -7201,16 +7201,16 @@
   }
  },
  "googlereader.blogspot.com": {
-  "checked": "2026-11-23T06:53:49Z",
+  "checked": "2026-12-25T06:33:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.214.65"
+    "142.250.217.97"
    ],
    "aaaa": [
-    "2607:f8b0:4009:803::2001"
+    "2607:f8b0:4009:80c::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -7222,7 +7222,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:53:49Z",
+   "checked": "2026-12-25T06:33:06Z",
    "title": "Official Google Reader Blog",
    "generator": "blogger",
    "feeds": [
@@ -7793,7 +7793,7 @@
   }
  },
  "gq.com": {
-  "checked": "2026-11-23T06:57:51Z",
+  "checked": "2026-12-25T06:37:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7821,7 +7821,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:57:51Z",
+   "checked": "2026-12-25T06:37:12Z",
    "title": "GQ - Men's Fashion, Style, Grooming, Fitness, Entertainment, Lifestyle, News & Politics | GQ",
    "generator": null,
    "feeds": [
@@ -7879,7 +7879,7 @@
   }
  },
  "graemethickins.typepad.com": {
-  "checked": "2026-11-23T06:53:51Z",
+  "checked": "2026-12-25T06:33:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7899,16 +7899,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:53:51Z",
-   "title": "Typepad | Network Solutions",
+   "checked": "2026-12-25T06:33:08Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   },
   "rdap": {
    "domain": "typepad.com",
@@ -9934,7 +9935,7 @@
   }
  },
  "guardian.co.uk": {
-  "checked": "2026-11-23T06:51:08Z",
+  "checked": "2026-12-25T06:30:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9965,7 +9966,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:08Z",
+   "checked": "2026-12-25T06:30:28Z",
    "title": "Latest news, sport and opinion from the Guardian",
    "generator": null,
    "feeds": [],
@@ -10603,21 +10604,21 @@
   }
  },
  "gzeromedia.com": {
-  "checked": "2026-11-23T06:53:52Z",
+  "checked": "2026-12-25T06:33:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "3.146.128.146",
-    "3.149.226.85",
-    "18.219.138.131"
+    "3.173.17.150",
+    "3.173.18.150",
+    "3.173.19.150"
    ],
    "aaaa": [],
    "cname": null,
    "ns": [
-    "ns19.domaincontrol.com",
-    "ns20.domaincontrol.com"
+    "ns57.domaincontrol.com",
+    "ns58.domaincontrol.com"
    ],
    "mx": true
   },
@@ -10627,7 +10628,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:53:52Z",
+   "checked": "2026-12-25T06:33:09Z",
    "title": "GZERO Media: Global politics, world news, and analysis",
    "generator": null,
    "feeds": [

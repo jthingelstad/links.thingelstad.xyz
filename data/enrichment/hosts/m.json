@@ -2518,13 +2518,13 @@
   }
  },
  "mailchi.mp": {
-  "checked": "2026-11-23T06:54:22Z",
+  "checked": "2026-12-25T06:33:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "23.220.211.56"
+    "23.2.139.60"
    ],
    "aaaa": [],
    "cname": null,
@@ -2544,7 +2544,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:54:22Z",
+   "checked": "2026-12-25T06:33:38Z",
    "title": "Email & SMS Marketing Platform | Mailchimp",
    "generator": null,
    "feeds": [],
@@ -6295,7 +6295,7 @@
   }
  },
  "mattgemmell.com": {
-  "checked": "2026-11-23T06:58:24Z",
+  "checked": "2026-12-25T06:37:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6320,8 +6320,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:58:24Z",
-   "title": "Matt Gemmell — Thriller, Horror, and Suspense author",
+   "checked": "2026-12-25T06:37:46Z",
+   "title": "Matt Gemmell — Suspense, Thriller, and Horror novelist",
    "generator": null,
    "feeds": [
     {
@@ -7272,7 +7272,7 @@
   }
  },
  "mckinsey.com": {
-  "checked": "2026-11-23T06:58:26Z",
+  "checked": "2026-12-25T06:37:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7299,7 +7299,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-23T06:58:26Z",
+   "checked": "2026-12-25T06:37:49Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -13311,7 +13311,7 @@
   }
  },
  "mirrorofjustice.blogs.com": {
-  "checked": "2026-11-23T06:58:57Z",
+  "checked": "2026-12-25T06:38:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13331,16 +13331,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T06:58:57Z",
-   "title": "Typepad | Network Solutions",
+   "checked": "2026-12-25T06:38:19Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   }
  },
  "misc-stuff.terraaeon.com": {
@@ -14526,7 +14527,7 @@
   }
  },
  "mnot.net": {
-  "checked": "2026-11-23T06:58:58Z",
+  "checked": "2026-12-25T06:38:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -14550,7 +14551,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:58:58Z",
+   "checked": "2026-12-25T06:38:20Z",
    "title": "mnot",
    "generator": null,
    "feeds": [
@@ -15726,7 +15727,7 @@
   }
  },
  "money.cnn.com": {
-  "checked": "2026-11-23T06:59:01Z",
+  "checked": "2026-12-25T06:38:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15753,7 +15754,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:59:01Z",
+   "checked": "2026-12-25T06:38:23Z",
    "title": "Business News - Latest Headlines on CNN Business | CNN Business",
    "generator": null,
    "feeds": [],
@@ -16970,7 +16971,7 @@
   }
  },
  "motherjones.com": {
-  "checked": "2026-11-23T06:51:24Z",
+  "checked": "2026-12-25T06:30:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16996,9 +16997,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:24Z",
+   "checked": "2026-12-25T06:30:43Z",
    "title": "Mother Jones – Smart, fearless journalism",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -17743,7 +17744,7 @@
   }
  },
  "mspmag.com": {
-  "checked": "2026-11-23T06:59:02Z",
+  "checked": "2026-12-25T06:38:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17768,7 +17769,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:59:02Z",
+   "checked": "2026-12-25T06:38:25Z",
    "title": "Best of the Twin Cities - Mpls.St.Paul Magazine",
    "generator": "Metro Publisher (www.metropublisher.com)",
    "feeds": [

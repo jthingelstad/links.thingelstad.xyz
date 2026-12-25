@@ -245,7 +245,7 @@
   }
  },
  "obdev.at": {
-  "checked": "2026-11-23T06:54:37Z",
+  "checked": "2026-12-25T06:33:53Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -260,8 +260,7 @@
     "ns2.obdev.at",
     "ns3.obdev.at",
     "ns4.obdev.at",
-    "ns5.obdev.at",
-    "ns6.obdev.at"
+    "ns5.obdev.at"
    ],
    "mx": true
   },
@@ -271,7 +270,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:54:37Z",
+   "checked": "2026-12-25T06:33:53Z",
    "title": "Objective Development — Network Monitoring & Productivity Software for macOS",
    "generator": null,
    "feeds": [
@@ -2195,7 +2194,7 @@
   }
  },
  "onbeing.org": {
-  "checked": "2026-11-23T06:59:15Z",
+  "checked": "2026-12-25T06:38:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2221,9 +2220,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:59:15Z",
+   "checked": "2026-12-25T06:38:38Z",
    "title": "Home | The On Being Project",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -2568,7 +2567,7 @@
   }
  },
  "onezero.medium.com": {
-  "checked": "2026-11-23T06:54:43Z",
+  "checked": "2026-12-25T06:33:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2591,7 +2590,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:54:43Z",
+   "checked": "2026-12-25T06:33:59Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -3606,7 +3605,7 @@
   }
  },
  "openculture.com": {
-  "checked": "2026-11-23T06:59:19Z",
+  "checked": "2026-12-25T06:38:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3632,7 +3631,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:59:19Z",
+   "checked": "2026-12-25T06:38:41Z",
    "title": "The best free cultural & educational media on the web - Open Culture",
    "generator": "WordPress 7.1.3",
    "feeds": [
@@ -4074,7 +4073,7 @@
   }
  },
  "opensea.io": {
-  "checked": "2026-11-23T06:51:26Z",
+  "checked": "2026-12-25T06:30:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4100,7 +4099,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:26Z",
+   "checked": "2026-12-25T06:30:46Z",
    "title": "OpenSea, exchange everything — token trading and NFT marketplace",
    "generator": null,
    "feeds": [],
@@ -4180,18 +4179,18 @@
   }
  },
  "opensource.com": {
-  "checked": "2026-11-23T06:51:29Z",
+  "checked": "2026-12-25T06:30:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "23.200.156.7",
-    "23.200.156.15"
+    "23.200.156.71",
+    "23.200.156.81"
    ],
    "aaaa": [
-    "2600:1407:3c00:5::17d5:350d",
-    "2600:1407:3c00:5::17d5:3514"
+    "2600:1407:3c00:cc::172d:2ec8",
+    "2600:1407:3c00:cc::172d:2ed3"
    ],
    "cname": null,
    "ns": [
@@ -4208,7 +4207,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:29Z",
+   "checked": "2026-12-25T06:30:48Z",
    "title": "Opensource.com",
    "generator": "Drupal 10 (https://www.drupal.org)",
    "feeds": [],
@@ -4851,7 +4850,7 @@
   }
  },
  "opinionator.blogs.nytimes.com": {
-  "checked": "2026-11-23T06:54:47Z",
+  "checked": "2026-12-25T06:34:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4873,7 +4872,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:54:47Z",
+   "checked": "2026-12-25T06:34:05Z",
    "title": "Opinion - Opinionator - The New York Times",
    "generator": null,
    "feeds": [],
@@ -6179,7 +6178,7 @@
   }
  },
  "ouraring.wpengine.com": {
-  "checked": "2026-11-23T06:54:48Z",
+  "checked": "2026-12-25T06:34:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6198,9 +6197,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:54:48Z",
+   "checked": "2026-12-25T06:34:06Z",
    "title": "Home - The Pulse Blog",
-   "generator": "WPML ver:5.2.0 stt:5,70,68,9,12,37,1,18,4,3,13,20,21,23,27,28,29,67,40,69,2,50;",
+   "generator": "WPML ver:5.4.2 stt:5,70,68,9,12,37,1,18,4,3,13,20,21,23,27,28,29,67,40,69,2,50;",
    "feeds": [
     {
      "type": "rss",
@@ -6461,7 +6460,7 @@
   }
  },
  "overcast.fm": {
-  "checked": "2026-11-23T06:51:31Z",
+  "checked": "2026-12-25T06:30:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6484,7 +6483,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T06:51:31Z",
+   "checked": "2026-12-25T06:30:51Z",
    "title": "Overcast",
    "generator": null,
    "feeds": [],
