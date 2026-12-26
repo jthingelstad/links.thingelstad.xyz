@@ -852,26 +852,26 @@
   }
  },
  "hamberg.no": {
-  "checked": "2026-11-23T07:07:52Z",
+  "checked": "2026-12-26T06:33:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "18.172.134.2",
-    "18.172.134.75",
-    "18.172.134.76",
-    "18.172.134.89"
+    "3.166.118.10",
+    "3.166.118.20",
+    "3.166.118.27",
+    "3.166.118.38"
    ],
    "aaaa": [
-    "2600:9000:279b:1800:a:7f3f:1d40:93a1",
-    "2600:9000:279b:2e00:a:7f3f:1d40:93a1",
-    "2600:9000:279b:5400:a:7f3f:1d40:93a1",
-    "2600:9000:279b:8800:a:7f3f:1d40:93a1",
-    "2600:9000:279b:9200:a:7f3f:1d40:93a1",
-    "2600:9000:279b:b400:a:7f3f:1d40:93a1",
-    "2600:9000:279b:dc00:a:7f3f:1d40:93a1",
-    "2600:9000:279b:f600:a:7f3f:1d40:93a1"
+    "2600:9000:279b:2000:a:7f3f:1d40:93a1",
+    "2600:9000:279b:3600:a:7f3f:1d40:93a1",
+    "2600:9000:279b:3c00:a:7f3f:1d40:93a1",
+    "2600:9000:279b:7200:a:7f3f:1d40:93a1",
+    "2600:9000:279b:7600:a:7f3f:1d40:93a1",
+    "2600:9000:279b:ce00:a:7f3f:1d40:93a1",
+    "2600:9000:279b:e400:a:7f3f:1d40:93a1",
+    "2600:9000:279b:f800:a:7f3f:1d40:93a1"
    ],
    "cname": null,
    "ns": [
@@ -888,7 +888,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:07:52Z",
+   "checked": "2026-12-26T06:33:10Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1414,7 +1414,7 @@
   }
  },
  "hashicorp.com": {
-  "checked": "2026-11-23T07:07:55Z",
+  "checked": "2026-12-26T06:33:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1438,7 +1438,7 @@
    "status": 429
   },
   "home": {
-   "checked": "2026-11-23T07:07:55Z",
+   "checked": "2026-12-26T06:33:12Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2230,7 +2230,7 @@
   }
  },
  "heavytable.com": {
-  "checked": "2026-11-23T07:07:58Z",
+  "checked": "2026-12-26T06:33:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2254,9 +2254,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:07:58Z",
+   "checked": "2026-12-26T06:33:15Z",
    "title": "Heavy Table – Minneapolis-St. Paul and Upper Midwest Food Magazine // Feasting on the Bounty of the Upper Midwest",
-   "generator": "Site Kit by Google 1.192.0",
+   "generator": "Site Kit by Google 1.194.0",
    "feeds": [
     {
      "type": "rss",
@@ -3101,7 +3101,7 @@
   }
  },
  "herman.bearblog.dev": {
-  "checked": "2026-11-23T07:08:01Z",
+  "checked": "2026-12-26T06:33:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3126,7 +3126,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:08:01Z",
+   "checked": "2026-12-26T06:33:18Z",
    "title": "Herman's blog",
    "generator": null,
    "feeds": [
@@ -3578,7 +3578,7 @@
   }
  },
  "highline.huffingtonpost.com": {
-  "checked": "2026-11-23T07:08:03Z",
+  "checked": "2026-12-26T06:33:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3600,7 +3600,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:08:03Z",
+   "checked": "2026-12-26T06:33:20Z",
    "title": "HuffPost | Highline",
    "generator": null,
    "feeds": [],
@@ -4557,7 +4557,7 @@
   }
  },
  "hollywoodreporter.com": {
-  "checked": "2026-11-23T07:08:06Z",
+  "checked": "2026-12-26T06:33:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4581,7 +4581,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:08:06Z",
+   "checked": "2026-12-26T06:33:23Z",
    "title": "The Hollywood Reporter – Movie news, TV news, awards news, lifestyle news, business news and more from The Hollywood Reporter.",
    "generator": null,
    "feeds": [],
@@ -6583,7 +6583,7 @@
   }
  },
  "huggingface.co": {
-  "checked": "2026-11-23T07:08:08Z",
+  "checked": "2026-12-26T06:33:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6595,14 +6595,14 @@
     "18.160.102.110"
    ],
    "aaaa": [
-    "2600:9000:254b:1000:17:b174:6d00:93a1",
-    "2600:9000:254b:5a00:17:b174:6d00:93a1",
-    "2600:9000:254b:8800:17:b174:6d00:93a1",
-    "2600:9000:254b:a000:17:b174:6d00:93a1",
-    "2600:9000:254b:c000:17:b174:6d00:93a1",
-    "2600:9000:254b:cc00:17:b174:6d00:93a1",
-    "2600:9000:254b:e200:17:b174:6d00:93a1",
-    "2600:9000:254b:ea00:17:b174:6d00:93a1"
+    "2600:9000:254b:800:17:b174:6d00:93a1",
+    "2600:9000:254b:2e00:17:b174:6d00:93a1",
+    "2600:9000:254b:5800:17:b174:6d00:93a1",
+    "2600:9000:254b:6200:17:b174:6d00:93a1",
+    "2600:9000:254b:6e00:17:b174:6d00:93a1",
+    "2600:9000:254b:8000:17:b174:6d00:93a1",
+    "2600:9000:254b:8a00:17:b174:6d00:93a1",
+    "2600:9000:254b:da00:17:b174:6d00:93a1"
    ],
    "cname": null,
    "ns": [
@@ -6619,7 +6619,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:08:08Z",
+   "checked": "2026-12-26T06:33:25Z",
    "title": "Hugging Face – The AI community building the future.",
    "generator": null,
    "feeds": [

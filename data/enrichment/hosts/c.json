@@ -4691,7 +4691,7 @@
   }
  },
  "changelog.com": {
-  "checked": "2026-11-23T07:06:08Z",
+  "checked": "2026-12-26T06:31:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4717,7 +4717,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:06:08Z",
+   "checked": "2026-12-26T06:31:29Z",
    "title": "Podcasts for developers",
    "generator": null,
    "feeds": [
@@ -4808,7 +4808,7 @@
   }
  },
  "channel9.msdn.com": {
-  "checked": "2026-11-23T07:06:11Z",
+  "checked": "2026-12-26T06:31:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4829,7 +4829,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:06:11Z",
+   "checked": "2026-12-26T06:31:32Z",
    "title": "Shows - Event & Video Content | Microsoft Learn",
    "generator": null,
    "feeds": [],
@@ -6482,18 +6482,18 @@
   }
  },
  "chrisbowler.com": {
-  "checked": "2026-11-23T07:06:17Z",
+  "checked": "2026-12-26T06:31:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.64.129",
-    "172.67.150.218"
+    "104.21.16.1",
+    "104.21.32.1"
    ],
    "aaaa": [
-    "2606:4700:3030::6815:4081",
-    "2606:4700:3035::ac43:96da"
+    "2606:4700:3030::6815:1001",
+    "2606:4700:3030::6815:2001"
    ],
    "cname": null,
    "ns": [
@@ -6508,7 +6508,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:06:17Z",
+   "checked": "2026-12-26T06:31:38Z",
    "title": "Home.md - chrisbowler.com",
    "generator": null,
    "feeds": [],
@@ -7628,7 +7628,7 @@
   }
  },
  "citationneeded.news": {
-  "checked": "2026-11-23T07:06:20Z",
+  "checked": "2026-12-26T06:31:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7653,7 +7653,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:06:20Z",
+   "checked": "2026-12-26T06:31:41Z",
    "title": "Citation Needed by Molly White",
    "generator": "Ghost 6.67",
    "feeds": [
@@ -8298,7 +8298,7 @@
   }
  },
  "clarkware.com": {
-  "checked": "2026-11-23T07:06:23Z",
+  "checked": "2026-12-26T06:31:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8325,7 +8325,7 @@
    "error": "tls: TLSV1_UNRECOGNIZED_NAME"
   },
   "home": {
-   "checked": "2026-11-23T07:06:23Z",
+   "checked": "2026-12-26T06:31:44Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -8887,13 +8887,13 @@
   }
  },
  "clkoerner.com": {
-  "checked": "2026-11-23T07:06:25Z",
+  "checked": "2026-12-26T06:31:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "50.87.136.197"
+    "50.6.3.6"
    ],
    "aaaa": [],
    "cname": null,
@@ -8905,13 +8905,13 @@
   },
   "https": {
    "reachable": true,
-   "redirects_http": true,
+   "redirects_http": false,
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:06:25Z",
+   "checked": "2026-12-26T06:31:46Z",
    "title": "Chris Koerner – Cliché Tagline about being a Dreamer, a Thinker, a Husband and a Father",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -10129,7 +10129,7 @@
   }
  },
  "code.claude.com": {
-  "checked": "2026-11-23T07:06:28Z",
+  "checked": "2026-12-26T06:31:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10150,7 +10150,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:06:28Z",
+   "checked": "2026-12-26T06:31:47Z",
    "title": "Claude Code by Anthropic | AI coding agent and assistant",
    "generator": null,
    "feeds": [],
@@ -14123,7 +14123,7 @@
   }
  },
  "content.time.com": {
-  "checked": "2026-11-23T07:06:31Z",
+  "checked": "2026-12-26T06:31:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -14145,7 +14145,7 @@
    "status": 404
   },
   "home": {
-   "checked": "2026-11-23T07:06:31Z",
+   "checked": "2026-12-26T06:31:50Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -14646,14 +14646,14 @@
   }
  },
  "cookbook.openai.com": {
-  "checked": "2026-11-23T07:06:33Z",
+  "checked": "2026-12-26T06:31:53Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "66.33.60.34",
-    "76.76.21.164"
+    "66.33.60.194",
+    "76.76.21.93"
    ],
    "aaaa": [],
    "cname": "cname.vercel-dns.com",
@@ -14666,9 +14666,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:06:33Z",
+   "checked": "2026-12-26T06:31:53Z",
    "title": "Cookbook",
-   "generator": "Astro v7.4.7",
+   "generator": "Astro v7.4.14",
    "feeds": [
     {
      "type": "rss",
@@ -15281,7 +15281,7 @@
   }
  },
  "coryd.dev": {
-  "checked": "2026-11-23T07:06:36Z",
+  "checked": "2026-12-26T06:31:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15305,7 +15305,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:06:36Z",
+   "checked": "2026-12-26T06:31:55Z",
    "title": "Cory Dransfeldt",
    "generator": "Go",
    "feeds": [
@@ -17600,7 +17600,7 @@
   }
  },
  "cs.umn.edu": {
-  "checked": "2026-11-23T07:06:53Z",
+  "checked": "2026-12-26T06:32:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17627,7 +17627,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:06:53Z",
+   "checked": "2026-12-26T06:32:12Z",
    "title": "Department of Computer Science & Engineering | College of Science and Engineering",
    "generator": "Drupal 11 (https://www.drupal.org)",
    "feeds": [],

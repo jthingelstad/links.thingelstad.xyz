@@ -1143,7 +1143,7 @@
   }
  },
  "danah.org": {
-  "checked": "2026-11-23T07:06:55Z",
+  "checked": "2026-12-26T06:32:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1168,7 +1168,7 @@
    "error": "connection refused"
   },
   "home": {
-   "checked": "2026-11-23T07:06:55Z",
+   "checked": "2026-12-26T06:32:14Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2871,7 +2871,7 @@
   }
  },
  "databricks.com": {
-  "checked": "2026-11-23T07:06:57Z",
+  "checked": "2026-12-26T06:32:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2884,13 +2884,13 @@
    ],
    "aaaa": [
     "2600:9000:254a:1400:8:7feb:d180:93a1",
-    "2600:9000:254a:1800:8:7feb:d180:93a1",
-    "2600:9000:254a:2a00:8:7feb:d180:93a1",
-    "2600:9000:254a:6600:8:7feb:d180:93a1",
-    "2600:9000:254a:6c00:8:7feb:d180:93a1",
-    "2600:9000:254a:a800:8:7feb:d180:93a1",
-    "2600:9000:254a:c200:8:7feb:d180:93a1",
-    "2600:9000:254a:fa00:8:7feb:d180:93a1"
+    "2600:9000:254a:3400:8:7feb:d180:93a1",
+    "2600:9000:254a:9400:8:7feb:d180:93a1",
+    "2600:9000:254a:9a00:8:7feb:d180:93a1",
+    "2600:9000:254a:ae00:8:7feb:d180:93a1",
+    "2600:9000:254a:c600:8:7feb:d180:93a1",
+    "2600:9000:254a:d800:8:7feb:d180:93a1",
+    "2600:9000:254a:dc00:8:7feb:d180:93a1"
    ],
    "cname": null,
    "ns": [
@@ -2907,7 +2907,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:06:57Z",
+   "checked": "2026-12-26T06:32:16Z",
    "title": null,
    "generator": "Gatsby 5.15.0",
    "feeds": [],
@@ -4106,7 +4106,7 @@
   }
  },
  "davoh.medium.com": {
-  "checked": "2026-11-23T07:06:59Z",
+  "checked": "2026-12-26T06:32:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4129,7 +4129,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:06:59Z",
+   "checked": "2026-12-26T06:32:19Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -4906,7 +4906,7 @@
   }
  },
  "deadspin.com": {
-  "checked": "2026-11-23T07:07:06Z",
+  "checked": "2026-12-26T06:32:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4932,7 +4932,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:07:06Z",
+   "checked": "2026-12-26T06:32:24Z",
    "title": "Deadspin | Sports News Without Fear, Favor or Compromise",
    "generator": null,
    "feeds": [],
@@ -5448,7 +5448,7 @@
   }
  },
  "deepmind.com": {
-  "checked": "2026-11-23T07:07:08Z",
+  "checked": "2026-12-26T06:32:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5480,10 +5480,16 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:07:08Z",
-   "title": null,
+   "checked": "2026-12-26T06:32:26Z",
+   "title": "Google DeepMind",
    "generator": null,
-   "feeds": [],
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://deepmind.google/blog/rss.xml",
+     "title": "Google DeepMind News"
+    }
+   ],
    "hcard": false,
    "rel_me": [],
    "webmention": null
@@ -7329,7 +7335,7 @@
   }
  },
  "developer.yahoo.com": {
-  "checked": "2026-11-23T07:07:10Z",
+  "checked": "2026-12-26T06:32:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7352,7 +7358,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:07:10Z",
+   "checked": "2026-12-26T06:32:28Z",
    "title": "Yahoo Developer Network",
    "generator": null,
    "feeds": [],
@@ -7942,7 +7948,7 @@
   }
  },
  "devour.com": {
-  "checked": "2026-11-23T07:07:17Z",
+  "checked": "2026-12-26T06:32:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7965,7 +7971,7 @@
    "error": "tls: unable to get local issuer certificate"
   },
   "home": {
-   "checked": "2026-11-23T07:07:17Z",
+   "checked": "2026-12-26T06:32:35Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -8817,7 +8823,7 @@
   }
  },
  "digitalocean.com": {
-  "checked": "2026-11-23T07:07:21Z",
+  "checked": "2026-12-26T06:32:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8843,22 +8849,12 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:07:21Z",
+   "checked": "2026-12-26T06:32:39Z",
    "title": "AI-Native Cloud | DigitalOcean",
    "generator": null,
    "feeds": [],
    "hcard": false,
-   "rel_me": [
-    "https://twitter.com/digitalocean",
-    "https://www.instagram.com/thedigitalocean/",
-    "https://www.facebook.com/DigitalOceanCloudHosting",
-    "https://discord.gg/digitalocean",
-    "https://www.youtube.com/DigitalOcean",
-    "https://www.linkedin.com/company/digitalocean/",
-    "https://github.com/digitalocean",
-    "https://www.glassdoor.com/Overview/Working-at-DigitalOcean-EI_IE823482.11,23.htm",
-    "https://www.builtinnyc.com/company/digitalocean"
-   ],
+   "rel_me": [],
    "webmention": null
   }
  },
@@ -14258,7 +14254,7 @@
   }
  },
  "durmonski.com": {
-  "checked": "2026-11-23T07:07:22Z",
+  "checked": "2026-12-26T06:32:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -14280,9 +14276,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:07:22Z",
+   "checked": "2026-12-26T06:32:40Z",
    "title": "Library of Unusually Good Ideas - Durmonski.com",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",

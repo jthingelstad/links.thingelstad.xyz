@@ -1437,7 +1437,7 @@
   }
  },
  "tcbmag.blogs.com": {
-  "checked": "2026-11-23T07:13:27Z",
+  "checked": "2026-12-26T06:38:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1457,16 +1457,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T07:13:27Z",
-   "title": "Typepad | Network Solutions",
+   "checked": "2026-12-26T06:38:30Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   }
  },
  "tcbmag.com": {
@@ -4353,7 +4354,7 @@
   }
  },
  "tesla.com": {
-  "checked": "2026-11-23T07:13:28Z",
+  "checked": "2026-12-26T06:38:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4389,7 +4390,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-23T07:13:28Z",
+   "checked": "2026-12-26T06:38:31Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5484,7 +5485,7 @@
   }
  },
  "theagileadmin.com": {
-  "checked": "2026-11-23T07:13:30Z",
+  "checked": "2026-12-26T06:38:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5508,7 +5509,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:13:30Z",
+   "checked": "2026-12-26T06:38:32Z",
    "title": "the agile admin | thoughts on agile web operations and devops by @ernestmueller, @wickett, @iteration1 and @bproverb",
    "generator": "WordPress.com",
    "feeds": [
@@ -5987,18 +5988,18 @@
   }
  },
  "thebignewsletter.com": {
-  "checked": "2026-11-23T07:13:32Z",
+  "checked": "2026-12-26T06:38:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.38.153",
-    "172.67.168.36"
+    "104.21.16.1",
+    "104.21.32.1"
    ],
    "aaaa": [
-    "2606:4700:3035::6815:2699",
-    "2606:4700:3037::ac43:a824"
+    "2606:4700:3030::6815:1001",
+    "2606:4700:3030::6815:2001"
    ],
    "cname": null,
    "ns": [
@@ -6013,7 +6014,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:13:32Z",
+   "checked": "2026-12-26T06:38:35Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -6414,7 +6415,7 @@
   }
  },
  "theconversation.com": {
-  "checked": "2026-11-23T07:14:38Z",
+  "checked": "2026-12-26T06:39:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6446,7 +6447,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:14:38Z",
+   "checked": "2026-12-26T06:39:37Z",
    "title": "The Conversation U.S. - News written by researchers and scientists to help you understand",
    "generator": null,
    "feeds": [],
@@ -6657,7 +6658,7 @@
   }
  },
  "thecut.com": {
-  "checked": "2026-11-23T07:14:43Z",
+  "checked": "2026-12-26T06:39:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6684,8 +6685,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:14:43Z",
-   "title": null,
+   "checked": "2026-12-26T06:39:42Z",
+   "title": "The Cut – Fashion, Beauty, Politics, Sex and Celebrity",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -6806,7 +6807,7 @@
   }
  },
  "thedeets.com": {
-  "checked": "2026-11-23T07:14:45Z",
+  "checked": "2026-12-26T06:39:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6828,9 +6829,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:14:45Z",
+   "checked": "2026-12-26T06:39:44Z",
    "title": "The Deets - You can't handle The Deets.",
-   "generator": "All in One SEO (AIOSEO) 5.0.5.1",
+   "generator": "All in One SEO (AIOSEO) 5.0.7",
    "feeds": [
     {
      "type": "rss",
@@ -7822,7 +7823,7 @@
   }
  },
  "theinformation.com": {
-  "checked": "2026-11-23T07:14:46Z",
+  "checked": "2026-12-26T06:39:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7848,7 +7849,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:14:46Z",
+   "checked": "2026-12-26T06:39:46Z",
    "title": "The Information",
    "generator": null,
    "feeds": [
@@ -8551,7 +8552,7 @@
   }
  },
  "themorningnews.org": {
-  "checked": "2026-11-23T07:14:49Z",
+  "checked": "2026-12-26T06:39:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8581,9 +8582,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:14:49Z",
+   "checked": "2026-12-26T06:39:48Z",
    "title": "The Morning News",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.84",
    "feeds": [
     {
      "type": "rss",
@@ -9724,7 +9725,7 @@
   }
  },
  "thereader.mitpress.mit.edu": {
-  "checked": "2026-11-23T07:14:51Z",
+  "checked": "2026-12-26T06:39:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9733,8 +9734,8 @@
     "23.11.2.34"
    ],
    "aaaa": [
-    "2600:1418:1000:38c::255e",
-    "2600:1418:1000:38f::255e"
+    "2600:1418:1000:49a::255e",
+    "2600:1418:1000:49c::255e"
    ],
    "cname": "www.mit.edu.edgekey.net",
    "ns": [],
@@ -9746,7 +9747,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-23T07:14:51Z",
+   "checked": "2026-12-26T06:39:51Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -10692,7 +10693,7 @@
   }
  },
  "thesystemsthinker.com": {
-  "checked": "2026-11-23T07:14:53Z",
+  "checked": "2026-12-26T06:39:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10717,7 +10718,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:14:53Z",
+   "checked": "2026-12-26T06:39:52Z",
    "title": "The Systems Thinker – The Systems Thinker -",
    "generator": null,
    "feeds": [
@@ -11334,15 +11335,15 @@
   }
  },
  "thewirecutter.com": {
-  "checked": "2026-11-23T07:14:56Z",
+  "checked": "2026-12-26T06:39:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "3.228.252.235",
-    "54.197.192.228",
-    "184.192.114.163"
+    "44.195.180.67",
+    "52.7.254.125",
+    "184.198.240.206"
    ],
    "aaaa": [],
    "cname": null,
@@ -11364,7 +11365,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:14:56Z",
+   "checked": "2026-12-26T06:39:55Z",
    "title": "Wirecutter: New Product Reviews, Deals, and Buying Advice",
    "generator": null,
    "feeds": [],
@@ -12824,18 +12825,18 @@
   }
  },
  "threadreaderapp.com": {
-  "checked": "2026-11-23T07:14:58Z",
+  "checked": "2026-12-26T06:39:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.50.47",
-    "172.67.156.173"
+    "104.18.26.83",
+    "104.18.27.83"
    ],
    "aaaa": [
-    "2606:4700:3036::6815:322f",
-    "2606:4700:3036::ac43:9cad"
+    "2606:4700::6812:1a53",
+    "2606:4700::6812:1b53"
    ],
    "cname": null,
    "ns": [
@@ -12850,7 +12851,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:14:58Z",
+   "checked": "2026-12-26T06:39:57Z",
    "title": "Home – Thread Reader App",
    "generator": null,
    "feeds": [],
@@ -13015,7 +13016,7 @@
   }
  },
  "threestarleadership.com": {
-  "checked": "2026-11-23T07:15:00Z",
+  "checked": "2026-12-26T06:39:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13038,7 +13039,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:15:00Z",
+   "checked": "2026-12-26T06:39:59Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -14808,7 +14809,7 @@
   }
  },
  "tinyprojects.dev": {
-  "checked": "2026-11-23T07:15:02Z",
+  "checked": "2026-12-26T06:40:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -14832,7 +14833,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:15:02Z",
+   "checked": "2026-12-26T06:40:01Z",
    "title": "Tiny Projects",
    "generator": null,
    "feeds": [
@@ -15765,7 +15766,7 @@
   }
  },
  "toggl.wpengine.com": {
-  "checked": "2026-11-23T07:15:04Z",
+  "checked": "2026-12-26T06:40:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15784,7 +15785,7 @@
    "status": 404
   },
   "home": {
-   "checked": "2026-11-23T07:15:04Z",
+   "checked": "2026-12-26T06:40:03Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -16558,7 +16559,7 @@
   }
  },
  "tomshardware.com": {
-  "checked": "2026-11-23T07:15:06Z",
+  "checked": "2026-12-26T06:40:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16583,7 +16584,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:15:06Z",
+   "checked": "2026-12-26T06:40:05Z",
    "title": "Tom's Hardware: For The Hardcore PC Enthusiast",
    "generator": null,
    "feeds": [
@@ -17550,7 +17551,7 @@
   }
  },
  "towardsdatascience.com": {
-  "checked": "2026-11-23T07:15:07Z",
+  "checked": "2026-12-26T06:40:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17578,7 +17579,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:15:07Z",
+   "checked": "2026-12-26T06:40:06Z",
    "title": "Towards Data Science",
    "generator": null,
    "feeds": [
@@ -17787,7 +17788,7 @@
   }
  },
  "tpt.org": {
-  "checked": "2026-11-23T07:15:10Z",
+  "checked": "2026-12-26T06:40:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17813,7 +17814,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:15:10Z",
+   "checked": "2026-12-26T06:40:09Z",
    "title": "Minnesota PBS – Watch Now",
    "generator": null,
    "feeds": [],
@@ -18368,7 +18369,7 @@
   }
  },
  "treehugger.com": {
-  "checked": "2026-11-23T07:15:13Z",
+  "checked": "2026-12-26T06:40:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -18395,7 +18396,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:15:13Z",
+   "checked": "2026-12-26T06:40:12Z",
    "title": "Treehugger | Sustainability for All",
    "generator": null,
    "feeds": [
@@ -20180,7 +20181,7 @@
   }
  },
  "twilio.com": {
-  "checked": "2026-11-23T07:15:15Z",
+  "checked": "2026-12-26T06:40:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -20206,7 +20207,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:15:15Z",
+   "checked": "2026-12-26T06:40:14Z",
    "title": "Conversational AI and APIs for SMS, Email, Voice | Twilio",
    "generator": null,
    "feeds": [],
@@ -20216,7 +20217,7 @@
   }
  },
  "twincities.com": {
-  "checked": "2026-11-23T07:15:19Z",
+  "checked": "2026-12-26T06:40:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -20240,9 +20241,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:15:19Z",
+   "checked": "2026-12-26T06:40:18Z",
    "title": "St. Paul News, Sports and Things To Do | Pioneer Press",
-   "generator": "WordPress 6.9.12",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",

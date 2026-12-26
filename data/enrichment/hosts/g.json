@@ -1201,7 +1201,7 @@
   }
  },
  "gearthblog.com": {
-  "checked": "2026-11-23T07:07:44Z",
+  "checked": "2026-12-26T06:33:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1223,9 +1223,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:07:44Z",
+   "checked": "2026-12-26T06:33:03Z",
    "title": "Google Earth Blog - The amazing things about Google Earth",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -9340,7 +9340,7 @@
   }
  },
  "grouplens.org": {
-  "checked": "2026-11-23T07:07:48Z",
+  "checked": "2026-12-26T06:33:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9355,7 +9355,7 @@
     "dns2.easydns.net",
     "dns3.easydns.ca"
    ],
-   "mx": true
+   "mx": false
   },
   "https": {
    "reachable": true,
@@ -9363,7 +9363,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:07:48Z",
+   "checked": "2026-12-26T06:33:07Z",
    "title": "GroupLens",
    "generator": null,
    "feeds": [

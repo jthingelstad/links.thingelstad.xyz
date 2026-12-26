@@ -222,7 +222,7 @@
   }
  },
  "12ft.io": {
-  "checked": "2026-11-23T07:15:53Z",
+  "checked": "2026-12-26T06:40:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -242,17 +242,17 @@
    "reachable": false,
    "redirects_http": false,
    "status": null,
-   "error": "tls: self-signed certificate"
+   "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-23T07:15:53Z",
+   "checked": "2026-12-26T06:40:55Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "tls: self-signed certificate"
+   "error": "timeout"
   }
  },
  "1403.slantedhall.com": {

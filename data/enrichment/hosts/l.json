@@ -301,7 +301,7 @@
   }
  },
  "labs.spotify.com": {
-  "checked": "2026-11-23T07:08:52Z",
+  "checked": "2026-12-26T06:34:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -322,7 +322,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:08:52Z",
+   "checked": "2026-12-26T06:34:09Z",
    "title": "Spotify Labs — the home to our newest ideas",
    "generator": null,
    "feeds": [],
@@ -1177,14 +1177,14 @@
   }
  },
  "lastweekinaws.com": {
-  "checked": "2026-11-23T07:08:55Z",
+  "checked": "2026-12-26T06:34:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "64.239.109.193",
-    "64.239.123.193"
+    "64.239.109.65",
+    "64.239.123.65"
    ],
    "aaaa": [],
    "cname": null,
@@ -1200,7 +1200,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:08:55Z",
+   "checked": "2026-12-26T06:34:12Z",
    "title": "Last Week in AWS - AWS News Sprinkled With a Side of Snark",
    "generator": null,
    "feeds": [],
@@ -3511,7 +3511,7 @@
   }
  },
  "lennysnewsletter.com": {
-  "checked": "2026-11-23T07:08:58Z",
+  "checked": "2026-12-26T06:34:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3537,7 +3537,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:08:58Z",
+   "checked": "2026-12-26T06:34:15Z",
    "title": "Lenny's Newsletter | Substack",
    "generator": null,
    "feeds": [
@@ -3712,7 +3712,7 @@
   }
  },
  "lessig.org": {
-  "checked": "2026-11-23T07:08:59Z",
+  "checked": "2026-12-26T06:34:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3733,20 +3733,18 @@
    "mx": true
   },
   "https": {
-   "reachable": false,
+   "reachable": true,
    "redirects_http": false,
-   "status": null,
-   "error": "timeout"
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:08:59Z",
-   "title": null,
+   "checked": "2026-12-26T06:34:16Z",
+   "title": "Lawrence Lessig",
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "timeout"
+   "webmention": null
   }
  },
  "lessig.tumblr.com": {
@@ -3823,7 +3821,7 @@
   }
  },
  "lesswrong.com": {
-  "checked": "2026-11-23T07:09:16Z",
+  "checked": "2026-12-26T06:34:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3847,7 +3845,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:09:16Z",
+   "checked": "2026-12-26T06:34:18Z",
    "title": "LessWrong",
    "generator": null,
    "feeds": [
@@ -4324,7 +4322,7 @@
   }
  },
  "lettersofnote.com": {
-  "checked": "2026-11-23T07:09:18Z",
+  "checked": "2026-12-26T06:34:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4347,7 +4345,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:09:18Z",
+   "checked": "2026-12-26T06:34:20Z",
    "title": "Letters of Note | Shaun Usher | Substack",
    "generator": null,
    "feeds": [
@@ -4982,7 +4980,7 @@
   }
  },
  "lifehack.org": {
-  "checked": "2026-11-23T07:09:21Z",
+  "checked": "2026-12-26T06:34:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5010,7 +5008,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:09:21Z",
+   "checked": "2026-12-26T06:34:23Z",
    "title": "LifeHack - Make what you know finally stick.",
    "generator": null,
    "feeds": [
@@ -9751,7 +9749,7 @@
   }
  },
  "lwn.net": {
-  "checked": "2026-11-23T07:09:22Z",
+  "checked": "2026-12-26T06:34:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9775,7 +9773,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:09:22Z",
+   "checked": "2026-12-26T06:34:24Z",
    "title": "Welcome to LWN.net [LWN.net]",
    "generator": null,
    "feeds": [

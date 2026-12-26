@@ -2266,7 +2266,7 @@
   }
  },
  "science.org": {
-  "checked": "2026-11-23T07:11:31Z",
+  "checked": "2026-12-26T06:36:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2290,7 +2290,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-23T07:11:31Z",
+   "checked": "2026-12-26T06:36:32Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2345,7 +2345,7 @@
   }
  },
  "sciencedirect.com": {
-  "checked": "2026-11-23T07:11:34Z",
+  "checked": "2026-12-26T06:36:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2370,7 +2370,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:11:34Z",
+   "checked": "2026-12-26T06:36:34Z",
    "title": "ScienceDirect.com | Science, health and medical journals, full text articles and books.",
    "generator": null,
    "feeds": [],
@@ -3241,7 +3241,7 @@
   }
  },
  "scribd.com": {
-  "checked": "2026-11-23T07:11:41Z",
+  "checked": "2026-12-26T06:36:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3268,7 +3268,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:11:41Z",
+   "checked": "2026-12-26T06:36:42Z",
    "title": "Scribd: Home to the world’s documents.",
    "generator": null,
    "feeds": [],
@@ -3895,16 +3895,16 @@
   }
  },
  "seattletimes.com": {
-  "checked": "2026-11-23T07:11:43Z",
+  "checked": "2026-12-26T06:36:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "108.156.91.18",
-    "108.156.91.41",
-    "108.156.91.68",
-    "108.156.91.99"
+    "65.8.27.68",
+    "65.8.27.109",
+    "65.8.27.111",
+    "65.8.27.119"
    ],
    "aaaa": [],
    "cname": null,
@@ -3922,7 +3922,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:11:43Z",
+   "checked": "2026-12-26T06:36:44Z",
    "title": "The Seattle Times | Local news, sports, business, politics, entertainment, travel, restaurants and opinion for Seattle and the Pacific Northwest.",
    "generator": null,
    "feeds": [
@@ -5951,7 +5951,7 @@
   }
  },
  "sethgodin.typepad.com": {
-  "checked": "2026-11-23T07:11:46Z",
+  "checked": "2026-12-26T06:36:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5971,16 +5971,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T07:11:46Z",
-   "title": "Typepad | Network Solutions",
+   "checked": "2026-12-26T06:36:47Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   }
  },
  "sethmlarson.dev": {
@@ -6248,7 +6249,7 @@
   }
  },
  "sfgate.com": {
-  "checked": "2026-11-23T07:11:48Z",
+  "checked": "2026-12-26T06:36:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6275,7 +6276,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:11:48Z",
+   "checked": "2026-12-26T06:36:49Z",
    "title": "SFGATE: San Francisco Bay Area News, Sports, Culture, Travel, Food, California Parks",
    "generator": null,
    "feeds": [],
@@ -6500,7 +6501,7 @@
   }
  },
  "shapeof.com": {
-  "checked": "2026-11-23T07:11:50Z",
+  "checked": "2026-12-26T06:36:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6527,7 +6528,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:11:50Z",
+   "checked": "2026-12-26T06:36:51Z",
    "title": "The Shape of Everything",
    "generator": null,
    "feeds": [
@@ -13536,7 +13537,7 @@
   }
  },
  "snowflake.com": {
-  "checked": "2026-11-23T07:11:51Z",
+  "checked": "2026-12-26T06:36:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13561,8 +13562,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:11:51Z",
-   "title": "Snowflake AI Data Cloud",
+   "checked": "2026-12-26T06:36:52Z",
+   "title": "Snowflake AI Data Cloud for the Agentic Enterprise",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -13777,7 +13778,7 @@
   }
  },
  "socialcommercetoday.com": {
-  "checked": "2026-11-23T07:11:55Z",
+  "checked": "2026-12-26T06:36:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13803,7 +13804,7 @@
    "status": 525
   },
   "home": {
-   "checked": "2026-11-23T07:11:55Z",
+   "checked": "2026-12-26T06:36:56Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -14064,7 +14065,7 @@
   }
  },
  "sockpuppet.org": {
-  "checked": "2026-11-23T07:13:07Z",
+  "checked": "2026-12-26T06:38:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -14086,7 +14087,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:13:07Z",
+   "checked": "2026-12-26T06:38:09Z",
    "title": "A Final Ward — A Final Ward",
    "generator": "Hugo 0.154.0",
    "feeds": [
@@ -17653,7 +17654,7 @@
   }
  },
  "stallman.org": {
-  "checked": "2026-11-23T07:13:10Z",
+  "checked": "2026-12-26T06:38:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17675,7 +17676,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:13:10Z",
+   "checked": "2026-12-26T06:38:12Z",
    "title": "Richard Stallman's Personal Page",
    "generator": null,
    "feeds": [
@@ -19620,7 +19621,7 @@
   }
  },
  "stevenpressfield.com": {
-  "checked": "2026-11-23T07:13:12Z",
+  "checked": "2026-12-26T06:38:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -19646,8 +19647,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:13:12Z",
-   "title": "The Arcadian | Steven Pressfield",
+   "checked": "2026-12-26T06:38:15Z",
+   "title": "Steven Pressfield Online | Steven Pressfield",
    "generator": "All in One SEO (AIOSEO) 4.8.5",
    "feeds": [
     {
@@ -20006,7 +20007,7 @@
   }
  },
  "stitcher.io": {
-  "checked": "2026-11-23T07:13:17Z",
+  "checked": "2026-12-26T06:38:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -20031,7 +20032,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:13:17Z",
+   "checked": "2026-12-26T06:38:19Z",
    "title": "Blog | stitcher.io",
    "generator": null,
    "feeds": [
@@ -21541,7 +21542,7 @@
   }
  },
  "sublimetext.com": {
-  "checked": "2026-11-23T07:13:21Z",
+  "checked": "2026-12-26T06:38:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -21563,7 +21564,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:13:21Z",
+   "checked": "2026-12-26T06:38:24Z",
    "title": "Sublime Text - Text Editing, Done Right",
    "generator": null,
    "feeds": [
@@ -21767,7 +21768,7 @@
   }
  },
  "subtraction.com": {
-  "checked": "2026-11-23T07:13:23Z",
+  "checked": "2026-12-26T06:38:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -21791,7 +21792,7 @@
    "error": "tls: TLS_ALERT_HANDSHAKE_FAILURE"
   },
   "home": {
-   "checked": "2026-11-23T07:13:23Z",
+   "checked": "2026-12-26T06:38:26Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -22883,7 +22884,7 @@
   }
  },
  "surfingcomplexity.blog": {
-  "checked": "2026-11-23T07:13:24Z",
+  "checked": "2026-12-26T06:38:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22907,7 +22908,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:13:24Z",
+   "checked": "2026-12-26T06:38:27Z",
    "title": "Surfing Complexity – Lorin Hochstein's ramblings about software, complex systems, and incidents.",
    "generator": "WordPress.com",
    "feeds": [

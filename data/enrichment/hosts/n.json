@@ -162,7 +162,7 @@
   }
  },
  "nakedcapitalism.com": {
-  "checked": "2026-11-23T07:10:11Z",
+  "checked": "2026-12-26T06:35:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -190,7 +190,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:11Z",
+   "checked": "2026-12-26T06:35:11Z",
    "title": "naked capitalism: Finance, economics, politics, power",
    "generator": "WordPress 6.4.15",
    "feeds": [
@@ -941,7 +941,7 @@
   }
  },
  "nav.al": {
-  "checked": "2026-11-23T07:10:15Z",
+  "checked": "2026-12-26T06:35:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -965,7 +965,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:15Z",
+   "checked": "2026-12-26T06:35:15Z",
    "title": "Naval",
    "generator": null,
    "feeds": [],
@@ -1191,7 +1191,7 @@
   }
  },
  "ncbi.nlm.nih.gov": {
-  "checked": "2026-11-23T07:10:18Z",
+  "checked": "2026-12-26T06:35:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1220,7 +1220,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:18Z",
+   "checked": "2026-12-26T06:35:18Z",
    "title": "National Center for Biotechnology Information",
    "generator": null,
    "feeds": [],
@@ -1467,7 +1467,7 @@
   }
  },
  "neal.fun": {
-  "checked": "2026-11-23T07:10:20Z",
+  "checked": "2026-12-26T06:35:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1490,16 +1490,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T07:10:20Z",
-   "title": "Neal.fun",
+   "checked": "2026-12-26T06:35:20Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403 (Cloudflare challenge)"
   }
  },
  "near.blog": {
@@ -2661,7 +2662,7 @@
   }
  },
  "netlify.com": {
-  "checked": "2026-11-23T07:10:23Z",
+  "checked": "2026-12-26T06:35:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2671,8 +2672,8 @@
     "15.197.167.90"
    ],
    "aaaa": [
-    "2600:1f16:1a4:a001::1f5",
-    "2600:1f16:1a4:a001::1f6"
+    "2600:1f18:16e:df01::1f5",
+    "2600:1f18:16e:df01::1f6"
    ],
    "cname": null,
    "ns": [
@@ -2693,7 +2694,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:23Z",
+   "checked": "2026-12-26T06:35:23Z",
    "title": "Where apps come to life | Netlify",
    "generator": "Astro v7.3.8",
    "feeds": [
@@ -2719,7 +2720,7 @@
   }
  },
  "netmeister.org": {
-  "checked": "2026-11-23T07:10:26Z",
+  "checked": "2026-12-26T06:35:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2744,7 +2745,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:26Z",
+   "checked": "2026-12-26T06:35:26Z",
    "title": "netmeister.org",
    "generator": null,
    "feeds": [],
@@ -3977,7 +3978,7 @@
   }
  },
  "news.yahoo.com": {
-  "checked": "2026-11-23T07:10:29Z",
+  "checked": "2026-12-26T06:35:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4000,7 +4001,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:29Z",
+   "checked": "2026-12-26T06:35:29Z",
    "title": "Yahoo News: Latest and Breaking News, Headlines, Live Updates, and More",
    "generator": null,
    "feeds": [],
@@ -4063,7 +4064,7 @@
   }
  },
  "newscientist.com": {
-  "checked": "2026-11-23T07:10:32Z",
+  "checked": "2026-12-26T06:35:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4085,7 +4086,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:32Z",
+   "checked": "2026-12-26T06:35:32Z",
    "title": "New Scientist | Science news, articles, and features",
    "generator": "WordPress 7.0.9",
    "feeds": [],

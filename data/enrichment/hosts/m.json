@@ -1,6 +1,6 @@
 {
  "m.imore.com": {
-  "checked": "2026-11-23T07:09:25Z",
+  "checked": "2026-12-26T06:34:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -20,7 +20,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:09:25Z",
+   "checked": "2026-12-26T06:34:27Z",
    "title": "iMore - Apple News, Reviews, Deals, & Help | Learn more. Be more.",
    "generator": null,
    "feeds": [
@@ -36,33 +36,37 @@
   }
  },
  "m.paidcontent.org": {
-  "checked": "2026-11-23T07:09:28Z",
+  "checked": "2026-12-26T06:34:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
-   "resolves": false,
-   "a": [],
-   "aaaa": [],
+   "resolves": true,
+   "a": [
+    "104.21.80.34",
+    "172.67.173.171"
+   ],
+   "aaaa": [
+    "2606:4700:3032::ac43:adab",
+    "2606:4700:3033::6815:5022"
+   ],
    "cname": null,
    "ns": [],
-   "mx": false,
-   "error": "NXDOMAIN"
+   "mx": false
   },
   "https": {
-   "reachable": false,
+   "reachable": true,
    "redirects_http": false,
-   "status": null,
-   "error": "does not resolve"
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T07:09:28Z",
+   "checked": "2026-12-26T06:34:30Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "does not resolve"
+   "error": "HTTP 403"
   }
  },
  "m.precentral.net": {
@@ -3883,18 +3887,18 @@
   }
  },
  "marcorogers.com": {
-  "checked": "2026-11-23T07:09:28Z",
+  "checked": "2026-12-26T06:34:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.87.13",
-    "172.67.139.36"
+    "104.21.16.1",
+    "104.21.32.1"
    ],
    "aaaa": [
-    "2606:4700:3033::ac43:8b24",
-    "2606:4700:3034::6815:570d"
+    "2606:4700:3030::6815:1001",
+    "2606:4700:3030::6815:2001"
    ],
    "cname": null,
    "ns": [
@@ -3909,7 +3913,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:09:28Z",
+   "checked": "2026-12-26T06:34:31Z",
    "title": "Marco Rogers",
    "generator": null,
    "feeds": [],
@@ -5198,7 +5202,7 @@
   }
  },
  "martinheinz.dev": {
-  "checked": "2026-11-23T07:09:34Z",
+  "checked": "2026-12-26T06:34:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5221,7 +5225,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:09:34Z",
+   "checked": "2026-12-26T06:34:36Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -8661,7 +8665,7 @@
   }
  },
  "medium.freecodecamp.org": {
-  "checked": "2026-11-23T07:09:38Z",
+  "checked": "2026-12-26T06:34:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8686,7 +8690,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:09:38Z",
+   "checked": "2026-12-26T06:34:40Z",
    "title": "freeCodeCamp Programming Tutorials: Python, JavaScript, Git & More",
    "generator": "Eleventy",
    "feeds": [
@@ -8702,7 +8706,7 @@
   }
  },
  "medium.learningbyshipping.com": {
-  "checked": "2026-11-23T07:09:41Z",
+  "checked": "2026-12-26T06:34:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8722,7 +8726,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:09:41Z",
+   "checked": "2026-12-26T06:34:43Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -9795,7 +9799,7 @@
   }
  },
  "meta.wikimedia.org": {
-  "checked": "2026-11-23T07:09:50Z",
+  "checked": "2026-12-26T06:34:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9816,9 +9820,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:09:50Z",
+   "checked": "2026-12-26T06:34:50Z",
    "title": "Main Page - Meta-Wiki",
-   "generator": "MediaWiki 1.48.0-wmf.5",
+   "generator": "MediaWiki 1.48.0-wmf.9",
    "feeds": [
     {
      "type": "atom",
@@ -10202,7 +10206,7 @@
   }
  },
  "meyerweb.com": {
-  "checked": "2026-11-23T07:09:56Z",
+  "checked": "2026-12-26T06:34:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10224,7 +10228,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:09:56Z",
+   "checked": "2026-12-26T06:34:56Z",
    "title": "meyerweb.com",
    "generator": null,
    "feeds": [
@@ -11990,13 +11994,13 @@
   }
  },
  "mindnode.com": {
-  "checked": "2026-11-23T07:09:59Z",
+  "checked": "2026-12-26T06:34:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "76.76.21.21"
+    "216.150.1.1"
    ],
    "aaaa": [],
    "cname": null,
@@ -12012,8 +12016,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:09:59Z",
-   "title": "MindNode",
+   "checked": "2026-12-26T06:34:59Z",
+   "title": "MindNode – Mind Mapping & Outlining for Mac, iPhone and iPad",
    "generator": null,
    "feeds": [
     {
@@ -12292,7 +12296,7 @@
   }
  },
  "minigirl.typepad.com": {
-  "checked": "2026-11-23T07:10:02Z",
+  "checked": "2026-12-26T06:35:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12312,16 +12316,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T07:10:02Z",
-   "title": "Typepad | Network Solutions",
+   "checked": "2026-12-26T06:35:02Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   }
  },
  "minimalmac.com": {
@@ -12553,7 +12558,7 @@
   }
  },
  "minneapolismn.gov": {
-  "checked": "2026-11-23T07:10:03Z",
+  "checked": "2026-12-26T06:35:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12565,14 +12570,14 @@
     "99.84.203.124"
    ],
    "aaaa": [
-    "2600:9000:20c5:1800:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:2a00:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:6400:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:7e00:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:8200:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:8800:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:ba00:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:ea00:1a:5ad9:2dc0:93a1"
+    "2600:9000:20c5:400:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:1200:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:7a00:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:b800:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:d400:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:da00:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:f000:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:f200:1a:5ad9:2dc0:93a1"
    ],
    "cname": null,
    "ns": [
@@ -12587,7 +12592,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:03Z",
+   "checked": "2026-12-26T06:35:03Z",
    "title": "City of Minneapolis",
    "generator": "TERMINALFOUR",
    "feeds": [],
@@ -12627,7 +12632,7 @@
   }
  },
  "minnesotabusiness.com": {
-  "checked": "2026-11-23T07:10:04Z",
+  "checked": "2026-12-26T06:35:04Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12650,8 +12655,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:04Z",
-   "title": "News, Triumphs, Challenges, Next",
+   "checked": "2026-12-26T06:35:04Z",
+   "title": "- News, Triumphs, Challenges, Next",
    "generator": null,
    "feeds": [
     {
@@ -13273,7 +13278,7 @@
   }
  },
  "mirror.xyz": {
-  "checked": "2026-11-23T07:10:07Z",
+  "checked": "2026-12-26T06:35:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13301,8 +13306,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:07Z",
-   "title": "A media engine for your company | Paragraph",
+   "checked": "2026-12-26T06:35:07Z",
+   "title": "Turn your company into a content machine that drives revenue | Paragraph",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -15183,7 +15188,7 @@
   }
  },
  "modernretail.co": {
-  "checked": "2026-11-23T07:10:08Z",
+  "checked": "2026-12-26T06:35:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15207,7 +15212,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:08Z",
+   "checked": "2026-12-26T06:35:08Z",
    "title": "Modern Retail – Authority and honesty on the reinvention of retail",
    "generator": "WordPress 6.9.12",
    "feeds": [],

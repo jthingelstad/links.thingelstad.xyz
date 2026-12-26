@@ -354,7 +354,7 @@
   }
  },
  "paidcontent.org": {
-  "checked": "2026-11-23T07:10:49Z",
+  "checked": "2026-12-26T06:35:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -380,7 +380,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-23T07:10:49Z",
+   "checked": "2026-12-26T06:35:50Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4126,7 +4126,7 @@
   }
  },
  "pewresearch.org": {
-  "checked": "2026-11-23T07:10:51Z",
+  "checked": "2026-12-26T06:35:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4147,27 +4147,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T07:10:51Z",
-   "title": "Pew Research Center | Nonpartisan, nonadvocacy, public opinion polling and data-driven social science research",
-   "generator": "WordPress 7.1.5",
-   "feeds": [
-    {
-     "type": "rss",
-     "url": "https://www.pewresearch.org/feed/",
-     "title": "Pew Research Center » Feed"
-    },
-    {
-     "type": "rss",
-     "url": "https://www.pewresearch.org/comments/feed/",
-     "title": "Pew Research Center » Comments Feed"
-    }
-   ],
+   "checked": "2026-12-26T06:35:51Z",
+   "title": null,
+   "generator": null,
+   "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   }
  },
  "pfsense.org": {
@@ -5154,7 +5144,7 @@
   }
  },
  "photoshopnews.com": {
-  "checked": "2026-11-23T07:10:53Z",
+  "checked": "2026-12-26T06:35:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5180,7 +5170,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:53Z",
+   "checked": "2026-12-26T06:35:54Z",
    "title": "PhotoshopNews: Photoshop News and Information",
    "generator": null,
    "feeds": [],
@@ -7407,7 +7397,7 @@
   }
  },
  "platformer.news": {
-  "checked": "2026-11-23T07:10:56Z",
+  "checked": "2026-12-26T06:35:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7431,9 +7421,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:56Z",
+   "checked": "2026-12-26T06:35:57Z",
    "title": "Platformer",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.84",
    "feeds": [
     {
      "type": "rss",
@@ -7447,7 +7437,7 @@
   }
  },
  "platformonomics.com": {
-  "checked": "2026-11-23T07:10:59Z",
+  "checked": "2026-12-26T06:36:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7473,7 +7463,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:10:59Z",
+   "checked": "2026-12-26T06:36:00Z",
    "title": "Platformonomics",
    "generator": null,
    "feeds": [
@@ -7594,7 +7584,7 @@
   }
  },
  "plausible.io": {
-  "checked": "2026-11-23T07:11:01Z",
+  "checked": "2026-12-26T06:36:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7618,7 +7608,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:11:01Z",
+   "checked": "2026-12-26T06:36:02Z",
    "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics alternative",
    "generator": "Jekyll v3.9.2",
    "feeds": [
@@ -8121,15 +8111,15 @@
   }
  },
  "pluralistic.net": {
-  "checked": "2026-11-23T07:11:04Z",
+  "checked": "2026-12-26T06:36:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
+    "51.77.117.40",
     "135.181.131.152",
-    "172.104.232.45",
-    "185.196.61.178"
+    "142.132.196.168"
    ],
    "aaaa": [],
    "cname": null,
@@ -8145,9 +8135,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:11:04Z",
+   "checked": "2026-12-26T06:36:05Z",
    "title": "Pluralistic: Daily links from Cory Doctorow – No trackers, no ads. Black type, white background. Privacy policy: we don't collect or retain any data at all ever period.",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -8442,7 +8432,7 @@
   }
  },
  "poap.news": {
-  "checked": "2026-11-23T07:11:08Z",
+  "checked": "2026-12-26T06:36:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8465,9 +8455,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:11:08Z",
+   "checked": "2026-12-26T06:36:09Z",
    "title": "POAP University",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.84",
    "feeds": [
     {
      "type": "rss",
@@ -10469,7 +10459,7 @@
   }
  },
  "practicallyefficient.com": {
-  "checked": "2026-11-23T07:11:12Z",
+  "checked": "2026-12-26T06:36:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10493,7 +10483,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'practicallyefficient.com'"
   },
   "home": {
-   "checked": "2026-11-23T07:11:12Z",
+   "checked": "2026-12-26T06:36:13Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -10504,7 +10494,7 @@
   }
  },
  "practicaltypography.com": {
-  "checked": "2026-11-23T07:11:13Z",
+  "checked": "2026-12-26T06:36:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10527,7 +10517,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:11:13Z",
+   "checked": "2026-12-26T06:36:14Z",
    "title": "Butterick’s Practical Typography",
    "generator": null,
    "feeds": [],
@@ -11951,7 +11941,7 @@
   }
  },
  "productblogarchive.37signals.com": {
-  "checked": "2026-11-23T07:11:16Z",
+  "checked": "2026-12-26T06:36:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -11970,7 +11960,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-23T07:11:16Z",
+   "checked": "2026-12-26T06:36:17Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -13316,7 +13306,7 @@
   }
  },
  "protocol.com": {
-  "checked": "2026-11-23T07:11:16Z",
+  "checked": "2026-12-26T06:36:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13338,7 +13328,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:11:16Z",
+   "checked": "2026-12-26T06:36:17Z",
    "title": "Protocol.com — an elite-level .com domain",
    "generator": null,
    "feeds": [],
@@ -13383,7 +13373,7 @@
   "rdap_error": "no RDAP service for .me"
  },
  "protonmail.com": {
-  "checked": "2026-11-23T07:11:19Z",
+  "checked": "2026-12-26T06:36:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13406,7 +13396,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:11:19Z",
+   "checked": "2026-12-26T06:36:20Z",
    "title": null,
    "generator": null,
    "feeds": [],
