@@ -1,12 +1,12 @@
 {
  "i-programmer.info": {
-  "checked": "2026-11-24T06:31:48Z",
+  "checked": "2026-12-27T06:41:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "54.89.74.11"
+    "5.199.161.71"
    ],
    "aaaa": [],
    "cname": null,
@@ -19,20 +19,34 @@
    "mx": true
   },
   "https": {
-   "reachable": false,
-   "redirects_http": false,
-   "status": null,
-   "error": "timeout"
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:31:48Z",
-   "title": null,
-   "generator": null,
-   "feeds": [],
+   "checked": "2026-12-27T06:41:26Z",
+   "title": "i-programmer.info",
+   "generator": "I Programmer CMS",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.i-programmer.info/index.php?format=feed&type=rss",
+     "title": "RSS 2.0"
+    },
+    {
+     "type": "atom",
+     "url": "https://www.i-programmer.info/index.php?format=feed&type=atom",
+     "title": "Atom 1.0"
+    },
+    {
+     "type": "rss",
+     "url": "https://www.i-programmer.info/index.php?option=com_ninjarsssyndicator&feed_id=3&format=raw",
+     "title": "I Programmer - full contents"
+    }
+   ],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "timeout"
+   "webmention": null
   }
  },
  "ia.net": {
@@ -272,7 +286,7 @@
   }
  },
  "ianbicking.org": {
-  "checked": "2026-11-24T06:32:20Z",
+  "checked": "2026-12-27T06:41:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -298,7 +312,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:32:20Z",
+   "checked": "2026-12-27T06:41:29Z",
    "title": "Ian Bicking: a home page",
    "generator": null,
    "feeds": [
@@ -587,13 +601,13 @@
   }
  },
  "iconnectdots.com": {
-  "checked": "2026-11-24T06:32:22Z",
+  "checked": "2026-12-27T06:41:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "62.72.46.235"
+    "148.113.237.140"
    ],
    "aaaa": [],
    "cname": null,
@@ -604,20 +618,18 @@
    "mx": true
   },
   "https": {
-   "reachable": false,
+   "reachable": true,
    "redirects_http": false,
-   "status": null,
-   "error": "network: Network is unreachable"
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:32:22Z",
-   "title": null,
+   "checked": "2026-12-27T06:41:32Z",
+   "title": "TERONGBET x iconnectdots.com Literasi Slot Online dengan Wawasan dan Informasi Digital Modern",
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "network: Network is unreachable"
+   "webmention": null
   }
  },
  "icons.mono.company": {
@@ -835,7 +847,7 @@
   }
  },
  "ideas.ted.com": {
-  "checked": "2026-11-24T06:32:34Z",
+  "checked": "2026-12-27T06:41:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -862,7 +874,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:32:34Z",
+   "checked": "2026-12-27T06:41:33Z",
    "title": "ideas.ted.com | Ideas change everything",
    "generator": null,
    "feeds": [
@@ -1121,7 +1133,7 @@
   }
  },
  "ietf.org": {
-  "checked": "2026-11-24T06:32:37Z",
+  "checked": "2026-12-27T06:41:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1147,7 +1159,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:32:37Z",
+   "checked": "2026-12-27T06:41:36Z",
    "title": "IETF | Internet Engineering Task Force",
    "generator": null,
    "feeds": [],
@@ -2047,7 +2059,7 @@
   }
  },
  "imperialviolet.org": {
-  "checked": "2026-11-24T06:32:38Z",
+  "checked": "2026-12-27T06:41:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2069,7 +2081,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:32:38Z",
+   "checked": "2026-12-27T06:41:37Z",
    "title": "ImperialViolet - ImperialViolet.org",
    "generator": null,
    "feeds": [
@@ -2367,7 +2379,7 @@
   }
  },
  "incisive.nu": {
-  "checked": "2026-11-24T06:32:40Z",
+  "checked": "2026-12-27T06:41:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2389,9 +2401,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:32:40Z",
+   "checked": "2026-12-27T06:41:39Z",
    "title": "Incisive.nu",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -2663,7 +2675,7 @@
   }
  },
  "independent.co.uk": {
-  "checked": "2026-11-24T06:32:41Z",
+  "checked": "2026-12-27T06:41:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2688,7 +2700,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:32:41Z",
+   "checked": "2026-12-27T06:41:40Z",
    "title": "The Independent | Latest news and features from US, UK and worldwide",
    "generator": null,
    "feeds": [
@@ -2704,7 +2716,7 @@
   }
  },
  "indiegogo.com": {
-  "checked": "2026-11-24T06:32:45Z",
+  "checked": "2026-12-27T06:41:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2730,7 +2742,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:32:45Z",
+   "checked": "2026-12-27T06:41:44Z",
    "title": "Indiegogo",
    "generator": null,
    "feeds": [],
@@ -3050,7 +3062,7 @@
   }
  },
  "inflecthealth.medium.com": {
-  "checked": "2026-11-24T06:32:50Z",
+  "checked": "2026-12-27T06:41:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3073,7 +3085,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:32:50Z",
+   "checked": "2026-12-27T06:41:48Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -3232,7 +3244,7 @@
   }
  },
  "info.org.il": {
-  "checked": "2026-11-24T06:32:59Z",
+  "checked": "2026-12-27T06:41:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3255,7 +3267,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:32:59Z",
+   "checked": "2026-12-27T06:41:52Z",
    "title": "חנן כהן / מידע דיגיטאלי",
    "generator": null,
    "feeds": [],
@@ -3355,7 +3367,7 @@
   }
  },
  "informationarbitrage.com": {
-  "checked": "2026-11-24T06:33:00Z",
+  "checked": "2026-12-27T06:41:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3374,17 +3386,22 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 403
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:33:00Z",
-   "title": null,
+   "checked": "2026-12-27T06:41:54Z",
+   "title": "Information Arbitrage",
    "generator": null,
-   "feeds": [],
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://informationarbitrage.com/rss",
+     "title": "RSS"
+    }
+   ],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "HTTP 403"
+   "webmention": null
   }
  },
  "informationweek.com": {
@@ -4356,7 +4373,7 @@
   }
  },
  "insidetv.ew.com": {
-  "checked": "2026-11-24T06:33:03Z",
+  "checked": "2026-12-27T06:41:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4375,7 +4392,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T06:33:03Z",
+   "checked": "2026-12-27T06:41:57Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4462,7 +4479,7 @@
   }
  },
  "insights.stackoverflow.com": {
-  "checked": "2026-11-24T06:33:03Z",
+  "checked": "2026-12-27T06:41:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4481,7 +4498,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:33:03Z",
+   "checked": "2026-12-27T06:41:57Z",
    "title": "Stack Overflow Developer Survey",
    "generator": null,
    "feeds": [],
@@ -5255,7 +5272,7 @@
   }
  },
  "internetretailer.com": {
-  "checked": "2026-11-24T06:33:06Z",
+  "checked": "2026-12-27T06:41:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5278,7 +5295,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:33:06Z",
+   "checked": "2026-12-27T06:41:59Z",
    "title": "Retail News, Ecommerce Market Research I Digital Commerce 360",
    "generator": null,
    "feeds": [],
@@ -5560,7 +5577,7 @@
   }
  },
  "inventwithpython.com": {
-  "checked": "2026-11-24T06:33:07Z",
+  "checked": "2026-12-27T06:42:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5586,7 +5603,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:33:07Z",
+   "checked": "2026-12-27T06:42:01Z",
    "title": "Learn to program. For free. - Invent with Python",
    "generator": "Pelican (VoidyBootstrap theme)",
    "feeds": [],
@@ -5834,18 +5851,18 @@
   }
  },
  "io9.com": {
-  "checked": "2026-11-24T06:33:10Z",
+  "checked": "2026-12-27T06:42:04Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.32.57",
-    "172.67.183.242"
+    "104.21.16.1",
+    "104.21.32.1"
    ],
    "aaaa": [
-    "2606:4700:3031::ac43:b7f2",
-    "2606:4700:3037::6815:2039"
+    "2606:4700:3030::6815:1001",
+    "2606:4700:3030::6815:2001"
    ],
    "cname": null,
    "ns": [
@@ -5860,7 +5877,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:33:10Z",
+   "checked": "2026-12-27T06:42:04Z",
    "title": "io9 | We Come From the Future",
    "generator": null,
    "feeds": [
@@ -6040,7 +6057,7 @@
   }
  },
  "ippawards.com": {
-  "checked": "2026-11-24T06:33:12Z",
+  "checked": "2026-12-27T06:42:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6066,7 +6083,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:33:12Z",
+   "checked": "2026-12-27T06:42:06Z",
    "title": "IPPAWARDS",
    "generator": null,
    "feeds": [],
@@ -7178,7 +7195,7 @@
   }
  },
  "itsyourturnblog.com": {
-  "checked": "2026-11-24T06:33:15Z",
+  "checked": "2026-12-27T06:42:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7212,7 +7229,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T06:33:15Z",
+   "checked": "2026-12-27T06:42:09Z",
    "title": null,
    "generator": null,
    "feeds": [],

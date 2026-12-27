@@ -144,16 +144,16 @@
   }
  },
  "m.startribune.com": {
-  "checked": "2026-11-24T06:41:05Z",
+  "checked": "2026-12-27T06:50:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "52.84.127.35",
-    "52.84.127.41",
-    "52.84.127.49",
-    "52.84.127.53"
+    "18.160.181.31",
+    "18.160.181.41",
+    "18.160.181.42",
+    "18.160.181.43"
    ],
    "aaaa": [],
    "cname": null,
@@ -166,7 +166,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-24T06:41:05Z",
+   "checked": "2026-12-27T06:50:26Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -437,38 +437,33 @@
   }
  },
  "mac.finerthingsin.com": {
-  "checked": "2026-11-24T06:41:07Z",
+  "checked": "2026-12-27T06:50:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
-   "resolves": true,
-   "a": [
-    "44.208.83.180",
-    "54.84.240.235"
-   ],
-   "aaaa": [
-    "2600:1f18:4ae:c607:5974:bfa8:d54b:7fe5",
-    "2600:1f18:4ae:c608:1ae1:9fc3:6ee2:84dd"
-   ],
-   "cname": "expired.namebright.com",
+   "resolves": false,
+   "a": [],
+   "aaaa": [],
+   "cname": null,
    "ns": [],
-   "mx": false
+   "mx": false,
+   "error": "NXDOMAIN"
   },
   "https": {
    "reachable": false,
    "redirects_http": false,
    "status": null,
-   "error": "tls: UNEXPECTED_EOF_WHILE_READING"
+   "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T06:41:07Z",
+   "checked": "2026-12-27T06:50:29Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "tls: UNEXPECTED_EOF_WHILE_READING"
+   "error": "does not resolve"
   }
  },
  "mac40th.com": {
@@ -930,7 +925,7 @@
   }
  },
  "macobserver.com": {
-  "checked": "2026-11-24T06:41:09Z",
+  "checked": "2026-12-27T06:50:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -958,9 +953,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:09Z",
+   "checked": "2026-12-27T06:50:29Z",
    "title": "The Mac Observer",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -2258,7 +2253,7 @@
   }
  },
  "maheshba.bitbucket.io": {
-  "checked": "2026-11-24T06:41:11Z",
+  "checked": "2026-12-27T06:50:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2279,7 +2274,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:11Z",
+   "checked": "2026-12-27T06:50:32Z",
    "title": "Mahesh Balakrishnan",
    "generator": null,
    "feeds": [],
@@ -3691,16 +3686,16 @@
   }
  },
  "maps.google.com": {
-  "checked": "2026-11-24T06:41:14Z",
+  "checked": "2026-12-27T06:50:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.41.78"
+    "142.250.189.142"
    ],
    "aaaa": [
-    "2607:f8b0:4009:802::200e"
+    "2607:f8b0:4009:803::200e"
    ],
    "cname": null,
    "ns": [],
@@ -3712,7 +3707,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:14Z",
+   "checked": "2026-12-27T06:50:35Z",
    "title": "Google Maps",
    "generator": null,
    "feeds": [],
@@ -4054,7 +4049,7 @@
   }
  },
  "marijnhaverbeke.nl": {
-  "checked": "2026-11-24T06:41:18Z",
+  "checked": "2026-12-27T06:50:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4079,7 +4074,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:18Z",
+   "checked": "2026-12-27T06:50:39Z",
    "title": "Marijn Haverbeke",
    "generator": null,
    "feeds": [],
@@ -4273,7 +4268,7 @@
   }
  },
  "markburgess.org": {
-  "checked": "2026-11-24T06:41:22Z",
+  "checked": "2026-12-27T06:50:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4298,7 +4293,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:22Z",
+   "checked": "2026-12-27T06:50:43Z",
    "title": "Mark Burgess Website",
    "generator": null,
    "feeds": [],
@@ -4376,7 +4371,7 @@
   }
  },
  "marker.medium.com": {
-  "checked": "2026-11-24T06:41:24Z",
+  "checked": "2026-12-27T06:50:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4399,7 +4394,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:24Z",
+   "checked": "2026-12-27T06:50:45Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -4454,7 +4449,7 @@
   }
  },
  "marketplace.org": {
-  "checked": "2026-11-24T06:41:28Z",
+  "checked": "2026-12-27T06:50:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4476,7 +4471,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-24T06:41:28Z",
+   "checked": "2026-12-27T06:50:50Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4578,14 +4573,14 @@
   }
  },
  "marketwired.com": {
-  "checked": "2026-11-24T06:41:30Z",
+  "checked": "2026-12-27T06:50:53Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "3.223.93.174",
-    "3.231.41.87"
+    "35.169.188.121",
+    "52.7.8.16"
    ],
    "aaaa": [],
    "cname": null,
@@ -4603,7 +4598,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-24T06:41:30Z",
+   "checked": "2026-12-27T06:50:53Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4838,7 +4833,7 @@
   }
  },
  "markwhen.com": {
-  "checked": "2026-11-24T06:41:32Z",
+  "checked": "2026-12-27T06:50:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4864,7 +4859,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:32Z",
+   "checked": "2026-12-27T06:50:54Z",
    "title": "Markwhen",
    "generator": null,
    "feeds": [],
@@ -4874,7 +4869,7 @@
   }
  },
  "mars.nasa.gov": {
-  "checked": "2026-11-24T06:41:35Z",
+  "checked": "2026-12-27T06:50:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4886,14 +4881,14 @@
     "18.160.181.75"
    ],
    "aaaa": [
-    "2600:9000:254a:200:6:4f24:3e40:93a1",
-    "2600:9000:254a:2000:6:4f24:3e40:93a1",
     "2600:9000:254a:2600:6:4f24:3e40:93a1",
-    "2600:9000:254a:5200:6:4f24:3e40:93a1",
-    "2600:9000:254a:5a00:6:4f24:3e40:93a1",
-    "2600:9000:254a:c000:6:4f24:3e40:93a1",
-    "2600:9000:254a:e800:6:4f24:3e40:93a1",
-    "2600:9000:254a:fe00:6:4f24:3e40:93a1"
+    "2600:9000:254a:4000:6:4f24:3e40:93a1",
+    "2600:9000:254a:4a00:6:4f24:3e40:93a1",
+    "2600:9000:254a:5800:6:4f24:3e40:93a1",
+    "2600:9000:254a:5c00:6:4f24:3e40:93a1",
+    "2600:9000:254a:7200:6:4f24:3e40:93a1",
+    "2600:9000:254a:7400:6:4f24:3e40:93a1",
+    "2600:9000:254a:dc00:6:4f24:3e40:93a1"
    ],
    "cname": "d2cj35nmzi9erd.cloudfront.net",
    "ns": [],
@@ -4905,9 +4900,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:35Z",
+   "checked": "2026-12-27T06:50:57Z",
    "title": "Mars - NASA Science",
-   "generator": "WordPress 7.0.9",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -6073,7 +6068,7 @@
   }
  },
  "matt.blwt.io": {
-  "checked": "2026-11-24T06:41:37Z",
+  "checked": "2026-12-27T06:51:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6096,7 +6091,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:37Z",
+   "checked": "2026-12-27T06:51:00Z",
    "title": "Matt Blewitt",
    "generator": "Hugo 0.149.1",
    "feeds": [
@@ -7056,7 +7051,7 @@
   }
  },
  "mayin.org": {
-  "checked": "2026-11-24T06:41:40Z",
+  "checked": "2026-12-27T06:51:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7079,7 +7074,7 @@
    "error": "connection refused"
   },
   "home": {
-   "checked": "2026-11-24T06:41:40Z",
+   "checked": "2026-12-27T06:51:02Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7348,7 +7343,7 @@
   }
  },
  "mcmenamins.com": {
-  "checked": "2026-11-24T06:41:49Z",
+  "checked": "2026-12-27T06:51:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7370,7 +7365,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:49Z",
+   "checked": "2026-12-27T06:51:05Z",
    "title": "Pubs, Breweries and Historic Hotels in Oregon and Washington - McMenamins",
    "generator": null,
    "feeds": [],
@@ -7929,7 +7924,7 @@
   }
  },
  "media.ccc.de": {
-  "checked": "2026-11-24T06:41:51Z",
+  "checked": "2026-12-27T06:51:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7954,7 +7949,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:51Z",
+   "checked": "2026-12-27T06:51:08Z",
    "title": "home - media.ccc.de",
    "generator": null,
    "feeds": [
@@ -8318,14 +8313,14 @@
   }
  },
  "mediastorm.com": {
-  "checked": "2026-11-24T06:41:56Z",
+  "checked": "2026-12-27T06:51:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "35.172.167.172",
-    "184.192.92.103"
+    "50.17.140.242",
+    "54.196.79.189"
    ],
    "aaaa": [],
    "cname": null,
@@ -8343,7 +8338,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:56Z",
+   "checked": "2026-12-27T06:51:13Z",
    "title": "MediaStorm",
    "generator": null,
    "feeds": [],
@@ -8490,7 +8485,7 @@
   }
  },
  "medicalxpress.com": {
-  "checked": "2026-11-24T06:41:59Z",
+  "checked": "2026-12-27T06:51:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8516,7 +8511,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:59Z",
+   "checked": "2026-12-27T06:51:16Z",
    "title": "Medical Xpress: Health & Medical Research News",
    "generator": null,
    "feeds": [
@@ -8626,7 +8621,7 @@
   }
  },
  "medium.freecodecamp.com": {
-  "checked": "2026-11-24T06:42:02Z",
+  "checked": "2026-12-27T06:51:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8649,7 +8644,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:42:02Z",
+   "checked": "2026-12-27T06:51:19Z",
    "title": "freeCodeCamp Programming Tutorials: Python, JavaScript, Git & More",
    "generator": "Eleventy",
    "feeds": [
@@ -10136,7 +10131,7 @@
   }
  },
  "metrotransit.org": {
-  "checked": "2026-11-24T06:42:05Z",
+  "checked": "2026-12-27T06:51:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10162,7 +10157,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:42:05Z",
+   "checked": "2026-12-27T06:51:22Z",
    "title": "Metro Transit - metrotransit.org",
    "generator": null,
    "feeds": [],
@@ -12100,13 +12095,13 @@
   }
  },
  "minecraft.net": {
-  "checked": "2026-11-24T06:42:07Z",
+  "checked": "2026-12-27T06:51:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "150.171.109.178"
+    "150.171.110.194"
    ],
    "aaaa": [],
    "cname": null,
@@ -12125,7 +12120,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T06:42:07Z",
+   "checked": "2026-12-27T06:51:24Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -12257,7 +12252,7 @@
   }
  },
  "miniflux.net": {
-  "checked": "2026-11-24T06:42:38Z",
+  "checked": "2026-12-27T06:51:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12280,9 +12275,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:42:38Z",
+   "checked": "2026-12-27T06:51:55Z",
    "title": "Miniflux - Minimalist and Opinionated Feed Reader",
-   "generator": "Hugo 0.163.3",
+   "generator": "Hugo 0.170.1",
    "feeds": [
     {
      "type": "atom",
@@ -12364,7 +12359,7 @@
   }
  },
  "minimaxir.com": {
-  "checked": "2026-11-24T06:42:41Z",
+  "checked": "2026-12-27T06:51:58Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12390,9 +12385,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:42:41Z",
+   "checked": "2026-12-27T06:51:58Z",
    "title": "Max Woolf's Blog",
-   "generator": "Hugo 0.166.0",
+   "generator": "Hugo 0.172.3",
    "feeds": [
     {
      "type": "rss",
@@ -12402,7 +12397,7 @@
    ],
    "hcard": false,
    "rel_me": [
-    "https://minimaxir.com/cdn-cgi/l/email-protection#d7bab6af97babeb9bebab6afbea5f9b4b8ba",
+    "https://minimaxir.com/cdn-cgi/l/email-protection#dbb6baa39bb6b2b5b2b6baa3b2a9f5b8b4b6",
     "https://bsky.app/profile/minimaxir.bsky.social",
     "https://github.com/minimaxir",
     "https://twitter.com/minimaxir",
@@ -13034,7 +13029,7 @@
   }
  },
  "mir.aculo.us": {
-  "checked": "2026-11-24T06:42:44Z",
+  "checked": "2026-12-27T06:52:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13053,9 +13048,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:42:44Z",
+   "checked": "2026-12-27T06:52:01Z",
    "title": "mir.aculo.us with Thomas Fuchs",
-   "generator": "Ghost 6.54",
+   "generator": "Ghost 6.84",
    "feeds": [
     {
      "type": "rss",
@@ -13099,7 +13094,7 @@
   }
  },
  "miraizon.com": {
-  "checked": "2026-11-24T06:42:56Z",
+  "checked": "2026-12-27T06:52:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13122,7 +13117,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'miraizon.com'"
   },
   "home": {
-   "checked": "2026-11-24T06:42:56Z",
+   "checked": "2026-12-27T06:52:13Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -13206,7 +13201,7 @@
   }
  },
  "miro.com": {
-  "checked": "2026-11-24T06:42:57Z",
+  "checked": "2026-12-27T06:52:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13233,9 +13228,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:42:57Z",
+   "checked": "2026-12-27T06:52:15Z",
    "title": "AI Innovation Workspace | Miro",
-   "generator": "Framer 43ce182",
+   "generator": "Framer 4c9aba5",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -14642,18 +14637,18 @@
   }
  },
  "mnufc.com": {
-  "checked": "2026-11-24T06:43:01Z",
+  "checked": "2026-12-27T06:52:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "23.200.156.14",
-    "23.200.156.17"
+    "23.200.156.69",
+    "23.200.156.78"
    ],
    "aaaa": [
-    "2600:1407:3c00:5::17d5:3520",
-    "2600:1407:3c00:5::17d5:3529"
+    "2600:1404:6400:14::17c6:72b",
+    "2600:1404:6400:14::17c6:73b"
    ],
    "cname": null,
    "ns": [
@@ -14674,7 +14669,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:43:01Z",
+   "checked": "2026-12-27T06:52:18Z",
    "title": "Minnesota United FC",
    "generator": null,
    "feeds": [],
@@ -14785,16 +14780,16 @@
   }
  },
  "mobileopportunity.blogspot.com": {
-  "checked": "2026-11-24T06:43:03Z",
+  "checked": "2026-12-27T06:52:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.250.217.97"
+    "142.251.41.65"
    ],
    "aaaa": [
-    "2607:f8b0:4009:81e::2001"
+    "2607:f8b0:4009:80f::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -14806,7 +14801,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:43:03Z",
+   "checked": "2026-12-27T06:52:21Z",
    "title": "Mobile Opportunity",
    "generator": "blogger",
    "feeds": [

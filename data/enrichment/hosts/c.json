@@ -732,7 +732,7 @@
   }
  },
  "calpaterson.com": {
-  "checked": "2026-11-23T07:21:50Z",
+  "checked": "2026-12-27T06:30:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -758,7 +758,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:21:50Z",
+   "checked": "2026-12-27T06:30:30Z",
    "title": "Cal Paterson",
    "generator": null,
    "feeds": [
@@ -1774,14 +1774,14 @@
   }
  },
  "carbon.now.sh": {
-  "checked": "2026-11-23T07:21:53Z",
+  "checked": "2026-12-27T06:30:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "64.29.17.131",
-    "216.198.79.131"
+    "64.29.17.3",
+    "216.198.79.3"
    ],
    "aaaa": [],
    "cname": null,
@@ -1794,7 +1794,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:21:53Z",
+   "checked": "2026-12-27T06:30:33Z",
    "title": "Carbon | Create and share beautiful images of your source code",
    "generator": null,
    "feeds": [],
@@ -2337,7 +2337,7 @@
   }
  },
  "carpeaqua.com": {
-  "checked": "2026-11-23T07:21:56Z",
+  "checked": "2026-12-27T06:30:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2363,9 +2363,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:21:56Z",
+   "checked": "2026-12-27T06:30:35Z",
    "title": "Justin Williams",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.84",
    "feeds": [
     {
      "type": "rss",
@@ -2862,7 +2862,7 @@
   }
  },
  "catalogchoice.org": {
-  "checked": "2026-11-23T07:21:57Z",
+  "checked": "2026-12-27T06:30:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2888,8 +2888,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:21:57Z",
-   "title": "Catalog Choice",
+   "checked": "2026-12-27T06:30:37Z",
+   "title": "Stop Unwanted Catalogs and Junk Mail | Catalog Choice",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -2898,7 +2898,7 @@
   }
  },
  "catb.org": {
-  "checked": "2026-11-23T07:22:00Z",
+  "checked": "2026-12-27T06:30:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2921,7 +2921,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'catb.org'"
   },
   "home": {
-   "checked": "2026-11-23T07:22:00Z",
+   "checked": "2026-12-27T06:30:39Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3697,18 +3697,18 @@
   }
  },
  "cdc.gov": {
-  "checked": "2026-11-23T07:22:15Z",
+  "checked": "2026-12-27T06:30:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "23.200.156.4",
-    "23.200.156.18"
+    "23.200.156.75",
+    "23.200.156.80"
    ],
    "aaaa": [
-    "2600:1418:1000:5::17d9:379f",
-    "2600:1418:1000:5::17d9:37a1"
+    "2600:1407:3c00:cc::172d:2ec5",
+    "2600:1407:3c00:cc::172d:2ed3"
    ],
    "cname": null,
    "ns": [
@@ -3727,7 +3727,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:22:15Z",
+   "checked": "2026-12-27T06:30:56Z",
    "title": "Centers for Disease Control and Prevention | CDC",
    "generator": null,
    "feeds": [],
@@ -3781,7 +3781,7 @@
   }
  },
  "cdixon.org": {
-  "checked": "2026-11-23T07:22:19Z",
+  "checked": "2026-12-27T06:31:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3807,7 +3807,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:22:19Z",
+   "checked": "2026-12-27T06:31:00Z",
    "title": "cdixon",
    "generator": null,
    "feeds": [
@@ -4232,7 +4232,7 @@
   }
  },
  "centernetworks.com": {
-  "checked": "2026-11-23T07:22:22Z",
+  "checked": "2026-12-27T06:31:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4259,7 +4259,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-23T07:22:22Z",
+   "checked": "2026-12-27T06:31:02Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4337,7 +4337,7 @@
   }
  },
  "cfenollosa.com": {
-  "checked": "2026-11-23T07:22:54Z",
+  "checked": "2026-12-27T06:31:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4359,7 +4359,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:22:54Z",
+   "checked": "2026-12-27T06:31:35Z",
    "title": "Blog de Carlos Fenollosa",
    "generator": null,
    "feeds": [
@@ -5317,7 +5317,7 @@
   }
  },
  "chartscss.org": {
-  "checked": "2026-11-23T07:23:01Z",
+  "checked": "2026-12-27T06:31:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5342,7 +5342,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:01Z",
+   "checked": "2026-12-27T06:31:42Z",
    "title": "Charts.css",
    "generator": "VuePress 1.9.10",
    "feeds": [],
@@ -6274,7 +6274,7 @@
   }
  },
  "chipwreck.de": {
-  "checked": "2026-11-23T07:23:03Z",
+  "checked": "2026-12-27T06:31:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6298,9 +6298,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:03Z",
+   "checked": "2026-12-27T06:31:44Z",
    "title": "chipwreck – The guide is definitive. Reality is frequently inaccurate.",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -6841,7 +6841,7 @@
   }
  },
  "chrisshort.net": {
-  "checked": "2026-11-23T07:23:10Z",
+  "checked": "2026-12-27T06:31:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6867,7 +6867,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:10Z",
+   "checked": "2026-12-27T06:31:51Z",
    "title": "Chris Short",
    "generator": "Hugo 0.161.1",
    "feeds": [
@@ -7317,7 +7317,7 @@
   }
  },
  "ci.minneapolis.mn.us": {
-  "checked": "2026-11-23T07:23:13Z",
+  "checked": "2026-12-27T06:31:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7329,14 +7329,14 @@
     "99.84.203.124"
    ],
    "aaaa": [
-    "2600:9000:20c5:2e00:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:7200:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:8e00:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:a200:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:b800:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:d000:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:e000:1a:5ad9:2dc0:93a1",
-    "2600:9000:20c5:fc00:1a:5ad9:2dc0:93a1"
+    "2600:9000:20c5:1c00:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:1e00:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:3800:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:4000:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:7e00:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:a000:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:c800:1a:5ad9:2dc0:93a1",
+    "2600:9000:20c5:d400:1a:5ad9:2dc0:93a1"
    ],
    "cname": null,
    "ns": [
@@ -7352,7 +7352,7 @@
    "error": "tls: TLS_ALERT_HANDSHAKE_FAILURE"
   },
   "home": {
-   "checked": "2026-11-23T07:23:13Z",
+   "checked": "2026-12-27T06:31:54Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7363,7 +7363,7 @@
   }
  },
  "ciaobambino.com": {
-  "checked": "2026-11-23T07:23:14Z",
+  "checked": "2026-12-27T06:31:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7386,7 +7386,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:14Z",
+   "checked": "2026-12-27T06:31:55Z",
    "title": "Ciao Bambino! | Luxury Family Travel Agency Since 2004",
    "generator": null,
    "feeds": [
@@ -7464,7 +7464,7 @@
   }
  },
  "cio.com": {
-  "checked": "2026-11-23T07:23:17Z",
+  "checked": "2026-12-27T06:31:58Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7490,7 +7490,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:17Z",
+   "checked": "2026-12-27T06:31:58Z",
    "title": "CIO.com - The voice of IT leadership",
    "generator": null,
    "feeds": [
@@ -7713,7 +7713,7 @@
   }
  },
  "citizenlab.ca": {
-  "checked": "2026-11-23T07:23:21Z",
+  "checked": "2026-12-27T06:32:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7739,9 +7739,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:21Z",
+   "checked": "2026-12-27T06:32:01Z",
    "title": "The Citizen Lab - The Citizen Lab",
-   "generator": "Site Kit by Google 1.192.0",
+   "generator": "Site Kit by Google 1.194.0",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -7897,7 +7897,7 @@
   }
  },
  "citypages.com": {
-  "checked": "2026-11-23T07:23:22Z",
+  "checked": "2026-12-27T06:32:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7924,7 +7924,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-23T07:23:22Z",
+   "checked": "2026-12-27T06:32:03Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -8184,7 +8184,7 @@
   }
  },
  "cl.cam.ac.uk": {
-  "checked": "2026-11-23T07:23:25Z",
+  "checked": "2026-12-27T06:32:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8210,7 +8210,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-23T07:23:25Z",
+   "checked": "2026-12-27T06:32:05Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9931,7 +9931,7 @@
   }
  },
  "cocomsp.com": {
-  "checked": "2026-11-23T07:23:25Z",
+  "checked": "2026-12-27T06:32:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9957,7 +9957,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:25Z",
+   "checked": "2026-12-27T06:32:06Z",
    "title": "Coco Northeast Minneapolis | Coworking, Offices & Meeting Rooms",
    "generator": "Elementor 4.3.5; settings: css_print_method-external, google_font-enabled, font_display-auto",
    "feeds": [
@@ -10058,7 +10058,7 @@
   }
  },
  "coda.io": {
-  "checked": "2026-11-23T07:23:27Z",
+  "checked": "2026-12-27T06:32:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10085,7 +10085,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:27Z",
+   "checked": "2026-12-27T06:32:08Z",
    "title": "Coda: Your all-in-one collaborative workspace.",
    "generator": null,
    "feeds": [],
@@ -10095,7 +10095,7 @@
   }
  },
  "codahale.com": {
-  "checked": "2026-11-23T07:23:30Z",
+  "checked": "2026-12-27T06:32:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10118,7 +10118,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-23T07:23:30Z",
+   "checked": "2026-12-27T06:32:11Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -10467,7 +10467,7 @@
   }
  },
  "codebetter.com": {
-  "checked": "2026-11-23T07:23:30Z",
+  "checked": "2026-12-27T06:32:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10493,7 +10493,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:30Z",
+   "checked": "2026-12-27T06:32:11Z",
    "title": "CodeBetter — micro-bounties",
    "generator": null,
    "feeds": [],
@@ -11203,7 +11203,7 @@
   }
  },
  "codingsans.com": {
-  "checked": "2026-11-23T07:23:33Z",
+  "checked": "2026-12-27T06:32:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -11225,7 +11225,7 @@
    "status": 402
   },
   "home": {
-   "checked": "2026-11-23T07:23:33Z",
+   "checked": "2026-12-27T06:32:14Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -12277,7 +12277,7 @@
   }
  },
  "collabfund.com": {
-  "checked": "2026-11-23T07:23:36Z",
+  "checked": "2026-12-27T06:32:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12304,7 +12304,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:36Z",
+   "checked": "2026-12-27T06:32:16Z",
    "title": "Collaborative Fund",
    "generator": "Jekyll v4.3.4",
    "feeds": [
@@ -12536,7 +12536,7 @@
   }
  },
  "colterreed.com": {
-  "checked": "2026-11-23T07:23:39Z",
+  "checked": "2026-12-27T06:32:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12562,7 +12562,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:39Z",
+   "checked": "2026-12-27T06:32:19Z",
    "title": "Colter Reed",
    "generator": null,
    "feeds": [
@@ -13435,7 +13435,7 @@
   }
  },
  "computer-darkroom.com": {
-  "checked": "2026-11-23T07:23:41Z",
+  "checked": "2026-12-27T06:32:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13457,7 +13457,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:41Z",
+   "checked": "2026-12-27T06:32:21Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -13536,7 +13536,7 @@
   }
  },
  "computerhistory.org": {
-  "checked": "2026-11-23T07:23:45Z",
+  "checked": "2026-12-27T06:32:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13562,7 +13562,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:45Z",
+   "checked": "2026-12-27T06:32:25Z",
    "title": "Home - CHM",
    "generator": null,
    "feeds": [],
@@ -14023,7 +14023,7 @@
   }
  },
  "consumerreports.org": {
-  "checked": "2026-11-23T07:23:47Z",
+  "checked": "2026-12-27T06:32:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -14050,7 +14050,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:47Z",
+   "checked": "2026-12-27T06:32:27Z",
    "title": "Product Reviews and Ratings, Buying Advice and Consumer Advocacy - Consumer Reports",
    "generator": null,
    "feeds": [],
@@ -16170,14 +16170,14 @@
   }
  },
  "craphound.com": {
-  "checked": "2026-11-23T07:23:50Z",
+  "checked": "2026-12-27T06:32:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
     "135.181.131.152",
-    "172.104.232.45",
+    "142.132.196.168",
     "185.196.61.178"
    ],
    "aaaa": [],
@@ -16194,7 +16194,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:50Z",
+   "checked": "2026-12-27T06:32:30Z",
    "title": "Cory Doctorow's craphound.com | Cory Doctorow's Literary Works",
    "generator": null,
    "feeds": [],
@@ -16631,7 +16631,7 @@
   }
  },
  "cringely.com": {
-  "checked": "2026-11-23T07:23:54Z",
+  "checked": "2026-12-27T06:32:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16654,9 +16654,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:54Z",
+   "checked": "2026-12-27T06:32:34Z",
    "title": "I, Cringely",
-   "generator": "All in One SEO (AIOSEO) 5.0.5.1",
+   "generator": "All in One SEO (AIOSEO) 5.0.7",
    "feeds": [
     {
      "type": "rss",
@@ -16839,7 +16839,7 @@
   }
  },
  "crookedtimber.org": {
-  "checked": "2026-11-23T07:23:57Z",
+  "checked": "2026-12-27T06:32:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16862,7 +16862,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:23:57Z",
+   "checked": "2026-12-27T06:32:37Z",
    "title": "Crooked Timber — Out of the crooked timber of humanity, no straight thing was ever made",
    "generator": null,
    "feeds": [
@@ -16943,7 +16943,7 @@
   }
  },
  "cruciallearning.com": {
-  "checked": "2026-11-23T07:24:00Z",
+  "checked": "2026-12-27T06:32:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -16965,7 +16965,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:00Z",
+   "checked": "2026-12-27T06:32:40Z",
    "title": "Crucial Learning | The Human Side of High Performance",
    "generator": "WordPress 7.0.9",
    "feeds": [
@@ -17063,7 +17063,7 @@
   }
  },
  "crummy.com": {
-  "checked": "2026-11-23T07:24:03Z",
+  "checked": "2026-12-27T06:32:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17088,7 +17088,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:03Z",
+   "checked": "2026-12-27T06:32:43Z",
    "title": "Swear not by the wiki, the fickle wiki, the inconstant wiki",
    "generator": "Markov Approximation 1.4 (module: leonardr)",
    "feeds": [
@@ -17246,7 +17246,7 @@
   }
  },
  "cryptodrftng.substack.com": {
-  "checked": "2026-11-23T07:24:07Z",
+  "checked": "2026-12-27T06:32:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17269,7 +17269,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:07Z",
+   "checked": "2026-12-27T06:32:47Z",
    "title": "Drftng with Ukraine | Alona / cryptodrftng | Substack",
    "generator": null,
    "feeds": [
@@ -17395,7 +17395,7 @@
   }
  },
  "cryptohayes.medium.com": {
-  "checked": "2026-11-23T07:24:09Z",
+  "checked": "2026-12-27T06:32:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17418,7 +17418,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:09Z",
+   "checked": "2026-12-27T06:32:49Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -17703,7 +17703,7 @@
   }
  },
  "cse.umn.edu": {
-  "checked": "2026-11-23T07:24:13Z",
+  "checked": "2026-12-27T06:32:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -17730,7 +17730,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:13Z",
+   "checked": "2026-12-27T06:32:55Z",
    "title": "College of Science & Engineering",
    "generator": "Drupal 11 (https://www.drupal.org)",
    "feeds": [],
@@ -18263,7 +18263,7 @@
   }
  },
  "cunningleah.com": {
-  "checked": "2026-11-23T07:24:16Z",
+  "checked": "2026-12-27T06:32:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -18286,7 +18286,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-23T07:24:16Z",
+   "checked": "2026-12-27T06:32:57Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -18365,7 +18365,7 @@
   }
  },
  "curbed.com": {
-  "checked": "2026-11-23T07:24:16Z",
+  "checked": "2026-12-27T06:32:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -18392,7 +18392,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:16Z",
+   "checked": "2026-12-27T06:32:57Z",
    "title": "Curbed | A site for city people",
    "generator": null,
    "feeds": [],
@@ -18595,7 +18595,7 @@
   }
  },
  "curtclifton.net": {
-  "checked": "2026-11-23T07:24:20Z",
+  "checked": "2026-12-27T06:33:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -18621,7 +18621,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:20Z",
+   "checked": "2026-12-27T06:33:01Z",
    "title": "curtclifton.net",
    "generator": null,
    "feeds": [

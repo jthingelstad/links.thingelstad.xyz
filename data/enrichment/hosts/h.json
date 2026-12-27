@@ -448,7 +448,7 @@
   }
  },
  "hackingdistributed.com": {
-  "checked": "2026-11-23T07:30:21Z",
+  "checked": "2026-12-27T06:39:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -471,7 +471,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-23T07:30:21Z",
+   "checked": "2026-12-27T06:39:21Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1187,7 +1187,7 @@
   }
  },
  "hardmac.com": {
-  "checked": "2026-11-24T06:30:13Z",
+  "checked": "2026-12-27T06:39:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1210,7 +1210,7 @@
    "error": "connection reset"
   },
   "home": {
-   "checked": "2026-11-24T06:30:13Z",
+   "checked": "2026-12-27T06:39:52Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2772,7 +2772,7 @@
   }
  },
  "help.ubuntu.com": {
-  "checked": "2026-11-24T06:30:16Z",
+  "checked": "2026-12-27T06:39:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2799,7 +2799,7 @@
    "status": 503
   },
   "home": {
-   "checked": "2026-11-24T06:30:16Z",
+   "checked": "2026-12-27T06:39:54Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2841,7 +2841,7 @@
   }
  },
  "henrikkarlsson.xyz": {
-  "checked": "2026-11-24T06:30:40Z",
+  "checked": "2026-12-27T06:40:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2867,7 +2867,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:30:40Z",
+   "checked": "2026-12-27T06:40:19Z",
    "title": "Escaping Flatland | Henrik Karlsson | Substack",
    "generator": null,
    "feeds": [
@@ -3147,7 +3147,7 @@
   }
  },
  "hexmode.com": {
-  "checked": "2026-11-24T06:30:41Z",
+  "checked": "2026-12-27T06:40:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3171,7 +3171,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:30:41Z",
+   "checked": "2026-12-27T06:40:20Z",
    "title": "Hexmode's Weblog – MediaWiki stuff",
    "generator": null,
    "feeds": [
@@ -3231,7 +3231,7 @@
   }
  },
  "heydingus.net": {
-  "checked": "2026-11-24T06:30:44Z",
+  "checked": "2026-12-27T06:40:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3253,7 +3253,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:30:44Z",
+   "checked": "2026-12-27T06:40:23Z",
    "title": "HeyDingus",
    "generator": null,
    "feeds": [
@@ -3268,6 +3268,9 @@
     "https://mas.to/@HeyDingus",
     "https://micro.blog/jarrod",
     "https://jarrod.micro.blog",
+    "https://jb.heydingus.net",
+    "https://heyjb.me",
+    "https://tipjb.me",
     "http://jarrodblundy.com"
    ],
    "webmention": "https://tinylytics.app/webmention/DNKsLK-BvbqJGQ-KSsL3"
@@ -3746,7 +3749,7 @@
   }
  },
  "hillelwayne.com": {
-  "checked": "2026-11-24T06:30:46Z",
+  "checked": "2026-12-27T06:40:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3758,14 +3761,14 @@
     "99.84.203.84"
    ],
    "aaaa": [
-    "2600:9000:20c5:3c00:11:cd0:93c0:93a1",
-    "2600:9000:20c5:4800:11:cd0:93c0:93a1",
-    "2600:9000:20c5:5800:11:cd0:93c0:93a1",
-    "2600:9000:20c5:7600:11:cd0:93c0:93a1",
-    "2600:9000:20c5:a400:11:cd0:93c0:93a1",
-    "2600:9000:20c5:bc00:11:cd0:93c0:93a1",
-    "2600:9000:20c5:c800:11:cd0:93c0:93a1",
-    "2600:9000:20c5:ec00:11:cd0:93c0:93a1"
+    "2600:9000:20c5:0:11:cd0:93c0:93a1",
+    "2600:9000:20c5:4000:11:cd0:93c0:93a1",
+    "2600:9000:20c5:4c00:11:cd0:93c0:93a1",
+    "2600:9000:20c5:7e00:11:cd0:93c0:93a1",
+    "2600:9000:20c5:d200:11:cd0:93c0:93a1",
+    "2600:9000:20c5:e000:11:cd0:93c0:93a1",
+    "2600:9000:20c5:f600:11:cd0:93c0:93a1",
+    "2600:9000:20c5:fc00:11:cd0:93c0:93a1"
    ],
    "cname": null,
    "ns": [
@@ -3782,7 +3785,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:30:46Z",
+   "checked": "2026-12-27T06:40:25Z",
    "title": "Hillel Wayne",
    "generator": "Hugo 0.37.1",
    "feeds": [
@@ -4852,7 +4855,7 @@
   }
  },
  "homepage.mac.com": {
-  "checked": "2026-11-24T06:30:49Z",
+  "checked": "2026-12-27T06:40:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4872,7 +4875,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T06:30:49Z",
+   "checked": "2026-12-27T06:40:28Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5252,14 +5255,14 @@
   }
  },
  "hostingfu.com": {
-  "checked": "2026-11-24T06:31:20Z",
+  "checked": "2026-12-27T06:40:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "13.248.169.48",
-    "76.223.54.146"
+    "99.83.224.181",
+    "166.117.53.61"
    ],
    "aaaa": [],
    "cname": null,
@@ -5275,7 +5278,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:31:20Z",
+   "checked": "2026-12-27T06:40:59Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5538,7 +5541,7 @@
   }
  },
  "howsoftwareisbuilt.com": {
-  "checked": "2026-11-24T06:31:22Z",
+  "checked": "2026-12-27T06:41:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5561,7 +5564,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T06:31:22Z",
+   "checked": "2026-12-27T06:41:01Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -6546,7 +6549,7 @@
   }
  },
  "huffpost.com": {
-  "checked": "2026-11-24T06:31:39Z",
+  "checked": "2026-12-27T06:41:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6573,7 +6576,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:31:39Z",
+   "checked": "2026-12-27T06:41:18Z",
    "title": "HuffPost - Breaking News, Politics, Entertainment & Opinion",
    "generator": null,
    "feeds": [],
@@ -6635,7 +6638,7 @@
   }
  },
  "hughrundle.net": {
-  "checked": "2026-11-24T06:31:41Z",
+  "checked": "2026-12-27T06:41:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6658,7 +6661,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:31:41Z",
+   "checked": "2026-12-27T06:41:20Z",
    "title": "Information Flaneur",
    "generator": "Zola",
    "feeds": [
@@ -7111,37 +7114,37 @@
   }
  },
  "humidityandhope.com": {
-  "checked": "2026-11-24T06:31:46Z",
+  "checked": "2026-12-27T06:41:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "185.53.179.109"
+    "162.4.84.255"
    ],
    "aaaa": [],
    "cname": null,
    "ns": [
-    "ns1.muumuu-domain.com",
-    "ns2.muumuu-domain.com"
+    "ns1.parklogic.com",
+    "ns2.parklogic.com"
    ],
-   "mx": false
+   "mx": true
   },
   "https": {
    "reachable": false,
    "redirects_http": false,
    "status": null,
-   "error": "tls: Hostname mismatch, certificate is not valid for 'humidityandhope.com'"
+   "error": "tls: unable to get local issuer certificate"
   },
   "home": {
-   "checked": "2026-11-24T06:31:46Z",
+   "checked": "2026-12-27T06:41:24Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "tls: Hostname mismatch, certificate is not valid for 'humidityandhope.com'"
+   "error": "tls: unable to get local issuer certificate"
   }
  },
  "hungryflix.com": {

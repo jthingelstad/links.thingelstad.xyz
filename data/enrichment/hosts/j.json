@@ -1666,7 +1666,7 @@
   }
  },
  "jaxenter.com": {
-  "checked": "2026-11-24T06:39:16Z",
+  "checked": "2026-12-27T06:48:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1692,7 +1692,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:39:16Z",
+   "checked": "2026-12-27T06:48:10Z",
    "title": "blog - devmio - Software Know-How",
    "generator": "WordPress 7.1.5",
    "feeds": [
@@ -1908,7 +1908,7 @@
   }
  },
  "jeffgeerling.com": {
-  "checked": "2026-11-24T06:39:19Z",
+  "checked": "2026-12-27T06:48:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1934,7 +1934,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:39:19Z",
+   "checked": "2026-12-27T06:48:13Z",
    "title": "Jeff Geerling | Home",
    "generator": null,
    "feeds": [
@@ -2330,7 +2330,7 @@
   }
  },
  "jeremy.zawodny.com": {
-  "checked": "2026-11-24T06:39:21Z",
+  "checked": "2026-12-27T06:48:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2349,7 +2349,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:39:21Z",
+   "checked": "2026-12-27T06:48:15Z",
    "title": "Jeremy D. Zawodny - Home Page",
    "generator": null,
    "feeds": [],
@@ -2809,7 +2809,7 @@
   }
  },
  "jezebel.com": {
-  "checked": "2026-11-24T06:39:22Z",
+  "checked": "2026-12-27T06:48:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2835,7 +2835,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:39:22Z",
+   "checked": "2026-12-27T06:48:16Z",
    "title": "Home",
    "generator": null,
    "feeds": [
@@ -3027,7 +3027,7 @@
   }
  },
  "jimbernard.net": {
-  "checked": "2026-11-24T06:39:24Z",
+  "checked": "2026-12-27T06:48:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3049,7 +3049,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:39:24Z",
+   "checked": "2026-12-27T06:48:18Z",
    "title": "Jim Bernard",
    "generator": "Hugo 0.91.2",
    "feeds": [
@@ -5860,7 +5860,7 @@
   }
  },
  "journals.plos.org": {
-  "checked": "2026-11-24T06:39:26Z",
+  "checked": "2026-12-27T06:48:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5876,16 +5876,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-24T06:39:26Z",
-   "title": "Our journal portfolio - PLOS",
-   "generator": "WordPress 7.1.5",
+   "checked": "2026-12-27T06:48:20Z",
+   "title": null,
+   "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   }
  },
  "journals.sagepub.com": {
@@ -7388,7 +7389,7 @@
   }
  },
  "julian.com": {
-  "checked": "2026-11-24T06:39:30Z",
+  "checked": "2026-12-27T06:48:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7414,7 +7415,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:39:30Z",
+   "checked": "2026-12-27T06:48:24Z",
    "title": "Julian Shapiro",
    "generator": null,
    "feeds": [],
@@ -7424,7 +7425,7 @@
   }
  },
  "julian.digital": {
-  "checked": "2026-11-24T06:39:33Z",
+  "checked": "2026-12-27T06:48:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7446,7 +7447,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:39:33Z",
+   "checked": "2026-12-27T06:48:27Z",
    "title": "julian.digital",
    "generator": "WordPress 6.7.12",
    "feeds": [],
@@ -8022,7 +8023,7 @@
   }
  },
  "justgetflux.com": {
-  "checked": "2026-11-24T06:39:38Z",
+  "checked": "2026-12-27T06:48:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8046,7 +8047,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:39:38Z",
+   "checked": "2026-12-27T06:48:32Z",
    "title": "f.lux: software to make your life better",
    "generator": null,
    "feeds": [],
@@ -8056,7 +8057,7 @@
   }
  },
  "justice.gov": {
-  "checked": "2026-11-24T06:39:41Z",
+  "checked": "2026-12-27T06:48:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8086,7 +8087,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:39:41Z",
+   "checked": "2026-12-27T06:48:35Z",
    "title": "Department of Justice | Homepage | United States Department of Justice",
    "generator": "Drupal 11 (https://www.drupal.org)",
    "feeds": [],
@@ -8677,7 +8678,7 @@
   }
  },
  "jwz.org": {
-  "checked": "2026-11-24T06:39:42Z",
+  "checked": "2026-12-27T06:48:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8699,7 +8700,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:39:42Z",
+   "checked": "2026-12-27T06:48:36Z",
    "title": "jwz.org",
    "generator": null,
    "feeds": [],

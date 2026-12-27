@@ -71,7 +71,7 @@
   }
  },
  "gabrielweinberg.com": {
-  "checked": "2026-11-23T07:28:28Z",
+  "checked": "2026-12-27T06:37:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -89,7 +89,7 @@
     "dns1.registrar-servers.com",
     "dns2.registrar-servers.com"
    ],
-   "mx": false
+   "mx": true
   },
   "https": {
    "reachable": true,
@@ -97,7 +97,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:28:28Z",
+   "checked": "2026-12-27T06:37:00Z",
    "title": "Gabriel Weinberg | yegg | Substack",
    "generator": null,
    "feeds": [
@@ -402,7 +402,7 @@
   }
  },
  "gapingvoid.com": {
-  "checked": "2026-11-23T07:28:30Z",
+  "checked": "2026-12-27T06:37:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -425,8 +425,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:28:30Z",
-   "title": "Gapingvoid — Culture Design Group",
+   "checked": "2026-12-27T06:37:03Z",
+   "title": "Gapingvoid — Culture Design for Leaders",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -695,7 +695,7 @@
   }
  },
  "gartner.com": {
-  "checked": "2026-11-23T07:28:33Z",
+  "checked": "2026-12-27T06:37:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -724,7 +724,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:28:33Z",
+   "checked": "2026-12-27T06:37:05Z",
    "title": "Gartner | Delivering Actionable, Objective Insight to Executives and Their Teams",
    "generator": null,
    "feeds": [],
@@ -1462,7 +1462,7 @@
   }
  },
  "geekwire.com": {
-  "checked": "2026-11-23T07:28:37Z",
+  "checked": "2026-12-27T06:37:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1488,7 +1488,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:28:37Z",
+   "checked": "2026-12-27T06:37:10Z",
    "title": "GeekWire – Breaking News in Technology & Business",
    "generator": "Site Kit by Google 1.191.0",
    "feeds": [
@@ -1745,7 +1745,7 @@
   }
  },
  "geni.com": {
-  "checked": "2026-11-23T07:28:38Z",
+  "checked": "2026-12-27T06:37:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1770,7 +1770,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:28:38Z",
+   "checked": "2026-12-27T06:37:11Z",
    "title": "Join the World Family Tree - Geni.com",
    "generator": null,
    "feeds": [],
@@ -2614,16 +2614,16 @@
   }
  },
  "getchef.com": {
-  "checked": "2026-11-23T07:28:41Z",
+  "checked": "2026-12-27T06:37:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "99.86.77.32",
-    "99.86.77.34",
-    "99.86.77.41",
-    "99.86.77.76"
+    "52.84.127.35",
+    "52.84.127.88",
+    "52.84.127.108",
+    "52.84.127.116"
    ],
    "aaaa": [],
    "cname": null,
@@ -2636,18 +2636,20 @@
    "mx": true
   },
   "https": {
-   "reachable": true,
+   "reachable": false,
    "redirects_http": true,
-   "status": 200
+   "status": null,
+   "error": "tls: certificate has expired"
   },
   "home": {
-   "checked": "2026-11-23T07:28:41Z",
-   "title": "DevOps Automation & Infrastructure Management Software | Chef",
+   "checked": "2026-12-27T06:37:14Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "tls: certificate has expired"
   }
  },
  "getcloak.com": {
@@ -3210,7 +3212,7 @@
   }
  },
  "getoutline.org": {
-  "checked": "2026-11-23T07:28:45Z",
+  "checked": "2026-12-27T06:37:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3236,7 +3238,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:28:45Z",
+   "checked": "2026-12-27T06:37:16Z",
    "title": "Outline",
    "generator": "Docusaurus v3.9.2",
    "feeds": [],
@@ -3323,14 +3325,14 @@
   }
  },
  "getsatisfaction.com": {
-  "checked": "2026-11-23T07:28:47Z",
+  "checked": "2026-12-27T06:37:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "52.42.158.252",
-    "54.149.108.107"
+    "35.155.115.192",
+    "44.252.226.11"
    ],
    "aaaa": [],
    "cname": null,
@@ -3348,7 +3350,7 @@
    "status": 503
   },
   "home": {
-   "checked": "2026-11-23T07:28:47Z",
+   "checked": "2026-12-27T06:37:19Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3582,7 +3584,7 @@
   }
  },
  "getstream.io": {
-  "checked": "2026-11-23T07:29:11Z",
+  "checked": "2026-12-27T06:37:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3609,7 +3611,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:29:11Z",
+   "checked": "2026-12-27T06:37:43Z",
    "title": "Stream: Chat, Video, Feeds & Moderation APIs and SDKs",
    "generator": null,
    "feeds": [],
@@ -3753,7 +3755,7 @@
   }
  },
  "getworksimple.com": {
-  "checked": "2026-11-23T07:29:13Z",
+  "checked": "2026-12-27T06:37:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3779,7 +3781,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:29:13Z",
+   "checked": "2026-12-27T06:37:45Z",
    "title": "Technology Wallpaper",
    "generator": null,
    "feeds": [],
@@ -3964,7 +3966,7 @@
   }
  },
  "ghostery.com": {
-  "checked": "2026-11-23T07:29:14Z",
+  "checked": "2026-12-27T06:37:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3991,7 +3993,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:29:14Z",
+   "checked": "2026-12-27T06:37:46Z",
    "title": "Ghostery Ad Blocker | Best Free Ad Blocker & Privacy Tool | Ghostery",
    "generator": null,
    "feeds": [],
@@ -5553,7 +5555,7 @@
   }
  },
  "glyph.twistedmatrix.com": {
-  "checked": "2026-11-23T07:29:18Z",
+  "checked": "2026-12-27T06:37:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5572,7 +5574,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:29:18Z",
+   "checked": "2026-12-27T06:37:49Z",
    "title": "Deciphering Glyph :: index",
    "generator": null,
    "feeds": [
@@ -5727,7 +5729,7 @@
   }
  },
  "gnosis.io": {
-  "checked": "2026-11-23T07:29:22Z",
+  "checked": "2026-12-27T06:37:53Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5752,9 +5754,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:29:22Z",
-   "title": "Gnosis — Re-engineering finance for human agency and access",
-   "generator": "Framer ea0ac43",
+   "checked": "2026-12-27T06:37:53Z",
+   "title": "Gnosis | Re-engineering finance for human agency and access",
+   "generator": "Framer 39f23f1",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -6987,16 +6989,16 @@
   }
  },
  "googlecloudplatform.blogspot.com": {
-  "checked": "2026-11-23T07:29:25Z",
+  "checked": "2026-12-27T06:37:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.34.225"
+    "142.251.41.65"
    ],
    "aaaa": [
-    "2607:f8b0:4009:81e::2001"
+    "2607:f8b0:4009:80f::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -7008,7 +7010,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:29:25Z",
+   "checked": "2026-12-27T06:37:56Z",
    "title": "Google Cloud | Google Cloud Blog",
    "generator": null,
    "feeds": [],
@@ -7102,16 +7104,16 @@
   }
  },
  "googlemapsapi.blogspot.com": {
-  "checked": "2026-11-23T07:29:28Z",
+  "checked": "2026-12-27T06:37:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.34.225"
+    "142.250.217.97"
    ],
    "aaaa": [
-    "2607:f8b0:4009:810::2001"
+    "2607:f8b0:4009:80f::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -7123,7 +7125,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:29:28Z",
+   "checked": "2026-12-27T06:37:59Z",
    "title": "Official Google Maps API Blog",
    "generator": null,
    "feeds": [],
@@ -8135,7 +8137,7 @@
   }
  },
  "grantland.com": {
-  "checked": "2026-11-23T07:29:30Z",
+  "checked": "2026-12-27T06:38:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8158,9 +8160,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:29:30Z",
+   "checked": "2026-12-27T06:38:00Z",
    "title": "» Sports and Pop Culture from our rotating cast of writers – Grantland",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -8307,7 +8309,7 @@
   }
  },
  "graphics.reuters.com": {
-  "checked": "2026-11-23T07:29:33Z",
+  "checked": "2026-12-27T06:38:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8319,14 +8321,14 @@
     "65.8.27.106"
    ],
    "aaaa": [
-    "2600:9000:21d4:4400:1e:1da0:4480:93a1",
-    "2600:9000:21d4:6400:1e:1da0:4480:93a1",
-    "2600:9000:21d4:7000:1e:1da0:4480:93a1",
-    "2600:9000:21d4:7200:1e:1da0:4480:93a1",
-    "2600:9000:21d4:7800:1e:1da0:4480:93a1",
-    "2600:9000:21d4:c000:1e:1da0:4480:93a1",
-    "2600:9000:21d4:d200:1e:1da0:4480:93a1",
-    "2600:9000:21d4:f400:1e:1da0:4480:93a1"
+    "2600:9000:2123:e00:1e:1da0:4480:93a1",
+    "2600:9000:2123:6200:1e:1da0:4480:93a1",
+    "2600:9000:2123:7c00:1e:1da0:4480:93a1",
+    "2600:9000:2123:8200:1e:1da0:4480:93a1",
+    "2600:9000:2123:9000:1e:1da0:4480:93a1",
+    "2600:9000:2123:9200:1e:1da0:4480:93a1",
+    "2600:9000:2123:b200:1e:1da0:4480:93a1",
+    "2600:9000:2123:c200:1e:1da0:4480:93a1"
    ],
    "cname": "financial-graphics.prod.global.a201836.reutersmedia.net",
    "ns": [],
@@ -8338,7 +8340,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:29:33Z",
+   "checked": "2026-12-27T06:38:03Z",
    "title": "Reuters News | Latest Headlines & Stories | Reuters",
    "generator": null,
    "feeds": [],
@@ -9415,7 +9417,7 @@
   }
  },
  "groups.drupal.org": {
-  "checked": "2026-11-23T07:29:35Z",
+  "checked": "2026-12-27T06:38:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9437,7 +9439,7 @@
    "status": 503
   },
   "home": {
-   "checked": "2026-11-23T07:29:35Z",
+   "checked": "2026-12-27T06:38:05Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9448,18 +9450,16 @@
   }
  },
  "groups.google.com": {
-  "checked": "2026-11-23T07:29:58Z",
+  "checked": "2026-12-27T06:38:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "74.125.69.100",
-    "74.125.69.101",
-    "74.125.69.102",
-    "74.125.69.113",
-    "74.125.69.138",
-    "74.125.69.139"
+    "216.239.32.177",
+    "216.239.34.177",
+    "216.239.36.177",
+    "216.239.38.177"
    ],
    "aaaa": [
     "2001:4860:4802:32::177",
@@ -9477,7 +9477,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:29:58Z",
+   "checked": "2026-12-27T06:38:28Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9899,7 +9899,7 @@
   }
  },
  "gtdforcios.com": {
-  "checked": "2026-11-23T07:30:02Z",
+  "checked": "2026-12-27T06:38:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9924,7 +9924,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'gtdforcios.com'"
   },
   "home": {
-   "checked": "2026-11-23T07:30:02Z",
+   "checked": "2026-12-27T06:38:32Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -10099,7 +10099,7 @@
   }
  },
  "guernicamag.com": {
-  "checked": "2026-11-23T07:30:04Z",
+  "checked": "2026-12-27T06:38:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10123,9 +10123,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:30:04Z",
+   "checked": "2026-12-27T06:38:34Z",
    "title": "Guernica – A Magazine of Global Arts & Politics",
-   "generator": "Site Kit by Google 1.192.0",
+   "generator": "Site Kit by Google 1.194.0",
    "feeds": [
     {
      "type": "rss",
@@ -10259,7 +10259,7 @@
   }
  },
  "gun.io": {
-  "checked": "2026-11-23T07:30:06Z",
+  "checked": "2026-12-27T06:38:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10287,7 +10287,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:30:06Z",
+   "checked": "2026-12-27T06:38:36Z",
    "title": "The Technical Standard for High Stakes Engineering | Gun.io",
    "generator": null,
    "feeds": [],
@@ -10297,7 +10297,7 @@
   }
  },
  "gurwinder.blog": {
-  "checked": "2026-11-23T07:30:09Z",
+  "checked": "2026-12-27T06:38:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10320,7 +10320,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:30:09Z",
+   "checked": "2026-12-27T06:38:39Z",
    "title": "The Prism | Gurwinder | Substack",
    "generator": null,
    "feeds": [
@@ -10371,7 +10371,7 @@
   }
  },
  "guypo.com": {
-  "checked": "2026-11-23T07:30:13Z",
+  "checked": "2026-12-27T06:38:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10400,7 +10400,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'guypo.com'"
   },
   "home": {
-   "checked": "2026-11-23T07:30:13Z",
+   "checked": "2026-12-27T06:38:43Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -10449,7 +10449,7 @@
   }
  },
  "gwern.net": {
-  "checked": "2026-11-23T07:30:16Z",
+  "checked": "2026-12-27T06:39:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10477,7 +10477,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:30:16Z",
+   "checked": "2026-12-27T06:39:16Z",
    "title": "Essays · Gwern.net",
    "generator": "Hakyll",
    "feeds": [
@@ -10490,14 +10490,13 @@
    "hcard": false,
    "rel_me": [
     "https://gwern.net/index",
-    "https://www.patreon.com/cw/gwern",
     "https://gwern.substack.com/"
    ],
    "webmention": null
   }
  },
  "gybe.ca": {
-  "checked": "2026-11-23T07:30:20Z",
+  "checked": "2026-12-27T06:39:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10521,7 +10520,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:30:20Z",
+   "checked": "2026-12-27T06:39:19Z",
    "title": "cat /dev/brain – Random musings by Michael Hart",
    "generator": "WordPress 7.1.3",
    "feeds": [

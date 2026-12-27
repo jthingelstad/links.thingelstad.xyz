@@ -317,7 +317,7 @@
   }
  },
  "daedtech.com": {
-  "checked": "2026-11-23T07:24:22Z",
+  "checked": "2026-12-27T06:33:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -340,7 +340,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:22Z",
+   "checked": "2026-12-27T06:33:03Z",
    "title": "Stories about Software",
    "generator": null,
    "feeds": [
@@ -504,7 +504,7 @@
   }
  },
  "dailydad.com": {
-  "checked": "2026-11-23T07:24:24Z",
+  "checked": "2026-12-27T06:33:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -526,9 +526,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:24Z",
+   "checked": "2026-12-27T06:33:05Z",
    "title": "Home - The Daily Dad",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -1255,7 +1255,7 @@
   }
  },
  "dancohen.org": {
-  "checked": "2026-11-23T07:24:27Z",
+  "checked": "2026-12-27T06:33:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1277,9 +1277,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:27Z",
+   "checked": "2026-12-27T06:33:08Z",
    "title": "Dan Cohen – Vice Provost, Dean, and Professor at Northeastern University",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -1475,7 +1475,7 @@
   }
  },
  "daniel.haxx.se": {
-  "checked": "2026-11-23T07:24:31Z",
+  "checked": "2026-12-27T06:33:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1502,7 +1502,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:31Z",
+   "checked": "2026-12-27T06:33:12Z",
    "title": "Daniel Stenberg",
    "generator": null,
    "feeds": [],
@@ -1572,18 +1572,18 @@
   }
  },
  "danielbachhuber.com": {
-  "checked": "2026-11-23T07:24:33Z",
+  "checked": "2026-12-27T06:33:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.0.239",
-    "172.67.128.120"
+    "104.21.16.1",
+    "104.21.32.1"
    ],
    "aaaa": [
-    "2606:4700:3031::6815:ef",
-    "2606:4700:3033::ac43:8078"
+    "2606:4700:3030::6815:1001",
+    "2606:4700:3030::6815:2001"
    ],
    "cname": null,
    "ns": [
@@ -1598,7 +1598,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:33Z",
+   "checked": "2026-12-27T06:33:15Z",
    "title": "Daniel Bachhuber",
    "generator": "Hugo 0.147.7",
    "feeds": [
@@ -2184,7 +2184,7 @@
   }
  },
  "danwang.co": {
-  "checked": "2026-11-23T07:24:36Z",
+  "checked": "2026-12-27T06:33:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2206,9 +2206,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:36Z",
+   "checked": "2026-12-27T06:33:18Z",
    "title": "Dan Wang | The secure transport of light",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -2370,7 +2370,7 @@
   }
  },
  "darioamodei.com": {
-  "checked": "2026-11-23T07:24:40Z",
+  "checked": "2026-12-27T06:33:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2394,7 +2394,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:40Z",
+   "checked": "2026-12-27T06:33:21Z",
    "title": "Dario Amodei",
    "generator": null,
    "feeds": [],
@@ -3427,7 +3427,7 @@
   }
  },
  "dataversity.net": {
-  "checked": "2026-11-23T07:24:42Z",
+  "checked": "2026-12-27T06:33:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3452,9 +3452,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:42Z",
+   "checked": "2026-12-27T06:33:24Z",
    "title": "Data Management Training & Certification | DATAVERSITY",
-   "generator": "WP Rocket 3.23.2.2",
+   "generator": "WP Rocket 3.24.4",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -3830,24 +3830,23 @@
   }
  },
  "david-smith.org": {
-  "checked": "2026-11-23T07:24:43Z",
+  "checked": "2026-12-27T06:33:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "50.116.17.43"
+    "104.21.53.102",
+    "172.67.211.254"
    ],
    "aaaa": [
-    "2600:3c00::f03c:91ff:feae:b264"
+    "2606:4700:3033::6815:3566",
+    "2606:4700:3036::ac43:d3fe"
    ],
    "cname": null,
    "ns": [
-    "ns1.linode.com",
-    "ns2.linode.com",
-    "ns3.linode.com",
-    "ns4.linode.com",
-    "ns5.linode.com"
+    "blakely.ns.cloudflare.com",
+    "sri.ns.cloudflare.com"
    ],
    "mx": true
   },
@@ -3857,7 +3856,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:43Z",
+   "checked": "2026-12-27T06:33:25Z",
    "title": "David Smith, Independent iOS Developer",
    "generator": null,
    "feeds": [
@@ -3875,7 +3874,7 @@
   }
  },
  "david.heinemeierhansson.com": {
-  "checked": "2026-11-23T07:24:45Z",
+  "checked": "2026-12-27T06:33:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3894,7 +3893,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-23T07:24:45Z",
+   "checked": "2026-12-27T06:33:27Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4147,7 +4146,7 @@
   }
  },
  "davoh.org": {
-  "checked": "2026-11-23T07:24:45Z",
+  "checked": "2026-12-27T06:33:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4171,7 +4170,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:45Z",
+   "checked": "2026-12-27T06:33:27Z",
    "title": "David O'Hara",
    "generator": "Hugo 0.91.2",
    "feeds": [
@@ -4651,7 +4650,7 @@
   }
  },
  "dbreunig.com": {
-  "checked": "2026-11-23T07:24:49Z",
+  "checked": "2026-12-27T06:33:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4673,7 +4672,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:49Z",
+   "checked": "2026-12-27T06:33:31Z",
    "title": "Drew Breunig: Writing on AI, Data, Geo, and Culture",
    "generator": "Jekyll v4.3.4",
    "feeds": [
@@ -4724,7 +4723,7 @@
   }
  },
  "dcgross.com": {
-  "checked": "2026-11-23T07:24:52Z",
+  "checked": "2026-12-27T06:33:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4750,7 +4749,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:52Z",
+   "checked": "2026-12-27T06:33:33Z",
    "title": "Daniel Gross",
    "generator": "Jekyll v3.9.3",
    "feeds": [
@@ -4803,7 +4802,7 @@
   }
  },
  "dd-wrt.com": {
-  "checked": "2026-11-23T07:24:55Z",
+  "checked": "2026-12-27T06:33:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4827,7 +4826,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:24:55Z",
+   "checked": "2026-12-27T06:33:36Z",
    "title": "DD-WRT",
    "generator": "WordPress 6.4.15",
    "feeds": [],
@@ -4942,7 +4941,7 @@
   }
  },
  "dealbook.nytimes.com": {
-  "checked": "2026-11-23T07:24:58Z",
+  "checked": "2026-12-27T06:33:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4961,22 +4960,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-23T07:24:58Z",
-   "title": "DealBook - The New York Times",
+   "checked": "2026-12-27T06:33:40Z",
+   "title": null,
    "generator": null,
-   "feeds": [
-    {
-     "type": "rss",
-     "url": "https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/section/business/dealbook/rss.xml",
-     "title": "RSS"
-    }
-   ],
+   "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403 (DataDome)"
   }
  },
  "dean.edwards.name": {
@@ -5091,7 +5085,7 @@
   }
  },
  "debianhelp.co.uk": {
-  "checked": "2026-11-23T07:25:00Z",
+  "checked": "2026-12-27T06:33:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5117,7 +5111,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:00Z",
+   "checked": "2026-12-27T06:33:41Z",
    "title": "DebianHelp Update – Favicon Generator",
    "generator": null,
    "feeds": [
@@ -5601,7 +5595,7 @@
   }
  },
  "defiantbicycles.com": {
-  "checked": "2026-11-23T07:25:05Z",
+  "checked": "2026-12-27T06:33:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5623,7 +5617,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:05Z",
+   "checked": "2026-12-27T06:33:46Z",
    "title": "Home - Defiant",
    "generator": "WordPress 7.1.5",
    "feeds": [
@@ -5769,7 +5763,7 @@
   }
  },
  "dejal.com": {
-  "checked": "2026-11-23T07:25:13Z",
+  "checked": "2026-12-27T06:34:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5791,7 +5785,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:13Z",
+   "checked": "2026-12-27T06:34:02Z",
    "title": "Dejal",
    "generator": null,
    "feeds": [
@@ -6125,7 +6119,7 @@
   }
  },
  "den.dev": {
-  "checked": "2026-11-23T07:25:17Z",
+  "checked": "2026-12-27T06:34:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6151,8 +6145,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:17Z",
-   "title": "Den Delimarsky - Tinkerer, Nerd, Pixel Geek",
+   "checked": "2026-12-27T06:34:05Z",
+   "title": "Den - Tinkerer, Nerd, Pixel Geek",
    "generator": "Hugo 0.163.3",
    "feeds": [
     {
@@ -6175,8 +6169,7 @@
     "https://bsky.app/profile/den.dev",
     "https://mastodon.social/@localden",
     "https://den.dev/",
-    "https://www.youtube.com/channel/UCNHIUc6KE64sUe5G0eP70aQ?sub_confirmation=1",
-    "https://den.dev/index.xml"
+    "https://www.youtube.com/channel/UCNHIUc6KE64sUe5G0eP70aQ?sub_confirmation=1"
    ],
    "webmention": "https://webmention.io/den.dev/webmention"
   }
@@ -6307,7 +6300,7 @@
   }
  },
  "derekthompson.org": {
-  "checked": "2026-11-23T07:25:19Z",
+  "checked": "2026-12-27T06:34:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6317,7 +6310,10 @@
    ],
    "aaaa": [],
    "cname": null,
-   "ns": [],
+   "ns": [
+    "ns45.worldnic.com",
+    "ns46.worldnic.com"
+   ],
    "mx": false
   },
   "https": {
@@ -6326,7 +6322,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:19Z",
+   "checked": "2026-12-27T06:34:08Z",
    "title": "Derek Thompson | Substack",
    "generator": null,
    "feeds": [
@@ -7203,7 +7199,7 @@
   }
  },
  "developer.ibm.com": {
-  "checked": "2026-11-23T07:25:22Z",
+  "checked": "2026-12-27T06:34:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7222,7 +7218,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:22Z",
+   "checked": "2026-12-27T06:34:11Z",
    "title": "IBM Developer",
    "generator": null,
    "feeds": [],
@@ -8498,14 +8494,14 @@
   }
  },
  "digg.com": {
-  "checked": "2026-11-23T07:25:24Z",
+  "checked": "2026-12-27T06:34:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "216.150.1.129",
-    "216.150.16.129"
+    "216.150.1.193",
+    "216.150.16.193"
    ],
    "aaaa": [],
    "cname": null,
@@ -8521,7 +8517,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:24Z",
+   "checked": "2026-12-27T06:34:13Z",
    "title": "Digg - News, before it trends",
    "generator": null,
    "feeds": [],
@@ -8576,7 +8572,7 @@
   }
  },
  "digiday.com": {
-  "checked": "2026-11-23T07:25:31Z",
+  "checked": "2026-12-27T06:34:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8600,7 +8596,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:31Z",
+   "checked": "2026-12-27T06:34:16Z",
    "title": "Digiday — The home of modern media and marketing",
    "generator": null,
    "feeds": [
@@ -8759,7 +8755,7 @@
   }
  },
  "digitalintelligencetoday.com": {
-  "checked": "2026-11-23T07:25:34Z",
+  "checked": "2026-12-27T06:34:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8778,7 +8774,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-23T07:25:34Z",
+   "checked": "2026-12-27T06:34:19Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9276,7 +9272,7 @@
   }
  },
  "discord.com": {
-  "checked": "2026-11-23T07:25:35Z",
+  "checked": "2026-12-27T06:34:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9302,7 +9298,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:35Z",
+   "checked": "2026-12-27T06:34:20Z",
    "title": "Discord - Group Chat That’s All Fun & Games",
    "generator": null,
    "feeds": [],
@@ -10713,7 +10709,7 @@
   }
  },
  "docs.python.org": {
-  "checked": "2026-11-23T07:25:39Z",
+  "checked": "2026-12-27T06:34:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10740,8 +10736,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:39Z",
-   "title": "Python 3.15.2 documentation",
+   "checked": "2026-12-27T06:34:23Z",
+   "title": "Python 3.15.3 documentation",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -10813,7 +10809,7 @@
   }
  },
  "doctorow.medium.com": {
-  "checked": "2026-11-23T07:25:43Z",
+  "checked": "2026-12-27T06:34:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10836,7 +10832,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:43Z",
+   "checked": "2026-12-27T06:34:28Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -11499,7 +11495,7 @@
   }
  },
  "donotcall.gov": {
-  "checked": "2026-11-23T07:25:47Z",
+  "checked": "2026-12-27T06:34:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -11526,7 +11522,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:47Z",
+   "checked": "2026-12-27T06:34:34Z",
    "title": "National Do Not Call Registry",
    "generator": null,
    "feeds": [],
@@ -12012,7 +12008,7 @@
   }
  },
  "dougscripts.com": {
-  "checked": "2026-11-23T07:25:50Z",
+  "checked": "2026-12-27T06:34:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12035,7 +12031,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:50Z",
+   "checked": "2026-12-27T06:34:37Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -12734,7 +12730,7 @@
   }
  },
  "drewdevault.com": {
-  "checked": "2026-11-23T07:25:53Z",
+  "checked": "2026-12-27T06:34:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12759,7 +12755,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:53Z",
+   "checked": "2026-12-27T06:34:40Z",
    "title": "Drew DeVault's blog",
    "generator": null,
    "feeds": [
@@ -12775,7 +12771,7 @@
   }
  },
  "dri.es": {
-  "checked": "2026-11-23T07:25:56Z",
+  "checked": "2026-12-27T06:34:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12801,7 +12797,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:56Z",
+   "checked": "2026-12-27T06:34:43Z",
    "title": "On digital experiences, Open Source, Open Web, Drupal, and our digital future | Dries Buytaert",
    "generator": "Drupal 11 (https://www.drupal.org)",
    "feeds": [
@@ -12908,16 +12904,16 @@
   }
  },
  "drive.google.com": {
-  "checked": "2026-11-23T07:25:59Z",
+  "checked": "2026-12-27T06:34:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.250.177.238"
+    "142.251.214.78"
    ],
    "aaaa": [
-    "2607:f8b0:4009:810::200e"
+    "2607:f8b0:4009:815::200e"
    ],
    "cname": null,
    "ns": [],
@@ -12929,7 +12925,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:25:59Z",
+   "checked": "2026-12-27T06:34:46Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -12939,7 +12935,7 @@
   }
  },
  "driveatank.com": {
-  "checked": "2026-11-23T07:26:03Z",
+  "checked": "2026-12-27T06:34:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12961,7 +12957,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:26:03Z",
+   "checked": "2026-12-27T06:34:50Z",
    "title": "Drive A Tank - Tank Driving, Car Crushing, Machine Gun Shooting",
    "generator": "WordPress 6.3.8",
    "feeds": [
@@ -13130,7 +13126,7 @@
   }
  },
  "dropbox.com": {
-  "checked": "2026-11-23T07:26:08Z",
+  "checked": "2026-12-27T06:34:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13156,7 +13152,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:26:08Z",
+   "checked": "2026-12-27T06:34:55Z",
    "title": "Dropbox: Secure cloud storage, file sharing, and more",
    "generator": null,
    "feeds": [],
@@ -13375,7 +13371,7 @@
   }
  },
  "drummerman.net": {
-  "checked": "2026-11-23T07:26:11Z",
+  "checked": "2026-12-27T06:34:58Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13399,7 +13395,7 @@
    "error": "tls: TLS_ALERT_HANDSHAKE_FAILURE"
   },
   "home": {
-   "checked": "2026-11-23T07:26:11Z",
+   "checked": "2026-12-27T06:34:58Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -13492,7 +13488,7 @@
   }
  },
  "dslrnewsshooter.com": {
-  "checked": "2026-11-23T07:26:13Z",
+  "checked": "2026-12-27T06:35:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13518,7 +13514,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:26:13Z",
+   "checked": "2026-12-27T06:35:00Z",
    "title": "HOKITOTO: LINK LOGIN & DAFTAR RESMI HOKI TOTO SLOT 88 ONLINE",
    "generator": null,
    "feeds": [],
@@ -13813,7 +13809,7 @@
   }
  },
  "duckdb.org": {
-  "checked": "2026-11-23T07:26:15Z",
+  "checked": "2026-12-27T06:35:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13841,7 +13837,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-23T07:26:15Z",
+   "checked": "2026-12-27T06:35:02Z",
    "title": "An analytical SQL database management system – DuckDB",
    "generator": "Jekyll v4.4.1",
    "feeds": [],

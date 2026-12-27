@@ -808,7 +808,7 @@
   }
  },
  "lanyrd.com": {
-  "checked": "2026-11-24T06:40:03Z",
+  "checked": "2026-12-27T06:48:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -835,7 +835,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:03Z",
+   "checked": "2026-12-27T06:48:57Z",
    "title": "Eventbrite - Discover the Best Local Events & Things to Do",
    "generator": null,
    "feeds": [],
@@ -1246,7 +1246,7 @@
   }
  },
  "latent.space": {
-  "checked": "2026-11-24T06:40:06Z",
+  "checked": "2026-12-27T06:49:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1272,7 +1272,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:06Z",
+   "checked": "2026-12-27T06:49:00Z",
    "title": "Latent Space — The AI Engineer publication",
    "generator": null,
    "feeds": [
@@ -1453,7 +1453,7 @@
   }
  },
  "laughingmeme.org": {
-  "checked": "2026-11-24T06:40:08Z",
+  "checked": "2026-12-27T06:49:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1479,7 +1479,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:08Z",
+   "checked": "2026-12-27T06:49:03Z",
    "title": "Kellan Elliott-McCrea: Blog | A personal blog of Kellan Elliott-McCrea. I don’t really know what a “laughing meme” is. It sounded cool in 1999.",
    "generator": "Jekyll v4.2.2",
    "feeds": [
@@ -1495,7 +1495,7 @@
   }
  },
  "laughingsquid.com": {
-  "checked": "2026-11-24T06:40:11Z",
+  "checked": "2026-12-27T06:49:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1517,9 +1517,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:11Z",
+   "checked": "2026-12-27T06:49:06Z",
    "title": "Laughing Squid",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -2073,7 +2073,7 @@
   }
  },
  "leadership.garden": {
-  "checked": "2026-11-24T06:40:14Z",
+  "checked": "2026-12-27T06:49:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2099,7 +2099,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:14Z",
+   "checked": "2026-12-27T06:49:09Z",
    "title": "Leadership Garden",
    "generator": null,
    "feeds": [
@@ -3057,7 +3057,7 @@
   }
  },
  "leehanchung.github.io": {
-  "checked": "2026-11-24T06:40:17Z",
+  "checked": "2026-12-27T06:49:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3084,7 +3084,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:17Z",
+   "checked": "2026-12-27T06:49:12Z",
    "title": "Han Lee on Machine Learning Systems and AI Evaluation",
    "generator": null,
    "feeds": [
@@ -3092,6 +3092,31 @@
      "type": "rss",
      "url": "https://leehanchung.github.io/feed.xml",
      "title": "Han, Not Solo"
+    },
+    {
+     "type": "rss",
+     "url": "https://leehanchung.github.io/feeds/agent-evals.xml",
+     "title": "Han, Not Solo — Agent Evals"
+    },
+    {
+     "type": "rss",
+     "url": "https://leehanchung.github.io/feeds/agent-systems.xml",
+     "title": "Han, Not Solo — Agent Systems"
+    },
+    {
+     "type": "rss",
+     "url": "https://leehanchung.github.io/feeds/search-recsys.xml",
+     "title": "Han, Not Solo — Search & RecSys"
+    },
+    {
+     "type": "rss",
+     "url": "https://leehanchung.github.io/feeds/ml-engineering.xml",
+     "title": "Han, Not Solo — ML Engineering"
+    },
+    {
+     "type": "rss",
+     "url": "https://leehanchung.github.io/feeds/ai-strategy.xml",
+     "title": "Han, Not Solo — AI Strategy & Industry"
     }
    ],
    "hcard": false,
@@ -5338,7 +5363,7 @@
   }
  },
  "lightroom-blog.com": {
-  "checked": "2026-11-24T06:40:20Z",
+  "checked": "2026-12-27T06:49:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5361,7 +5386,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:20Z",
+   "checked": "2026-12-27T06:49:15Z",
    "title": "Lightroom Blog - Tips, Tricks, Presets and Addons for Lightroom",
    "generator": "All in One SEO (AIOSEO) 4.9.7.2",
    "feeds": [
@@ -5475,18 +5500,18 @@
   }
  },
  "lightroomkillertips.com": {
-  "checked": "2026-11-24T06:40:23Z",
+  "checked": "2026-12-27T06:49:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.61.171",
-    "172.67.212.97"
+    "104.21.16.1",
+    "104.21.32.1"
    ],
    "aaaa": [
-    "2606:4700:3031::ac43:d461",
-    "2606:4700:3037::6815:3dab"
+    "2606:4700:3030::6815:1001",
+    "2606:4700:3030::6815:2001"
    ],
    "cname": null,
    "ns": [
@@ -5501,9 +5526,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:23Z",
+   "checked": "2026-12-27T06:49:18Z",
    "title": "Lightroom Killer Tips - The Latest Lightroom Tips, Tricks & Techniques",
-   "generator": "Redux 4.5.19",
+   "generator": "Redux 4.5.20",
    "feeds": [
     {
      "type": "rss",
@@ -6219,7 +6244,7 @@
   }
  },
  "linode.com": {
-  "checked": "2026-11-24T06:40:26Z",
+  "checked": "2026-12-27T06:49:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6229,8 +6254,8 @@
     "23.59.169.58"
    ],
    "aaaa": [
-    "2600:1418:1000:5::17d9:3784",
-    "2600:1418:1000:5::17d9:3791"
+    "2600:1418:1000:5::17d9:37ad",
+    "2600:1418:1000:5::17d9:37bd"
    ],
    "cname": null,
    "ns": [
@@ -6249,7 +6274,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:26Z",
+   "checked": "2026-12-27T06:49:20Z",
    "title": "The World's Most Distributed Cloud Computing Platform | Akamai",
    "generator": null,
    "feeds": [],
@@ -6294,7 +6319,7 @@
   }
  },
  "linux.com": {
-  "checked": "2026-11-24T06:40:31Z",
+  "checked": "2026-12-27T06:49:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6321,9 +6346,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:31Z",
+   "checked": "2026-12-27T06:49:29Z",
    "title": "Linux.com - News For Open Source Professionals",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -6904,7 +6929,7 @@
   }
  },
  "littlebits.com": {
-  "checked": "2026-11-24T06:40:34Z",
+  "checked": "2026-12-27T06:49:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6930,7 +6955,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:34Z",
+   "checked": "2026-12-27T06:49:32Z",
    "title": "The complete littleBits library of STEAM and Coding lessons",
    "generator": null,
    "feeds": [],
@@ -7034,7 +7059,7 @@
   }
  },
  "livestream.com": {
-  "checked": "2026-11-24T06:40:37Z",
+  "checked": "2026-12-27T06:49:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7059,7 +7084,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:37Z",
+   "checked": "2026-12-27T06:49:35Z",
    "title": "Online Live Streaming Platform: Broadcast Events with Vimeo",
    "generator": null,
    "feeds": [],
@@ -7270,7 +7295,7 @@
   }
  },
  "lmnt.me": {
-  "checked": "2026-11-24T06:40:38Z",
+  "checked": "2026-12-27T06:49:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7292,7 +7317,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:38Z",
+   "checked": "2026-12-27T06:49:36Z",
    "title": "LMNT",
    "generator": null,
    "feeds": [
@@ -7555,7 +7580,7 @@
   }
  },
  "locusmag.com": {
-  "checked": "2026-11-24T06:40:41Z",
+  "checked": "2026-12-27T06:49:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7572,29 +7597,20 @@
    "mx": true
   },
   "https": {
-   "reachable": true,
+   "reachable": false,
    "redirects_http": true,
-   "status": 200
+   "status": null,
+   "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T06:40:41Z",
-   "title": "Locus – The Magazine of the Science Fiction and Fantasy Field",
-   "generator": "WordPress 7.1.5",
-   "feeds": [
-    {
-     "type": "rss",
-     "url": "https://locusmag.com/feed/",
-     "title": "Locus » Feed"
-    },
-    {
-     "type": "rss",
-     "url": "https://locusmag.com/comments/feed/",
-     "title": "Locus » Comments Feed"
-    }
-   ],
+   "checked": "2026-12-27T06:49:39Z",
+   "title": null,
+   "generator": null,
+   "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "timeout"
   }
  },
  "locust.io": {
@@ -7767,7 +7783,7 @@
   }
  },
  "log.liminastudio.com": {
-  "checked": "2026-11-24T06:40:50Z",
+  "checked": "2026-12-27T06:50:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7790,7 +7806,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:50Z",
+   "checked": "2026-12-27T06:50:11Z",
    "title": "BALAKSIX: SLOT88 Link Situs Slot Gacor Hari Ini Terpercaya",
    "generator": null,
    "feeds": [],
@@ -7896,18 +7912,18 @@
   }
  },
  "logicmag.io": {
-  "checked": "2026-11-24T06:40:54Z",
+  "checked": "2026-12-27T06:50:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.33.154",
-    "172.67.146.138"
+    "104.21.16.1",
+    "104.21.32.1"
    ],
    "aaaa": [
-    "2606:4700:3031::ac43:928a",
-    "2606:4700:3037::6815:219a"
+    "2606:4700:3030::6815:1001",
+    "2606:4700:3030::6815:2001"
    ],
    "cname": null,
    "ns": [
@@ -7922,7 +7938,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:54Z",
+   "checked": "2026-12-27T06:50:15Z",
    "title": "Home | Logic(s) Magazine",
    "generator": null,
    "feeds": [
@@ -8574,7 +8590,7 @@
   }
  },
  "lorelle.wordpress.com": {
-  "checked": "2026-11-24T06:40:57Z",
+  "checked": "2026-12-27T06:50:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8594,7 +8610,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:40:57Z",
+   "checked": "2026-12-27T06:50:18Z",
    "title": "Lorelle on WordPress",
    "generator": "WordPress.com",
    "feeds": [
@@ -8720,7 +8736,7 @@
   }
  },
  "loupventures.com": {
-  "checked": "2026-11-24T06:40:59Z",
+  "checked": "2026-12-27T06:50:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8743,7 +8759,7 @@
    "error": "tls: certificate has expired"
   },
   "home": {
-   "checked": "2026-11-24T06:40:59Z",
+   "checked": "2026-12-27T06:50:20Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9674,7 +9690,7 @@
   }
  },
  "luxurydaily.com": {
-  "checked": "2026-11-24T06:41:02Z",
+  "checked": "2026-12-27T06:50:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9702,7 +9718,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:41:02Z",
+   "checked": "2026-12-27T06:50:23Z",
    "title": "Luxury Daily",
    "generator": "WordPress 6.9.1",
    "feeds": [],
