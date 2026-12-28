@@ -1,6 +1,6 @@
 {
  "zachholman.com": {
-  "checked": "2026-11-24T06:54:37Z",
+  "checked": "2026-12-28T06:42:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -26,7 +26,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:54:37Z",
+   "checked": "2026-12-28T06:42:18Z",
    "title": "Zach Holman",
    "generator": null,
    "feeds": [
@@ -94,7 +94,7 @@
   }
  },
  "zachstronaut.com": {
-  "checked": "2026-11-24T06:54:40Z",
+  "checked": "2026-12-28T06:42:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -117,7 +117,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:54:40Z",
+   "checked": "2026-12-28T06:42:21Z",
    "title": "zachstronaut - creative developer zachary johnson",
    "generator": null,
    "feeds": [],
@@ -834,21 +834,25 @@
   }
  },
  "zerohedge.com": {
-  "checked": "2026-11-24T06:54:43Z",
+  "checked": "2026-12-28T06:42:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "136.69.118.149"
+    "104.26.6.10",
+    "104.26.7.10",
+    "172.67.74.85"
    ],
-   "aaaa": [],
+   "aaaa": [
+    "2606:4700:20::681a:60a",
+    "2606:4700:20::681a:70a",
+    "2606:4700:20::ac43:4a55"
+   ],
    "cname": null,
    "ns": [
-    "dns1.easydns.com",
-    "dns2.easydns.net",
-    "dns3.easydns.org",
-    "dns4.easydns.info"
+    "gerardo.ns.cloudflare.com",
+    "sandy.ns.cloudflare.com"
    ],
    "mx": true
   },
@@ -858,17 +862,23 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:54:43Z",
-   "title": "ZeroHedge",
+   "checked": "2026-12-28T06:42:24Z",
+   "title": "ZeroHedge | On a long enough timeline, the survival rate for everyone drops to zero",
    "generator": null,
-   "feeds": [],
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.zerohedge.com/fullrss2.xml",
+     "title": "ZeroHedge News"
+    }
+   ],
    "hcard": false,
    "rel_me": [],
    "webmention": null
   }
  },
  "zerotier.com": {
-  "checked": "2026-11-24T06:54:44Z",
+  "checked": "2026-12-28T06:42:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -892,7 +902,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:54:44Z",
+   "checked": "2026-12-28T06:42:26Z",
    "title": "ZeroTier | Software-Defined and Post-Quantum Networking",
    "generator": "Site Kit by Google 1.191.0",
    "feeds": [],
@@ -1563,7 +1573,7 @@
   }
  },
  "zurb.com": {
-  "checked": "2026-11-24T06:54:47Z",
+  "checked": "2026-12-28T06:42:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1591,7 +1601,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:54:47Z",
+   "checked": "2026-12-28T06:42:28Z",
    "title": "ZURB - Product Design Company",
    "generator": null,
    "feeds": [],

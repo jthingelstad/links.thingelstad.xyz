@@ -433,7 +433,7 @@
   }
  },
  "ykatkov.name": {
-  "checked": "2026-11-24T06:54:31Z",
+  "checked": "2026-12-28T06:42:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -452,7 +452,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T06:54:31Z",
+   "checked": "2026-12-28T06:42:12Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -920,16 +920,16 @@
   }
  },
  "youtube-global.blogspot.com": {
-  "checked": "2026-11-24T06:54:31Z",
+  "checked": "2026-12-28T06:42:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.32.1"
+    "142.250.217.97"
    ],
    "aaaa": [
-    "2607:f8b0:4009:81e::2001"
+    "2607:f8b0:4009:802::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -941,8 +941,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:54:31Z",
-   "title": "Official YouTube Blog for Latest YouTube News & Insights",
+   "checked": "2026-12-28T06:42:12Z",
+   "title": "YouTube Insider for the Latest YouTube News & Insights",
    "generator": null,
    "feeds": [],
    "hcard": false,

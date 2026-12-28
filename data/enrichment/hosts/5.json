@@ -1,6 +1,6 @@
 {
  "500friends.com": {
-  "checked": "2026-11-24T06:56:27Z",
+  "checked": "2026-12-28T06:44:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24,7 +24,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:56:27Z",
+   "checked": "2026-12-28T06:44:12Z",
    "title": "Merkle - We Power the Experience Economy",
    "generator": null,
    "feeds": [],
@@ -92,7 +92,7 @@
   }
  },
  "500px.com": {
-  "checked": "2026-11-24T06:56:30Z",
+  "checked": "2026-12-28T06:44:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -119,7 +119,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:56:30Z",
+   "checked": "2026-12-28T06:44:15Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -129,16 +129,16 @@
   }
  },
  "512kb.club": {
-  "checked": "2026-11-24T06:56:32Z",
+  "checked": "2026-12-28T06:44:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "208.94.116.120"
+    "23.133.40.67"
    ],
    "aaaa": [
-    "2607:ff18:80::8877"
+    "2602:f72c:0:5000::1"
    ],
    "cname": null,
    "ns": [
@@ -152,11 +152,11 @@
   },
   "https": {
    "reachable": true,
-   "redirects_http": false,
+   "redirects_http": true,
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:56:32Z",
+   "checked": "2026-12-28T06:44:17Z",
    "title": "512KB Club | A showcase of lightweight websites.",
    "generator": "Jekyll v4.4.1",
    "feeds": [],
@@ -225,14 +225,14 @@
   }
  },
  "52cups.tumblr.com": {
-  "checked": "2026-11-24T06:56:34Z",
+  "checked": "2026-12-28T06:44:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "74.114.154.18",
-    "74.114.154.22"
+    "66.6.44.67",
+    "66.6.44.69"
    ],
    "aaaa": [],
    "cname": null,
@@ -242,21 +242,26 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 403
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:56:34Z",
-   "title": null,
+   "checked": "2026-12-28T06:44:20Z",
+   "title": "52 Cups of Coffee",
    "generator": null,
-   "feeds": [],
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://52cups.tumblr.com/rss",
+     "title": null
+    }
+   ],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "HTTP 403"
+   "webmention": null
   }
  },
  "52tiger.net": {
-  "checked": "2026-11-24T06:56:37Z",
+  "checked": "2026-12-28T06:44:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -282,7 +287,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:56:37Z",
+   "checked": "2026-12-28T06:44:23Z",
    "title": "Why Intellectual Exploration Thrives in the United States | 52 Tiger",
    "generator": null,
    "feeds": [],
@@ -328,7 +333,7 @@
   }
  },
  "5minutesformom.com": {
-  "checked": "2026-11-24T06:56:40Z",
+  "checked": "2026-12-28T06:44:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -354,9 +359,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:56:40Z",
+   "checked": "2026-12-28T06:44:26Z",
    "title": "Home - 5 Minutes for Mom",
-   "generator": null,
+   "generator": "WP Rocket 3.24.2",
    "feeds": [],
    "hcard": false,
    "rel_me": [],

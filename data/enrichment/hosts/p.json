@@ -766,7 +766,7 @@
   }
  },
  "panteracapital.com": {
-  "checked": "2026-11-24T06:45:34Z",
+  "checked": "2026-12-28T06:32:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -793,8 +793,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:45:34Z",
-   "title": "Home | Pantera",
+   "checked": "2026-12-28T06:32:30Z",
+   "title": "Pantera Capital | Technology Pantera Capital",
    "generator": "WordPress 7.1.5",
    "feeds": [],
    "hcard": false,
@@ -885,7 +885,7 @@
   }
  },
  "paperplanes.de": {
-  "checked": "2026-11-24T06:45:36Z",
+  "checked": "2026-12-28T06:32:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -913,7 +913,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:45:36Z",
+   "checked": "2026-12-28T06:32:32Z",
    "title": "Mathias Meyer | Executive Leadership Coach, Author",
    "generator": "Jekyll v4.2.0",
    "feeds": [
@@ -1618,7 +1618,7 @@
   }
  },
  "paul.af": {
-  "checked": "2026-11-24T06:45:39Z",
+  "checked": "2026-12-28T06:32:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1640,7 +1640,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:45:39Z",
+   "checked": "2026-12-28T06:32:35Z",
    "title": "Howdy - Paul's Weblog",
    "generator": null,
    "feeds": [
@@ -2197,7 +2197,7 @@
   }
  },
  "pcmag.com": {
-  "checked": "2026-11-24T06:45:42Z",
+  "checked": "2026-12-28T06:32:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2223,7 +2223,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:45:42Z",
+   "checked": "2026-12-28T06:32:38Z",
    "title": "The Latest Technology Product Reviews, News, Tips, and Deals | PCMag",
    "generator": null,
    "feeds": [
@@ -2239,7 +2239,7 @@
   }
  },
  "pcworld.com": {
-  "checked": "2026-11-24T06:45:43Z",
+  "checked": "2026-12-28T06:32:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2265,7 +2265,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:45:43Z",
+   "checked": "2026-12-28T06:32:39Z",
    "title": "PCWorld",
    "generator": null,
    "feeds": [
@@ -3374,7 +3374,7 @@
   }
  },
  "performancing.com": {
-  "checked": "2026-11-24T06:45:46Z",
+  "checked": "2026-12-28T06:32:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3401,7 +3401,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T06:45:46Z",
+   "checked": "2026-12-28T06:32:42Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3627,7 +3627,7 @@
   }
  },
  "perspectives.mvdirona.com": {
-  "checked": "2026-11-24T06:46:19Z",
+  "checked": "2026-12-28T06:33:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3646,7 +3646,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:19Z",
+   "checked": "2026-12-28T06:33:15Z",
    "title": "Perspectives – James Hamilton's Blog",
    "generator": "WordPress 7.1.4",
    "feeds": [
@@ -3888,7 +3888,7 @@
   }
  },
  "petersens.ws": {
-  "checked": "2026-11-24T06:46:22Z",
+  "checked": "2026-12-28T06:33:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3914,7 +3914,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:22Z",
+   "checked": "2026-12-28T06:33:18Z",
    "title": "Coming Soon",
    "generator": null,
    "feeds": [],
@@ -4637,7 +4637,7 @@
   }
  },
  "philschmid.de": {
-  "checked": "2026-11-24T06:46:24Z",
+  "checked": "2026-12-28T06:33:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4660,10 +4660,16 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:24Z",
-   "title": "Philschmid",
+   "checked": "2026-12-28T06:33:20Z",
+   "title": "Philschmid | Philschmid",
    "generator": null,
-   "feeds": [],
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.philschmid.de/rss",
+     "title": "Philschmid RSS Feed"
+    }
+   ],
    "hcard": false,
    "rel_me": [],
    "webmention": null
@@ -5348,14 +5354,14 @@
   }
  },
  "phx.corporate-ir.net": {
-  "checked": "2026-11-24T06:46:26Z",
+  "checked": "2026-12-28T06:33:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "23.217.104.74",
-    "23.217.104.92"
+    "23.217.104.198",
+    "23.217.104.206"
    ],
    "aaaa": [
     "2600:1418:1000:d::17d9:6879",
@@ -5372,7 +5378,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'phx.corporate-ir.net'"
   },
   "home": {
-   "checked": "2026-11-24T06:46:26Z",
+   "checked": "2026-12-28T06:33:21Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5454,7 +5460,7 @@
   }
  },
  "pi-hole.net": {
-  "checked": "2026-11-24T06:46:28Z",
+  "checked": "2026-12-28T06:33:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5476,9 +5482,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:28Z",
+   "checked": "2026-12-28T06:33:23Z",
    "title": "Pi-hole – Network-wide Ad Blocking",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -6138,7 +6144,7 @@
   }
  },
  "pinboard.in": {
-  "checked": "2026-11-24T06:46:30Z",
+  "checked": "2026-12-28T06:33:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6161,7 +6167,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:30Z",
+   "checked": "2026-12-28T06:33:25Z",
    "title": "Welcome to Pinboard—Social bookmarking for introverts!",
    "generator": null,
    "feeds": [],
@@ -6491,7 +6497,7 @@
   }
  },
  "pitchfork.com": {
-  "checked": "2026-11-24T06:46:32Z",
+  "checked": "2026-12-28T06:33:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6503,14 +6509,14 @@
     "52.84.127.119"
    ],
    "aaaa": [
-    "2600:9000:2203:400:1a:1603:8940:93a1",
-    "2600:9000:2203:1000:1a:1603:8940:93a1",
-    "2600:9000:2203:3400:1a:1603:8940:93a1",
-    "2600:9000:2203:7c00:1a:1603:8940:93a1",
-    "2600:9000:2203:9600:1a:1603:8940:93a1",
-    "2600:9000:2203:bc00:1a:1603:8940:93a1",
-    "2600:9000:2203:be00:1a:1603:8940:93a1",
-    "2600:9000:2203:f400:1a:1603:8940:93a1"
+    "2600:9000:2203:2400:1a:1603:8940:93a1",
+    "2600:9000:2203:4200:1a:1603:8940:93a1",
+    "2600:9000:2203:6a00:1a:1603:8940:93a1",
+    "2600:9000:2203:a600:1a:1603:8940:93a1",
+    "2600:9000:2203:ac00:1a:1603:8940:93a1",
+    "2600:9000:2203:d400:1a:1603:8940:93a1",
+    "2600:9000:2203:ea00:1a:1603:8940:93a1",
+    "2600:9000:2203:fc00:1a:1603:8940:93a1"
    ],
    "cname": null,
    "ns": [
@@ -6527,7 +6533,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:32Z",
+   "checked": "2026-12-28T06:33:27Z",
    "title": "Pitchfork | The Most Trusted Voice in Music. | Pitchfork",
    "generator": null,
    "feeds": [
@@ -6580,7 +6586,7 @@
   }
  },
  "piwik.org": {
-  "checked": "2026-11-24T06:46:35Z",
+  "checked": "2026-12-28T06:33:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6606,9 +6612,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:35Z",
+   "checked": "2026-12-28T06:33:30Z",
    "title": "Privacy-first analytics you can trust - Analytics Platform - Matomo",
-   "generator": "WPML ver:5.2.0 stt:1,4;",
+   "generator": "WPML ver:5.4.2 stt:1,4;",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -6827,26 +6833,26 @@
   }
  },
  "plainlanguage.gov": {
-  "checked": "2026-11-24T06:46:36Z",
+  "checked": "2026-12-28T06:33:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "3.167.183.22",
-    "3.167.183.76",
-    "3.167.183.97",
-    "3.167.183.98"
+    "65.8.27.58",
+    "65.8.27.76",
+    "65.8.27.99",
+    "65.8.27.109"
    ],
    "aaaa": [
-    "2600:9000:2123:3600:6:9122:3280:93a1",
-    "2600:9000:2123:5600:6:9122:3280:93a1",
-    "2600:9000:2123:7600:6:9122:3280:93a1",
-    "2600:9000:2123:8200:6:9122:3280:93a1",
-    "2600:9000:2123:9800:6:9122:3280:93a1",
-    "2600:9000:2123:c800:6:9122:3280:93a1",
-    "2600:9000:2123:cc00:6:9122:3280:93a1",
-    "2600:9000:2123:d200:6:9122:3280:93a1"
+    "2600:9000:2123:2200:6:9122:3280:93a1",
+    "2600:9000:2123:a600:6:9122:3280:93a1",
+    "2600:9000:2123:be00:6:9122:3280:93a1",
+    "2600:9000:2123:ca00:6:9122:3280:93a1",
+    "2600:9000:2123:e200:6:9122:3280:93a1",
+    "2600:9000:2123:e600:6:9122:3280:93a1",
+    "2600:9000:2123:fc00:6:9122:3280:93a1",
+    "2600:9000:2123:fe00:6:9122:3280:93a1"
    ],
    "cname": null,
    "ns": [
@@ -6863,9 +6869,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:36Z",
+   "checked": "2026-12-28T06:33:32Z",
    "title": "Plain language guide series | Digital.gov",
-   "generator": "Drupal 10 (https://www.drupal.org)",
+   "generator": "Drupal 11 (https://www.drupal.org)",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -6949,16 +6955,19 @@
   }
  },
  "planetary.social": {
-  "checked": "2026-11-24T06:46:39Z",
+  "checked": "2026-12-28T06:33:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "75.2.70.75",
-    "99.83.190.102"
+    "104.21.85.26",
+    "172.67.201.56"
    ],
-   "aaaa": [],
+   "aaaa": [
+    "2606:4700:3034::ac43:c938",
+    "2606:4700:3036::6815:551a"
+   ],
    "cname": null,
    "ns": [
     "angelina.ns.cloudflare.com",
@@ -6972,9 +6981,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:39Z",
-   "title": "Planetary - Social media for humans, not algorithms.",
-   "generator": "Webflow",
+   "checked": "2026-12-28T06:33:34Z",
+   "title": "Home | Planetary",
+   "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -7516,7 +7525,7 @@
   }
  },
  "platonphoto.com": {
-  "checked": "2026-11-24T06:46:42Z",
+  "checked": "2026-12-28T06:33:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7540,7 +7549,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:42Z",
+   "checked": "2026-12-28T06:33:37Z",
    "title": "Platon - Photographer, Storyteller, Public Speaker",
    "generator": null,
    "feeds": [],
@@ -7663,7 +7672,7 @@
   }
  },
  "play.date": {
-  "checked": "2026-11-24T06:46:44Z",
+  "checked": "2026-12-28T06:33:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7689,7 +7698,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:44Z",
+   "checked": "2026-12-28T06:33:39Z",
    "title": "Playdate",
    "generator": null,
    "feeds": [],
@@ -8022,7 +8031,7 @@
   }
  },
  "ploum.net": {
-  "checked": "2026-11-24T06:46:47Z",
+  "checked": "2026-12-28T06:33:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8047,7 +8056,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:47Z",
+   "checked": "2026-12-28T06:33:42Z",
    "title": "Ploum.net",
    "generator": null,
    "feeds": [
@@ -8069,7 +8078,8 @@
    ],
    "hcard": false,
    "rel_me": [
-    "https://mamot.fr/@ploum"
+    "https://mamot.fr/@ploum",
+    "https://codeberg.org/ploum"
    ],
    "webmention": null
   }
@@ -8156,7 +8166,7 @@
   }
  },
  "plus.codes": {
-  "checked": "2026-11-24T06:46:51Z",
+  "checked": "2026-12-28T06:33:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8188,7 +8198,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:51Z",
+   "checked": "2026-12-28T06:33:46Z",
    "title": "Redirecting...",
    "generator": null,
    "feeds": [],
@@ -9502,7 +9512,7 @@
   }
  },
  "popsci.com": {
-  "checked": "2026-11-24T06:46:54Z",
+  "checked": "2026-12-28T06:33:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9524,7 +9534,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:54Z",
+   "checked": "2026-12-28T06:33:49Z",
    "title": "Popular Science | Science and Technology Stories Since 1872",
    "generator": null,
    "feeds": [
@@ -10046,7 +10056,7 @@
   }
  },
  "powazek.com": {
-  "checked": "2026-11-24T06:46:57Z",
+  "checked": "2026-12-28T06:33:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10069,9 +10079,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:46:57Z",
+   "checked": "2026-12-28T06:33:52Z",
    "title": "Derek Powazek - It's pronounced poe-WAH-zek.",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -12433,7 +12443,7 @@
   }
  },
  "programmableweb.com": {
-  "checked": "2026-11-24T06:47:00Z",
+  "checked": "2026-12-28T06:33:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12464,7 +12474,7 @@
    "error": "tls: TLSV1_ALERT_INTERNAL_ERROR"
   },
   "home": {
-   "checked": "2026-11-24T06:47:00Z",
+   "checked": "2026-12-28T06:33:55Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -12880,7 +12890,7 @@
   }
  },
  "projects.propublica.org": {
-  "checked": "2026-11-24T06:47:01Z",
+  "checked": "2026-12-28T06:33:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12903,9 +12913,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:01Z",
+   "checked": "2026-12-28T06:33:57Z",
    "title": "News App Archives — ProPublica",
-   "generator": "WordPress 7.0.9",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -12975,7 +12985,7 @@
   }
  },
  "prolost.com": {
-  "checked": "2026-11-24T06:47:05Z",
+  "checked": "2026-12-28T06:34:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12997,7 +13007,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:05Z",
+   "checked": "2026-12-28T06:34:01Z",
    "title": "Prolost",
    "generator": null,
    "feeds": [
@@ -13738,7 +13748,7 @@
   }
  },
  "psyche.co": {
-  "checked": "2026-11-24T06:47:08Z",
+  "checked": "2026-12-28T06:34:04Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -13762,7 +13772,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:08Z",
+   "checked": "2026-12-28T06:34:04Z",
    "title": "Psyche | Know Your Self",
    "generator": null,
    "feeds": [
@@ -13838,14 +13848,14 @@
   }
  },
  "psychologytoday.com": {
-  "checked": "2026-11-24T06:47:10Z",
+  "checked": "2026-12-28T06:34:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "35.171.98.94",
-    "100.31.15.145"
+    "3.227.34.81",
+    "107.21.20.157"
    ],
    "aaaa": [],
    "cname": null,
@@ -13863,7 +13873,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:10Z",
+   "checked": "2026-12-28T06:34:07Z",
    "title": "Psychology Today: Health, Help, Happiness + Find a Therapist",
    "generator": null,
    "feeds": [
@@ -15180,7 +15190,7 @@
   }
  },
  "pypi.python.org": {
-  "checked": "2026-11-24T06:47:17Z",
+  "checked": "2026-12-28T06:34:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15207,7 +15217,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:17Z",
+   "checked": "2026-12-28T06:34:11Z",
    "title": "PyPI · The Python Package Index",
    "generator": null,
    "feeds": [
@@ -15502,7 +15512,7 @@
   }
  },
  "pythonhosted.org": {
-  "checked": "2026-11-24T06:47:19Z",
+  "checked": "2026-12-28T06:34:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -15534,7 +15544,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:19Z",
+   "checked": "2026-12-28T06:34:14Z",
    "title": "PyPI Package and Documentation Storage",
    "generator": null,
    "feeds": [],

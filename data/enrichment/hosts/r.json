@@ -1,6 +1,6 @@
 {
  "raanan.com": {
-  "checked": "2026-11-24T06:47:22Z",
+  "checked": "2026-12-28T06:34:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24,7 +24,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:22Z",
+   "checked": "2026-12-28T06:34:17Z",
    "title": "Private Site",
    "generator": null,
    "feeds": [],
@@ -361,7 +361,7 @@
   }
  },
  "radiosilenceapp.com": {
-  "checked": "2026-11-24T06:47:25Z",
+  "checked": "2026-12-28T06:34:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -386,7 +386,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:25Z",
+   "checked": "2026-12-28T06:34:19Z",
    "title": "Radio Silence | Network monitor and firewall for Mac",
    "generator": null,
    "feeds": [],
@@ -609,35 +609,37 @@
   }
  },
  "railspikes.com": {
-  "checked": "2026-11-24T06:47:28Z",
+  "checked": "2026-12-28T06:34:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "172.98.192.100"
+    "85.17.5.65"
    ],
    "aaaa": [],
    "cname": null,
    "ns": [
-    "ns1.dingodns.com",
-    "ns2.dingodns.com"
+    "ns1.rentondc.com",
+    "ns2.rentondc.com"
    ],
    "mx": false
   },
   "https": {
-   "reachable": true,
+   "reachable": false,
    "redirects_http": false,
-   "status": 200
+   "status": null,
+   "error": "tls: self-signed certificate"
   },
   "home": {
-   "checked": "2026-11-24T06:47:28Z",
+   "checked": "2026-12-28T06:34:23Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "tls: self-signed certificate"
   }
  },
  "rainbowtreecare.com": {
@@ -982,7 +984,7 @@
   }
  },
  "randomfoo.net": {
-  "checked": "2026-11-24T06:47:30Z",
+  "checked": "2026-12-28T06:34:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1006,7 +1008,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:30Z",
+   "checked": "2026-12-28T06:34:27Z",
    "title": "random($foo)",
    "generator": null,
    "feeds": [
@@ -1139,7 +1141,7 @@
   }
  },
  "raptitude.com": {
-  "checked": "2026-11-24T06:47:33Z",
+  "checked": "2026-12-28T06:34:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1165,7 +1167,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:33Z",
+   "checked": "2026-12-28T06:34:31Z",
    "title": "Raptitude.com – Getting Better at Being Human",
    "generator": null,
    "feeds": [
@@ -1257,7 +1259,7 @@
   }
  },
  "raspberrypi.com": {
-  "checked": "2026-11-24T06:47:35Z",
+  "checked": "2026-12-28T06:34:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1283,7 +1285,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:35Z",
+   "checked": "2026-12-28T06:34:34Z",
    "title": "Raspberry Pi",
    "generator": "Gatsby 5.16.1",
    "feeds": [],
@@ -1293,7 +1295,7 @@
   }
  },
  "raspberrypi.org": {
-  "checked": "2026-11-24T06:47:37Z",
+  "checked": "2026-12-28T06:34:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1319,7 +1321,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:37Z",
+   "checked": "2026-12-28T06:34:36Z",
    "title": "Teach, learn, and make with the Raspberry Pi Foundation",
    "generator": null,
    "feeds": [],
@@ -4177,7 +4179,7 @@
   }
  },
  "relay.fm": {
-  "checked": "2026-11-24T06:47:38Z",
+  "checked": "2026-12-28T06:34:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4205,7 +4207,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:38Z",
+   "checked": "2026-12-28T06:34:37Z",
    "title": "Relay",
    "generator": null,
    "feeds": [
@@ -5498,7 +5500,7 @@
   }
  },
  "retailmenot.com": {
-  "checked": "2026-11-24T06:47:41Z",
+  "checked": "2026-12-28T06:34:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5524,8 +5526,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:41Z",
-   "title": "RetailMeNot: Save with Coupons & Promo Codes for November 2026",
+   "checked": "2026-12-28T06:34:40Z",
+   "title": "RetailMeNot: Save with Coupons & Promo Codes for December 2026",
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -6346,7 +6348,7 @@
   }
  },
  "ricksegal.typepad.com": {
-  "checked": "2026-11-24T06:47:42Z",
+  "checked": "2026-12-28T06:34:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6366,16 +6368,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-24T06:47:42Z",
-   "title": "Typepad | Network Solutions",
+   "checked": "2026-12-28T06:34:41Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   }
  },
  "rideweehoo.com": {
@@ -6625,7 +6628,7 @@
   }
  },
  "risnews.edgl.com": {
-  "checked": "2026-11-24T06:47:44Z",
+  "checked": "2026-12-28T06:34:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6647,16 +6650,17 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-24T06:47:44Z",
-   "title": "Chain Store Age: Retail News | Chain Store Age",
+   "checked": "2026-12-28T06:34:42Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403 (Cloudflare challenge)"
   }
  },
  "ritholtz.com": {
@@ -6765,7 +6769,7 @@
   }
  },
  "riverfold.com": {
-  "checked": "2026-11-24T06:47:45Z",
+  "checked": "2026-12-28T06:34:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6790,7 +6794,7 @@
    "error": "tls: self-signed certificate"
   },
   "home": {
-   "checked": "2026-11-24T06:47:45Z",
+   "checked": "2026-12-28T06:34:44Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7311,7 +7315,7 @@
   }
  },
  "robertglazer.com": {
-  "checked": "2026-11-24T06:47:47Z",
+  "checked": "2026-12-28T06:34:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7337,9 +7341,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:47Z",
+   "checked": "2026-12-28T06:34:46Z",
    "title": "Robert Glazer | Entrepreneur, Author, and Leadership Speaker",
-   "generator": "Site Kit by Google 1.192.0",
+   "generator": "Site Kit by Google 1.194.0",
    "feeds": [
     {
      "type": "rss",
@@ -7353,7 +7357,7 @@
   }
  },
  "robertheaton.com": {
-  "checked": "2026-11-24T06:47:49Z",
+  "checked": "2026-12-28T06:34:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7379,7 +7383,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:49Z",
+   "checked": "2026-12-28T06:34:48Z",
    "title": "Robert Heaton",
    "generator": null,
    "feeds": [],
@@ -7719,7 +7723,7 @@
   }
  },
  "robm.me.uk": {
-  "checked": "2026-11-24T06:47:52Z",
+  "checked": "2026-12-28T06:34:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7741,7 +7745,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:52Z",
+   "checked": "2026-12-28T06:34:51Z",
    "title": "Roblog, the blog of Rob Miller",
    "generator": null,
    "feeds": [
@@ -7958,7 +7962,7 @@
   }
  },
  "robservatory.com": {
-  "checked": "2026-11-24T06:47:56Z",
+  "checked": "2026-12-28T06:34:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7984,7 +7988,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:47:56Z",
+   "checked": "2026-12-28T06:34:55Z",
    "title": "The Robservatory – Robservations on everything…",
    "generator": null,
    "feeds": [
@@ -8156,7 +8160,7 @@
   }
  },
  "rocksbarbque.com": {
-  "checked": "2026-11-24T06:48:01Z",
+  "checked": "2026-12-28T06:35:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8182,7 +8186,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:48:01Z",
+   "checked": "2026-12-28T06:35:00Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -9151,7 +9155,7 @@
   }
  },
  "rowansimpson.com": {
-  "checked": "2026-11-24T06:48:03Z",
+  "checked": "2026-12-28T06:35:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9176,9 +9180,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:48:03Z",
+   "checked": "2026-12-28T06:35:02Z",
    "title": "Rowan Simpson",
-   "generator": "Hugo 0.166.0",
+   "generator": "Hugo 0.172.3",
    "feeds": [
     {
      "type": "rss",
@@ -9263,7 +9267,7 @@
   }
  },
  "royal.pingdom.com": {
-  "checked": "2026-11-24T06:48:06Z",
+  "checked": "2026-12-28T06:35:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -9284,7 +9288,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:48:06Z",
+   "checked": "2026-12-28T06:35:05Z",
    "title": "Blog Posts Archive - Pingdom",
    "generator": null,
    "feeds": [
@@ -9953,16 +9957,16 @@
   }
  },
  "rstephens.blogspot.com": {
-  "checked": "2026-11-24T06:48:09Z",
+  "checked": "2026-12-28T06:35:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.211.1"
+    "142.250.217.97"
    ],
    "aaaa": [
-    "2607:f8b0:4009:80c::2001"
+    "2607:f8b0:4009:802::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -9974,7 +9978,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:48:09Z",
+   "checked": "2026-12-28T06:35:08Z",
    "title": "Robert Stephens",
    "generator": "blogger",
    "feeds": [
@@ -9997,7 +10001,7 @@
   }
  },
  "rsync.net": {
-  "checked": "2026-11-24T06:48:10Z",
+  "checked": "2026-12-28T06:35:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10021,7 +10025,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:48:10Z",
+   "checked": "2026-12-28T06:35:09Z",
    "title": "Cloud Storage for Offsite Backup",
    "generator": null,
    "feeds": [],
@@ -10948,7 +10952,7 @@
   }
  },
  "ryanfrantz.com": {
-  "checked": "2026-11-24T06:48:12Z",
+  "checked": "2026-12-28T06:35:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -10973,7 +10977,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:48:12Z",
+   "checked": "2026-12-28T06:35:11Z",
    "title": "ryanfrantz.com",
    "generator": null,
    "feeds": [

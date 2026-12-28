@@ -981,7 +981,7 @@
   }
  },
  "odyclub.com": {
-  "checked": "2026-11-24T06:44:23Z",
+  "checked": "2026-12-28T06:31:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1008,7 +1008,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:44:23Z",
+   "checked": "2026-12-28T06:31:21Z",
    "title": "Honda Odyssey Forum",
    "generator": null,
    "feeds": [],
@@ -1520,7 +1520,7 @@
   }
  },
  "okayhq.com": {
-  "checked": "2026-11-24T06:44:26Z",
+  "checked": "2026-12-28T06:31:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1543,7 +1543,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T06:44:26Z",
+   "checked": "2026-12-28T06:31:23Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3020,7 +3020,7 @@
   }
  },
  "ontwik.com": {
-  "checked": "2026-11-24T06:44:42Z",
+  "checked": "2026-12-28T06:31:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3042,7 +3042,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:44:42Z",
+   "checked": "2026-12-28T06:31:40Z",
    "title": "OTK Tech Info",
    "generator": "All in One SEO (AIOSEO) 5.0.5",
    "feeds": [
@@ -3567,7 +3567,7 @@
   }
  },
  "openclaw.ai": {
-  "checked": "2026-11-24T06:44:47Z",
+  "checked": "2026-12-28T06:31:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3589,7 +3589,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:44:47Z",
+   "checked": "2026-12-28T06:31:44Z",
    "title": "OpenClaw — Open-Source AI Assistant",
    "generator": null,
    "feeds": [
@@ -4024,7 +4024,7 @@
   }
  },
  "openrss.org": {
-  "checked": "2026-11-24T06:44:50Z",
+  "checked": "2026-12-28T06:31:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4052,7 +4052,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:44:50Z",
+   "checked": "2026-12-28T06:31:47Z",
    "title": "Open RSS",
    "generator": null,
    "feeds": [
@@ -4574,7 +4574,7 @@
   }
  },
  "openwatch.net": {
-  "checked": "2026-11-24T06:44:52Z",
+  "checked": "2026-12-28T06:31:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4594,7 +4594,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T06:44:52Z",
+   "checked": "2026-12-28T06:31:49Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5446,7 +5446,7 @@
   }
  },
  "orientdb.com": {
-  "checked": "2026-11-24T06:45:24Z",
+  "checked": "2026-12-28T06:32:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5463,20 +5463,20 @@
    "mx": false
   },
   "https": {
-   "reachable": false,
+   "reachable": true,
    "redirects_http": true,
-   "status": null,
-   "error": "tls: certificate has expired"
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:45:24Z",
+   "checked": "2026-12-28T06:32:21Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
-   "rel_me": [],
-   "webmention": null,
-   "error": "tls: certificate has expired"
+   "rel_me": [
+    "https://fosstodon.org/@orientdb"
+   ],
+   "webmention": null
   }
  },
  "originmeals.com": {
@@ -5701,7 +5701,7 @@
   }
  },
  "osnews.com": {
-  "checked": "2026-11-24T06:45:27Z",
+  "checked": "2026-12-28T06:32:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5727,9 +5727,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:45:27Z",
+   "checked": "2026-12-28T06:32:23Z",
    "title": "OSnews - Exploring the Future of Computing",
-   "generator": "Site Kit by Google 1.192.0",
+   "generator": "Site Kit by Google 1.194.0",
    "feeds": [
     {
      "type": "rss",
@@ -5743,7 +5743,7 @@
     },
     {
      "type": "rss",
-     "url": "https://www.osnews.com/feed/podcast",
+     "url": "https://www.osnews.com/feed/podcast/osnews/",
      "title": "Podcast RSS feed"
     }
    ],
@@ -6132,26 +6132,26 @@
   }
  },
  "ouraring.com": {
-  "checked": "2026-11-24T06:45:30Z",
+  "checked": "2026-12-28T06:32:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "99.84.203.12",
-    "99.84.203.21",
-    "99.84.203.46",
-    "99.84.203.66"
+    "18.160.181.33",
+    "18.160.181.63",
+    "18.160.181.111",
+    "18.160.181.112"
    ],
    "aaaa": [
-    "2600:9000:21f2:3c00:9:bfb6:b180:93a1",
-    "2600:9000:21f2:5a00:9:bfb6:b180:93a1",
-    "2600:9000:21f2:7000:9:bfb6:b180:93a1",
-    "2600:9000:21f2:8600:9:bfb6:b180:93a1",
-    "2600:9000:21f2:9000:9:bfb6:b180:93a1",
-    "2600:9000:21f2:d400:9:bfb6:b180:93a1",
-    "2600:9000:21f2:dc00:9:bfb6:b180:93a1",
-    "2600:9000:21f2:e400:9:bfb6:b180:93a1"
+    "2600:9000:254a:2e00:9:bfb6:b180:93a1",
+    "2600:9000:254a:8200:9:bfb6:b180:93a1",
+    "2600:9000:254a:b800:9:bfb6:b180:93a1",
+    "2600:9000:254a:de00:9:bfb6:b180:93a1",
+    "2600:9000:254a:e000:9:bfb6:b180:93a1",
+    "2600:9000:254a:e800:9:bfb6:b180:93a1",
+    "2600:9000:254a:f600:9:bfb6:b180:93a1",
+    "2600:9000:254a:f800:9:bfb6:b180:93a1"
    ],
    "cname": null,
    "ns": [
@@ -6168,7 +6168,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:45:30Z",
+   "checked": "2026-12-28T06:32:26Z",
    "title": "Oura Ring. Smart Ring for Fitness, Stress, Sleep & Health.",
    "generator": null,
    "feeds": [],

@@ -1,36 +1,39 @@
 {
  "721.am": {
-  "checked": "2026-11-24T06:56:41Z",
+  "checked": "2026-12-28T06:44:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
-   "resolves": false,
-   "a": [],
+   "resolves": true,
+   "a": [
+    "3.33.130.190",
+    "15.197.148.33"
+   ],
    "aaaa": [],
    "cname": null,
-   "ns": [],
-   "mx": false,
-   "error": "NXDOMAIN"
+   "ns": [
+    "ns19.domaincontrol.com",
+    "ns20.domaincontrol.com"
+   ],
+   "mx": false
   },
   "https": {
-   "reachable": false,
+   "reachable": true,
    "redirects_http": false,
-   "status": null,
-   "error": "does not resolve"
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:56:41Z",
+   "checked": "2026-12-28T06:44:27Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "does not resolve"
+   "webmention": null
   }
  },
  "750words.com": {
-  "checked": "2026-11-24T06:56:41Z",
+  "checked": "2026-12-28T06:44:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -58,7 +61,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T06:56:41Z",
+   "checked": "2026-12-28T06:44:29Z",
    "title": "750 Words - Practice Writing Every Day",
    "generator": null,
    "feeds": [],
@@ -68,7 +71,7 @@
   }
  },
  "7pace.com": {
-  "checked": "2026-11-24T06:56:45Z",
+  "checked": "2026-12-28T06:44:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -90,7 +93,7 @@
    "status": 429
   },
   "home": {
-   "checked": "2026-11-24T06:56:45Z",
+   "checked": "2026-12-28T06:44:31Z",
    "title": null,
    "generator": null,
    "feeds": [],
