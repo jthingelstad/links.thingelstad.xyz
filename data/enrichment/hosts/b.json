@@ -1,6 +1,6 @@
 {
  "b-list.org": {
-  "checked": "2026-11-24T07:16:53Z",
+  "checked": "2026-12-30T06:34:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -28,7 +28,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:16:53Z",
+   "checked": "2026-12-30T06:34:09Z",
    "title": "James Bennett",
    "generator": null,
    "feeds": [
@@ -46,7 +46,7 @@
   }
  },
  "b612-font.com": {
-  "checked": "2026-11-24T07:16:56Z",
+  "checked": "2026-12-30T06:34:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -72,9 +72,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:16:56Z",
+   "checked": "2026-12-30T06:34:12Z",
    "title": "How to Master Your Online Betting Site Experience",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -93,7 +93,7 @@
   }
  },
  "backblaze.com": {
-  "checked": "2026-11-24T07:17:02Z",
+  "checked": "2026-12-30T06:34:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -119,7 +119,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:17:02Z",
+   "checked": "2026-12-30T06:34:17Z",
    "title": "High-Performance Cloud Storage for AI Workloads | Backblaze",
    "generator": null,
    "feeds": [],
@@ -129,7 +129,7 @@
   }
  },
  "backbonejs.org": {
-  "checked": "2026-11-24T07:17:05Z",
+  "checked": "2026-12-30T06:34:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -155,7 +155,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:17:05Z",
+   "checked": "2026-12-30T06:34:19Z",
    "title": "Backbone.js",
    "generator": null,
    "feeds": [],
@@ -199,7 +199,7 @@
   }
  },
  "backgroundchecks.org": {
-  "checked": "2026-11-24T07:17:06Z",
+  "checked": "2026-12-30T06:34:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -224,7 +224,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:17:06Z",
+   "checked": "2026-12-30T06:34:21Z",
    "title": "Free Online Background Check - Background Checks.org - The Totally 100% Free Guide to Public and Criminal Record Searches",
    "generator": "All in One SEO Pro (AIOSEO) 4.2.8",
    "feeds": [],
@@ -234,7 +234,7 @@
   }
  },
  "backpackit.com": {
-  "checked": "2026-11-24T07:17:10Z",
+  "checked": "2026-12-30T06:34:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -257,17 +257,23 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:17:10Z",
+   "checked": "2026-12-30T06:34:24Z",
    "title": "Basecamp — A note about Backpack",
    "generator": null,
-   "feeds": [],
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://basecamp.com/updates/feed.xml",
+     "title": "What’s new in Basecamp"
+    }
+   ],
    "hcard": false,
    "rel_me": [],
    "webmention": null
   }
  },
  "backplanex.com": {
-  "checked": "2026-11-24T07:17:11Z",
+  "checked": "2026-12-30T06:34:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -295,7 +301,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T07:17:11Z",
+   "checked": "2026-12-30T06:34:25Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -306,7 +312,7 @@
   }
  },
  "backreference.org": {
-  "checked": "2026-11-24T07:18:12Z",
+  "checked": "2026-12-30T06:35:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -333,7 +339,7 @@
    "error": "network: No route to host"
   },
   "home": {
-   "checked": "2026-11-24T07:18:12Z",
+   "checked": "2026-12-30T06:35:26Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -344,7 +350,7 @@
   }
  },
  "backyardastronomy.com": {
-  "checked": "2026-11-24T07:18:14Z",
+  "checked": "2026-12-30T06:35:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -368,7 +374,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:18:14Z",
+   "checked": "2026-12-30T06:35:28Z",
    "title": "BackyardAstronomy.com",
    "generator": null,
    "feeds": [
@@ -389,7 +395,7 @@
   }
  },
  "bad-neighborhood.com": {
-  "checked": "2026-11-24T07:18:17Z",
+  "checked": "2026-12-30T06:35:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -411,7 +417,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:18:17Z",
+   "checked": "2026-12-30T06:35:30Z",
    "title": "Bad Neighborhood - Webmaster and SEO Tools",
    "generator": null,
    "feeds": [],
@@ -421,44 +427,40 @@
   }
  },
  "bahaiebooks.net": {
-  "checked": "2026-11-24T07:18:20Z",
+  "checked": "2026-12-30T06:35:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.96.34",
-    "172.67.172.64"
+    "13.248.213.45",
+    "76.223.67.189"
    ],
-   "aaaa": [
-    "2606:4700:3036::6815:6022",
-    "2606:4700:3036::ac43:ac40"
-   ],
+   "aaaa": [],
    "cname": null,
    "ns": [
-    "harmony.ns.cloudflare.com",
-    "keaton.ns.cloudflare.com"
+    "ns37.domaincontrol.com",
+    "ns38.domaincontrol.com"
    ],
    "mx": false
   },
   "https": {
    "reachable": true,
    "redirects_http": false,
-   "status": 526
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:18:20Z",
+   "checked": "2026-12-30T06:35:33Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "HTTP 526"
+   "webmention": null
   }
  },
  "baikal-server.com": {
-  "checked": "2026-11-24T07:18:31Z",
+  "checked": "2026-12-30T06:35:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -484,7 +486,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:18:31Z",
+   "checked": "2026-12-30T06:35:34Z",
    "title": "Baikal Server — IT Infrastructure, Cloud, DevOps & Backend Systems",
    "generator": null,
    "feeds": [
@@ -534,7 +536,7 @@
   }
  },
  "bakkenbaeck.com": {
-  "checked": "2026-11-24T07:18:34Z",
+  "checked": "2026-12-30T06:35:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -557,7 +559,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:18:34Z",
+   "checked": "2026-12-30T06:35:37Z",
    "title": "Bakken & Bæck is a design and technology studio. We build digital products, from zero to launch. – Bakken & Baeck",
    "generator": null,
    "feeds": [
@@ -620,7 +622,7 @@
   }
  },
  "ballerina.io": {
-  "checked": "2026-11-24T07:18:37Z",
+  "checked": "2026-12-30T06:35:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -647,7 +649,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:18:37Z",
+   "checked": "2026-12-30T06:35:41Z",
    "title": "The Ballerina programming language",
    "generator": null,
    "feeds": [],
@@ -657,7 +659,7 @@
   }
  },
  "bam.kalzumeus.com": {
-  "checked": "2026-11-24T07:18:40Z",
+  "checked": "2026-12-30T06:35:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -676,9 +678,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:18:40Z",
+   "checked": "2026-12-30T06:35:43Z",
    "title": "Bits about Money by Patrick McKenzie (patio11)",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.85",
    "feeds": [
     {
      "type": "rss",
@@ -697,7 +699,7 @@
   }
  },
  "bananafishsoftware.com": {
-  "checked": "2026-11-24T07:18:43Z",
+  "checked": "2026-12-30T06:35:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -721,7 +723,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T07:18:43Z",
+   "checked": "2026-12-30T06:35:46Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -732,7 +734,7 @@
   }
  },
  "banklessdao.mirror.xyz": {
-  "checked": "2026-11-24T07:19:15Z",
+  "checked": "2026-12-30T06:36:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -757,7 +759,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:19:15Z",
+   "checked": "2026-12-30T06:36:18Z",
    "title": "BanklessDAO",
    "generator": null,
    "feeds": [],
@@ -767,7 +769,7 @@
   }
  },
  "bankunderground.co.uk": {
-  "checked": "2026-11-24T07:19:16Z",
+  "checked": "2026-12-30T06:36:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -792,7 +794,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:19:16Z",
+   "checked": "2026-12-30T06:36:20Z",
    "title": "Bank Underground",
    "generator": null,
    "feeds": [
@@ -813,7 +815,7 @@
   }
  },
  "barackobama.medium.com": {
-  "checked": "2026-11-24T07:19:20Z",
+  "checked": "2026-12-30T06:36:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -836,7 +838,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:19:20Z",
+   "checked": "2026-12-30T06:36:24Z",
    "title": "Medium",
    "generator": null,
    "feeds": [
@@ -854,7 +856,7 @@
   }
  },
  "barada.sourceforge.net": {
-  "checked": "2026-11-24T07:19:25Z",
+  "checked": "2026-12-30T06:36:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -877,7 +879,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:19:25Z",
+   "checked": "2026-12-30T06:36:29Z",
    "title": "Barada >> Two-Factor Authentication For Android",
    "generator": null,
    "feeds": [],
@@ -887,7 +889,7 @@
   }
  },
  "barbarajoosse.com": {
-  "checked": "2026-11-24T07:19:27Z",
+  "checked": "2026-12-30T06:36:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -912,7 +914,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:19:27Z",
+   "checked": "2026-12-30T06:36:32Z",
    "title": "Barbara Joosse",
    "generator": null,
    "feeds": [],
@@ -922,14 +924,14 @@
   }
  },
  "barbariangroup.com": {
-  "checked": "2026-11-24T07:19:30Z",
+  "checked": "2026-12-30T06:36:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "13.217.148.117",
-    "52.55.37.9"
+    "54.152.153.9",
+    "54.235.121.250"
    ],
    "aaaa": [],
    "cname": null,
@@ -948,7 +950,7 @@
    "error": "tls: certificate has expired"
   },
   "home": {
-   "checked": "2026-11-24T07:19:30Z",
+   "checked": "2026-12-30T06:36:34Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -996,7 +998,7 @@
   }
  },
  "barebones.com": {
-  "checked": "2026-11-24T07:19:31Z",
+  "checked": "2026-12-30T06:37:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1009,9 +1011,7 @@
    "ns": [
     "dns1.easydns.com",
     "dns2.easydns.net",
-    "dns3.easydns.ca",
-    "ns1.barebones.com",
-    "ns2.barebones.com"
+    "dns3.easydns.org"
    ],
    "mx": true
   },
@@ -1021,7 +1021,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:19:31Z",
+   "checked": "2026-12-30T06:37:05Z",
    "title": "Home | Bare Bones Software",
    "generator": null,
    "feeds": [],
@@ -1031,7 +1031,7 @@
   }
  },
  "barely-managing.bearblog.dev": {
-  "checked": "2026-11-24T07:19:34Z",
+  "checked": "2026-12-30T06:37:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1056,7 +1056,7 @@
    "status": 404
   },
   "home": {
-   "checked": "2026-11-24T07:19:34Z",
+   "checked": "2026-12-30T06:37:08Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1067,7 +1067,7 @@
   }
  },
  "baremetrics.com": {
-  "checked": "2026-11-24T07:19:37Z",
+  "checked": "2026-12-30T06:37:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1090,8 +1090,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:19:37Z",
-   "title": "Baremetrics: Subscription Analytics for your Business",
+   "checked": "2026-12-30T06:37:10Z",
+   "title": "Baremetrics | AI-powered subscription analytics software",
    "generator": "HubSpot",
    "feeds": [],
    "hcard": false,
@@ -1100,7 +1100,7 @@
   }
  },
  "barnard.edu": {
-  "checked": "2026-11-24T07:19:39Z",
+  "checked": "2026-12-30T06:37:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1123,7 +1123,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:19:39Z",
+   "checked": "2026-12-30T06:37:13Z",
    "title": "Barnard College in New York City",
    "generator": "Drupal 11 (https://www.drupal.org)",
    "feeds": [],
@@ -1133,7 +1133,7 @@
   }
  },
  "barracudalabs.com": {
-  "checked": "2026-11-24T07:19:42Z",
+  "checked": "2026-12-30T06:37:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1155,21 +1155,21 @@
    "reachable": false,
    "redirects_http": false,
    "status": null,
-   "error": "timeout"
+   "error": "tls: Hostname mismatch, certificate is not valid for 'barracudalabs.com'"
   },
   "home": {
-   "checked": "2026-11-24T07:19:42Z",
+   "checked": "2026-12-30T06:37:16Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "timeout"
+   "error": "tls: Hostname mismatch, certificate is not valid for 'barracudalabs.com'"
   }
  },
  "barry.wordpress.com": {
-  "checked": "2026-11-24T07:20:14Z",
+  "checked": "2026-12-30T06:37:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1189,7 +1189,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:14Z",
+   "checked": "2026-12-30T06:37:17Z",
    "title": "Barry on WordPress – Barry Abrahamson",
    "generator": "WordPress.com",
    "feeds": [
@@ -1210,7 +1210,7 @@
   }
  },
  "barryoreilly.com": {
-  "checked": "2026-11-24T07:20:18Z",
+  "checked": "2026-12-30T06:37:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1236,7 +1236,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:18Z",
+   "checked": "2026-12-30T06:37:21Z",
    "title": "Barry O'Reilly Business Advisor Author Unlearn and Lean Enterprise",
    "generator": null,
    "feeds": [],
@@ -1246,7 +1246,7 @@
   }
  },
  "bartelme.at": {
-  "checked": "2026-11-24T07:20:20Z",
+  "checked": "2026-12-30T06:37:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1268,7 +1268,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:20Z",
+   "checked": "2026-12-30T06:37:24Z",
    "title": "Bartelme Design – Interfaces people love",
    "generator": null,
    "feeds": [],
@@ -1317,7 +1317,7 @@
   }
  },
  "basecoatui.com": {
-  "checked": "2026-11-24T07:20:24Z",
+  "checked": "2026-12-30T06:37:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1343,7 +1343,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:24Z",
+   "checked": "2026-12-30T06:37:27Z",
    "title": "All of the shadcn/ui magic, none of the React | Basecoat",
    "generator": null,
    "feeds": [],
@@ -1353,7 +1353,7 @@
   }
  },
  "basho.com": {
-  "checked": "2026-11-24T07:20:26Z",
+  "checked": "2026-12-30T06:37:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1379,7 +1379,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'basho.com'"
   },
   "home": {
-   "checked": "2026-11-24T07:20:26Z",
+   "checked": "2026-12-30T06:37:29Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1390,7 +1390,7 @@
   }
  },
  "bashoneliners.com": {
-  "checked": "2026-11-24T07:20:28Z",
+  "checked": "2026-12-30T06:37:31Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1413,7 +1413,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:28Z",
+   "checked": "2026-12-30T06:37:31Z",
    "title": "Bash One-Liners | bashoneliners.com",
    "generator": null,
    "feeds": [],
@@ -1423,7 +1423,7 @@
   }
  },
  "bashton.com": {
-  "checked": "2026-11-24T07:20:32Z",
+  "checked": "2026-12-30T06:37:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1445,7 +1445,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:32Z",
+   "checked": "2026-12-30T06:37:35Z",
    "title": "Bashton - Informasi Terlengkap Tentang Material Bangunan",
    "generator": "WordPress 6.9.4",
    "feeds": [
@@ -1461,7 +1461,7 @@
   }
  },
  "basicmaths.subtraction.com": {
-  "checked": "2026-11-24T07:20:37Z",
+  "checked": "2026-12-30T06:37:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1480,7 +1480,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:37Z",
+   "checked": "2026-12-30T06:37:41Z",
    "title": "Basic Maths: a theme for WordPress",
    "generator": null,
    "feeds": [],
@@ -1490,7 +1490,7 @@
   }
  },
  "bassimeledath.com": {
-  "checked": "2026-11-24T07:20:39Z",
+  "checked": "2026-12-30T06:37:43Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1518,7 +1518,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:39Z",
+   "checked": "2026-12-30T06:37:43Z",
    "title": "Bassim Eledath",
    "generator": null,
    "feeds": [
@@ -1534,7 +1534,7 @@
   }
  },
  "battellemedia.com": {
-  "checked": "2026-11-24T07:20:42Z",
+  "checked": "2026-12-30T06:37:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1558,7 +1558,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:42Z",
+   "checked": "2026-12-30T06:37:46Z",
    "title": "John Battelle's Search Blog Thoughts on the intersection of tech, business, and society.",
    "generator": null,
    "feeds": [
@@ -1581,7 +1581,7 @@
   }
  },
  "batteryjunction.com": {
-  "checked": "2026-11-24T07:20:44Z",
+  "checked": "2026-12-30T06:37:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1605,7 +1605,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:44Z",
+   "checked": "2026-12-30T06:37:48Z",
    "title": "Battery Junction",
    "generator": null,
    "feeds": [],
@@ -1615,7 +1615,7 @@
   }
  },
  "baty.net": {
-  "checked": "2026-11-24T07:20:47Z",
+  "checked": "2026-12-30T06:37:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1641,7 +1641,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:47Z",
+   "checked": "2026-12-30T06:37:51Z",
    "title": "baty.net",
    "generator": null,
    "feeds": [
@@ -1660,7 +1660,7 @@
   }
  },
  "bauhausbrewlabs.com": {
-  "checked": "2026-11-24T07:20:50Z",
+  "checked": "2026-12-30T06:37:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1674,8 +1674,10 @@
    "aaaa": [],
    "cname": null,
    "ns": [
-    "ns1.webhostinghub.com",
-    "ns2.webhostinghub.com"
+    "nse1.squarespacedns.com",
+    "nse2.squarespacedns.com",
+    "nse3.squarespacedns.com",
+    "nse4.squarespacedns.com"
    ],
    "mx": true
   },
@@ -1685,7 +1687,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:50Z",
+   "checked": "2026-12-30T06:37:54Z",
    "title": "Bauhaus Brew Labs",
    "generator": null,
    "feeds": [],
@@ -1695,7 +1697,7 @@
   }
  },
  "bbantispam.com": {
-  "checked": "2026-11-24T07:20:52Z",
+  "checked": "2026-12-30T06:37:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1719,7 +1721,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'bbantispam.com'"
   },
   "home": {
-   "checked": "2026-11-24T07:20:52Z",
+   "checked": "2026-12-30T06:37:56Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1867,7 +1869,7 @@
   }
  },
  "bbqguru.huntspoint.com": {
-  "checked": "2026-11-24T07:20:54Z",
+  "checked": "2026-12-30T06:37:58Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1886,7 +1888,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:20:54Z",
+   "checked": "2026-12-30T06:37:58Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1897,7 +1899,7 @@
   }
  },
  "bbycroft.net": {
-  "checked": "2026-11-24T07:20:55Z",
+  "checked": "2026-12-30T06:37:58Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1923,7 +1925,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:55Z",
+   "checked": "2026-12-30T06:37:58Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -1933,7 +1935,7 @@
   }
  },
  "bcantrill.dtrace.org": {
-  "checked": "2026-11-24T07:20:58Z",
+  "checked": "2026-12-30T06:38:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -1952,7 +1954,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:20:58Z",
+   "checked": "2026-12-30T06:38:02Z",
    "title": "The Observation Deck | The Observation Deck",
    "generator": "Hugo 0.138.0",
    "feeds": [
@@ -1972,7 +1974,7 @@
   }
  },
  "bcg.com": {
-  "checked": "2026-11-24T07:21:01Z",
+  "checked": "2026-12-30T06:38:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2000,7 +2002,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:21:01Z",
+   "checked": "2026-12-30T06:38:05Z",
    "title": "Strategic Management Consulting | Boston Consulting Group",
    "generator": null,
    "feeds": [],
@@ -2010,14 +2012,14 @@
   }
  },
  "bdickason.com": {
-  "checked": "2026-11-24T07:21:05Z",
+  "checked": "2026-12-30T06:38:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "76.76.21.142",
-    "76.76.21.241"
+    "76.76.21.98",
+    "76.76.21.164"
    ],
    "aaaa": [],
    "cname": null,
@@ -2035,7 +2037,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:21:05Z",
+   "checked": "2026-12-30T06:38:07Z",
    "title": "brad dickason — creativity, intuition & life",
    "generator": null,
    "feeds": [],
@@ -2045,7 +2047,7 @@
   }
  },
  "beakerbrowser.com": {
-  "checked": "2026-11-24T07:21:08Z",
+  "checked": "2026-12-30T06:38:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2071,7 +2073,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:21:08Z",
+   "checked": "2026-12-30T06:38:10Z",
    "title": "Canlı Casino Siteleri: En iyi ve güvenilir +90 Site!",
    "generator": "Bu sitenin AMP ve CDN (İç Link) kurulumu NGY tarafından yapılmıştır.",
    "feeds": [
@@ -2092,7 +2094,7 @@
   }
  },
  "bear-writer.com": {
-  "checked": "2026-11-24T07:21:11Z",
+  "checked": "2026-12-30T06:38:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2118,7 +2120,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T07:21:11Z",
+   "checked": "2026-12-30T06:38:13Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2129,7 +2131,7 @@
   }
  },
  "bearblog.dev": {
-  "checked": "2026-11-24T07:21:42Z",
+  "checked": "2026-12-30T06:38:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2157,7 +2159,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:21:42Z",
+   "checked": "2026-12-30T06:38:45Z",
    "title": "Bear Blog",
    "generator": null,
    "feeds": [],
@@ -2167,7 +2169,7 @@
   }
  },
  "beardyguycreative.com": {
-  "checked": "2026-11-24T07:21:45Z",
+  "checked": "2026-12-30T06:38:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2191,7 +2193,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:21:45Z",
+   "checked": "2026-12-30T06:38:47Z",
    "title": "Beardy Guy Creative",
    "generator": null,
    "feeds": [],
@@ -2201,7 +2203,7 @@
   }
  },
  "beatworm.co.uk": {
-  "checked": "2026-11-24T07:21:47Z",
+  "checked": "2026-12-30T06:38:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2223,7 +2225,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:21:47Z",
+   "checked": "2026-12-30T06:38:49Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2234,7 +2236,7 @@
   }
  },
  "beautifulpixels.com": {
-  "checked": "2026-11-24T07:21:50Z",
+  "checked": "2026-12-30T06:38:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2262,7 +2264,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:21:50Z",
+   "checked": "2026-12-30T06:38:52Z",
    "title": "Site is undergoing maintenance",
    "generator": null,
    "feeds": [],
@@ -2272,7 +2274,7 @@
   }
  },
  "beautifulthings.xyz": {
-  "checked": "2026-11-24T07:21:54Z",
+  "checked": "2026-12-30T06:38:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2294,7 +2296,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:21:54Z",
+   "checked": "2026-12-30T06:38:56Z",
    "title": "Beautiful Things - 3D Objects for Apple Vision Pro",
    "generator": null,
    "feeds": [],
@@ -2304,7 +2306,7 @@
   }
  },
  "beautifultype.net": {
-  "checked": "2026-11-24T07:21:57Z",
+  "checked": "2026-12-30T06:38:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2330,9 +2332,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:21:57Z",
+   "checked": "2026-12-30T06:38:59Z",
    "title": "Home - Beautiful Type",
-   "generator": "All in One SEO (AIOSEO) 5.0.5.1",
+   "generator": "All in One SEO (AIOSEO) 5.0.7",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -2340,7 +2342,7 @@
   }
  },
  "beeminder.com": {
-  "checked": "2026-11-24T07:21:59Z",
+  "checked": "2026-12-30T06:39:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2364,7 +2366,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:21:59Z",
+   "checked": "2026-12-30T06:39:01Z",
    "title": "beeminder",
    "generator": null,
    "feeds": [],
@@ -2374,7 +2376,7 @@
   }
  },
  "beeper.com": {
-  "checked": "2026-11-24T07:22:01Z",
+  "checked": "2026-12-30T06:39:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2397,7 +2399,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:22:01Z",
+   "checked": "2026-12-30T06:39:02Z",
    "title": "Beeper - One chat app for WhatsApp, Instagram, Telegram & more",
    "generator": null,
    "feeds": [
@@ -2418,7 +2420,7 @@
   }
  },
  "beepsend.com": {
-  "checked": "2026-11-24T07:22:03Z",
+  "checked": "2026-12-30T06:39:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2441,7 +2443,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:22:03Z",
+   "checked": "2026-12-30T06:39:05Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2452,7 +2454,7 @@
   }
  },
  "beergraphs.com": {
-  "checked": "2026-11-24T07:22:03Z",
+  "checked": "2026-12-30T06:39:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2471,7 +2473,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:22:03Z",
+   "checked": "2026-12-30T06:39:05Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2518,7 +2520,7 @@
   }
  },
  "beerscribe.com": {
-  "checked": "2026-11-24T07:22:10Z",
+  "checked": "2026-12-30T06:39:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2540,7 +2542,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:22:10Z",
+   "checked": "2026-12-30T06:39:10Z",
    "title": "BeerScribe",
    "generator": "WordPress 7.1.5",
    "feeds": [
@@ -2561,7 +2563,7 @@
   }
  },
  "beets.io": {
-  "checked": "2026-11-24T07:22:15Z",
+  "checked": "2026-12-30T06:39:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2586,7 +2588,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:22:15Z",
+   "checked": "2026-12-30T06:39:14Z",
    "title": "beets: the music geek‘s media organizer",
    "generator": null,
    "feeds": [
@@ -2602,7 +2604,7 @@
   }
  },
  "beevolve.com": {
-  "checked": "2026-11-24T07:22:18Z",
+  "checked": "2026-12-30T06:39:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2624,7 +2626,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:22:18Z",
+   "checked": "2026-12-30T06:39:17Z",
    "title": "Social Media Marketing - Everything You Must Know",
    "generator": null,
    "feeds": [],
@@ -2634,7 +2636,7 @@
   }
  },
  "behance.net": {
-  "checked": "2026-11-24T07:22:21Z",
+  "checked": "2026-12-30T06:39:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2661,7 +2663,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-24T07:22:21Z",
+   "checked": "2026-12-30T06:39:20Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2672,7 +2674,7 @@
   }
  },
  "behind-the-enemy-lines.com": {
-  "checked": "2026-11-24T07:22:23Z",
+  "checked": "2026-12-30T06:39:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2698,7 +2700,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:22:23Z",
+   "checked": "2026-12-30T06:39:22Z",
    "title": "A Computer Scientist in a Business School",
    "generator": "blogger",
    "feeds": [
@@ -2721,33 +2723,36 @@
   }
  },
  "behindcompanies.com": {
-  "checked": "2026-11-24T07:22:27Z",
+  "checked": "2026-12-30T06:39:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
-   "resolves": false,
-   "a": [],
+   "resolves": true,
+   "a": [
+    "104.219.250.37",
+    "203.161.32.252"
+   ],
    "aaaa": [],
    "cname": null,
-   "ns": [],
-   "mx": false,
-   "error": "SERVFAIL"
+   "ns": [
+    "ns1.lander.d.parity.domains",
+    "ns2.lander.d.parity.domains"
+   ],
+   "mx": false
   },
   "https": {
-   "reachable": false,
-   "redirects_http": false,
-   "status": null,
-   "error": "does not resolve"
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:22:27Z",
+   "checked": "2026-12-30T06:39:25Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "does not resolve"
+   "webmention": null
   }
  },
  "beingproductive.org": {
@@ -2784,7 +2789,7 @@
   }
  },
  "bellard.org": {
-  "checked": "2026-11-24T07:22:51Z",
+  "checked": "2026-12-30T06:39:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2806,7 +2811,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:22:51Z",
+   "checked": "2026-12-30T06:39:28Z",
    "title": "Fabrice Bellard's Home Page",
    "generator": null,
    "feeds": [],
@@ -2816,7 +2821,7 @@
   }
  },
  "bemyeyes.com": {
-  "checked": "2026-11-24T07:22:56Z",
+  "checked": "2026-12-30T06:39:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2842,9 +2847,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:22:56Z",
+   "checked": "2026-12-30T06:39:33Z",
    "title": "Accessibility Technology for blind & low vision people - Be My Eyes",
-   "generator": "WordPress 7.1",
+   "generator": "WordPress 7.1.5",
    "feeds": [
     {
      "type": "rss",
@@ -2912,18 +2917,18 @@
   }
  },
  "ben.balter.com": {
-  "checked": "2026-11-24T07:22:57Z",
+  "checked": "2026-12-30T06:39:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.89.221",
-    "172.67.191.140"
+    "104.18.8.52",
+    "104.18.9.52"
    ],
    "aaaa": [
-    "2606:4700:3031::ac43:bf8c",
-    "2606:4700:3032::6815:59dd"
+    "2606:4700::6812:834",
+    "2606:4700::6812:934"
    ],
    "cname": null,
    "ns": [],
@@ -2935,9 +2940,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:22:57Z",
+   "checked": "2026-12-30T06:39:34Z",
    "title": "Ben Balter: Developer platforms and showing your work",
-   "generator": "Astro v7.4.13",
+   "generator": "Astro v7.5.3",
    "feeds": [
     {
      "type": "rss",
@@ -2959,7 +2964,7 @@
   }
  },
  "ben.gracewood.nz": {
-  "checked": "2026-11-24T07:23:00Z",
+  "checked": "2026-12-30T06:39:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -2977,7 +2982,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:23:00Z",
+   "checked": "2026-12-30T06:39:37Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -2988,18 +2993,18 @@
   }
  },
  "ben.stolovitz.com": {
-  "checked": "2026-11-24T07:23:01Z",
+  "checked": "2026-12-30T06:39:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.80.152",
-    "172.67.186.59"
+    "104.21.16.1",
+    "104.21.32.1"
    ],
    "aaaa": [
-    "2606:4700:3035::ac43:ba3b",
-    "2606:4700:3037::6815:5098"
+    "2606:4700:3030::6815:1001",
+    "2606:4700:3030::6815:2001"
    ],
    "cname": null,
    "ns": [],
@@ -3011,7 +3016,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:01Z",
+   "checked": "2026-12-30T06:39:38Z",
    "title": "Ben Stolovitz",
    "generator": "Astro v5.16.6",
    "feeds": [
@@ -3027,7 +3032,7 @@
   }
  },
  "benadam.me": {
-  "checked": "2026-11-24T07:23:04Z",
+  "checked": "2026-12-30T06:39:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3053,7 +3058,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:04Z",
+   "checked": "2026-12-30T06:39:41Z",
    "title": "Ben Adam",
    "generator": null,
    "feeds": [],
@@ -3063,7 +3068,7 @@
   }
  },
  "benholmen.com": {
-  "checked": "2026-11-24T07:23:07Z",
+  "checked": "2026-12-30T06:39:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3089,7 +3094,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:07Z",
+   "checked": "2026-12-30T06:39:44Z",
    "title": "Ben Holmen › Eau Claire, Wisconsin, USA › Web Developer & Artist",
    "generator": null,
    "feeds": [
@@ -3105,16 +3110,16 @@
   }
  },
  "benhomie.com": {
-  "checked": "2026-11-24T07:23:10Z",
+  "checked": "2026-12-30T06:39:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "172.104.57.115"
+    "172.104.171.44"
    ],
    "aaaa": [
-    "2400:8901::f03c:91ff:fed8:58c7"
+    "2400:8901::2000:a5ff:fe33:2510"
    ],
    "cname": null,
    "ns": [
@@ -3132,9 +3137,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:10Z",
-   "title": "Benhomie",
-   "generator": "WordPress 5.1.29",
+   "checked": "2026-12-30T06:39:47Z",
+   "title": "Benhomie -",
+   "generator": "All in One SEO (AIOSEO) 5.0.6.1",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -3142,7 +3147,7 @@
   }
  },
  "benhoyt.com": {
-  "checked": "2026-11-24T07:23:13Z",
+  "checked": "2026-12-30T06:39:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3172,7 +3177,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:13Z",
+   "checked": "2026-12-30T06:39:49Z",
    "title": "Ben Hoyt",
    "generator": null,
    "feeds": [],
@@ -3182,7 +3187,7 @@
   }
  },
  "benjaminaster.com": {
-  "checked": "2026-11-24T07:23:15Z",
+  "checked": "2026-12-30T06:39:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3206,7 +3211,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:15Z",
+   "checked": "2026-12-30T06:39:52Z",
    "title": "Benjamin Aster",
    "generator": null,
    "feeds": [],
@@ -3216,18 +3221,18 @@
   }
  },
  "benjamincongdon.me": {
-  "checked": "2026-11-24T07:23:18Z",
+  "checked": "2026-12-30T06:39:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.21.82",
-    "172.67.197.14"
+    "104.21.16.1",
+    "104.21.32.1"
    ],
    "aaaa": [
-    "2606:4700:3031::6815:1552",
-    "2606:4700:3035::ac43:c50e"
+    "2606:4700:3030::6815:1001",
+    "2606:4700:3030::6815:2001"
    ],
    "cname": null,
    "ns": [
@@ -3242,7 +3247,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:18Z",
+   "checked": "2026-12-30T06:39:54Z",
    "title": "Ben Congdon",
    "generator": "Hugo 0.169.0",
    "feeds": [
@@ -3254,7 +3259,7 @@
    ],
    "hcard": true,
    "rel_me": [
-    "https://benjamincongdon.me/cdn-cgi/l/email-protection#781a1d16381b17161f1c1716561c1d0e",
+    "https://benjamincongdon.me/cdn-cgi/l/email-protection#b9dbdcd7f9dad6d7deddd6d797dddccf",
     "https://github.com/bcongdon",
     "https://www.linkedin.com/in/bcongdon"
    ],
@@ -3262,7 +3267,7 @@
   }
  },
  "benjaminrossi.com": {
-  "checked": "2026-11-24T07:23:20Z",
+  "checked": "2026-12-30T06:39:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3287,7 +3292,7 @@
    "error": "connection refused"
   },
   "home": {
-   "checked": "2026-11-24T07:23:20Z",
+   "checked": "2026-12-30T06:39:57Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3298,25 +3303,20 @@
   }
  },
  "benji.org": {
-  "checked": "2026-11-24T07:23:37Z",
+  "checked": "2026-12-30T06:40:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "18.208.88.157",
-    "98.84.224.111"
+    "64.29.17.194",
+    "216.198.79.194"
    ],
-   "aaaa": [
-    "2600:1f18:16e:df01::258",
-    "2600:1f18:16e:df01::259"
-   ],
+   "aaaa": [],
    "cname": null,
    "ns": [
-    "dns1.p09.nsone.net",
-    "dns2.p09.nsone.net",
-    "dns3.p09.nsone.net",
-    "dns4.p09.nsone.net"
+    "ns1.vercel-dns.com",
+    "ns2.vercel-dns.com"
    ],
    "mx": true
   },
@@ -3326,7 +3326,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:37Z",
+   "checked": "2026-12-30T06:40:13Z",
    "title": "Benji Taylor",
    "generator": null,
    "feeds": [],
@@ -3336,7 +3336,7 @@
   }
  },
  "benkettle.xyz": {
-  "checked": "2026-11-24T07:23:40Z",
+  "checked": "2026-12-30T06:40:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3362,7 +3362,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:40Z",
+   "checked": "2026-12-30T06:40:16Z",
    "title": "Ben Kettle",
    "generator": "Hugo 0.164.0",
    "feeds": [
@@ -3433,7 +3433,7 @@
   }
  },
  "benlog.com": {
-  "checked": "2026-11-24T07:23:43Z",
+  "checked": "2026-12-30T06:40:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3459,7 +3459,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:43Z",
+   "checked": "2026-12-30T06:40:19Z",
    "title": "Benlog – technology & people",
    "generator": "WordPress.com",
    "feeds": [
@@ -3480,7 +3480,7 @@
   }
  },
  "benschwarz.github.com": {
-  "checked": "2026-11-24T07:23:46Z",
+  "checked": "2026-12-30T06:40:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3498,7 +3498,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:23:46Z",
+   "checked": "2026-12-30T06:40:21Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3509,7 +3509,7 @@
   }
  },
  "benwajdi.com": {
-  "checked": "2026-11-24T07:23:46Z",
+  "checked": "2026-12-30T06:40:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3533,7 +3533,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:46Z",
+   "checked": "2026-12-30T06:40:22Z",
    "title": "Ben A. Wajdi",
    "generator": null,
    "feeds": [],
@@ -3543,7 +3543,7 @@
   }
  },
  "beny23.github.io": {
-  "checked": "2026-11-24T07:23:50Z",
+  "checked": "2026-12-30T06:40:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3570,7 +3570,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:50Z",
+   "checked": "2026-12-30T06:40:25Z",
    "title": "Making Software | Tales about Software Engineering",
    "generator": "Hugo 0.92.0",
    "feeds": [
@@ -3588,7 +3588,7 @@
   }
  },
  "bepollen.com": {
-  "checked": "2026-11-24T07:23:52Z",
+  "checked": "2026-12-30T06:40:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3614,7 +3614,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-24T07:23:52Z",
+   "checked": "2026-12-30T06:40:28Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3625,7 +3625,7 @@
   }
  },
  "berkeleybreathed.com": {
-  "checked": "2026-11-24T07:23:54Z",
+  "checked": "2026-12-30T06:40:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3651,7 +3651,7 @@
    "status": 404
   },
   "home": {
-   "checked": "2026-11-24T07:23:54Z",
+   "checked": "2026-12-30T06:40:29Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -3694,7 +3694,7 @@
   }
  },
  "berksoft.ca": {
-  "checked": "2026-11-24T07:23:57Z",
+  "checked": "2026-12-30T06:40:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3719,7 +3719,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:23:57Z",
+   "checked": "2026-12-30T06:40:32Z",
    "title": "Welcome to Berksoft",
    "generator": "Org Mode",
    "feeds": [],
@@ -3786,7 +3786,7 @@
   }
  },
  "berry-lang.github.io": {
-  "checked": "2026-11-24T07:24:00Z",
+  "checked": "2026-12-30T06:40:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3813,7 +3813,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:00Z",
+   "checked": "2026-12-30T06:40:35Z",
    "title": "The Berry Script Language",
    "generator": null,
    "feeds": [],
@@ -3823,16 +3823,16 @@
   }
  },
  "berthub.eu": {
-  "checked": "2026-11-24T07:24:02Z",
+  "checked": "2026-12-30T06:40:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "217.100.190.174"
+    "86.82.68.237"
    ],
    "aaaa": [
-    "2001:41f0:782d::2"
+    "2a02:a440:b085:1:20d:b9ff:fe58:11f0"
    ],
    "cname": null,
    "ns": [
@@ -3847,7 +3847,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:02Z",
+   "checked": "2026-12-30T06:40:38Z",
    "title": "Bert Hubert",
    "generator": null,
    "feeds": [
@@ -3866,7 +3866,7 @@
   }
  },
  "beside.media": {
-  "checked": "2026-11-24T07:24:07Z",
+  "checked": "2026-12-30T06:40:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3889,7 +3889,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:07Z",
+   "checked": "2026-12-30T06:40:42Z",
    "title": "Live the questions. Every day.",
    "generator": null,
    "feeds": [],
@@ -3899,7 +3899,7 @@
   }
  },
  "bessey.dev": {
-  "checked": "2026-11-24T07:24:09Z",
+  "checked": "2026-12-30T06:40:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3925,7 +3925,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:09Z",
+   "checked": "2026-12-30T06:40:45Z",
    "title": "Bessey's Blog",
    "generator": null,
    "feeds": [
@@ -3941,7 +3941,7 @@
   }
  },
  "beta.catalog.works": {
-  "checked": "2026-11-24T07:24:11Z",
+  "checked": "2026-12-30T06:40:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3964,7 +3964,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:11Z",
+   "checked": "2026-12-30T06:40:47Z",
    "title": "Catalog",
    "generator": null,
    "feeds": [],
@@ -3974,7 +3974,7 @@
   }
  },
  "beta.deadmansswitch.net": {
-  "checked": "2026-11-24T07:24:13Z",
+  "checked": "2026-12-30T06:40:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -3993,7 +3993,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:24:13Z",
+   "checked": "2026-12-30T06:40:48Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4038,7 +4038,7 @@
   }
  },
  "beta.slashdot.org": {
-  "checked": "2026-11-24T07:24:13Z",
+  "checked": "2026-12-30T06:40:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4058,7 +4058,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:13Z",
+   "checked": "2026-12-30T06:40:48Z",
    "title": "Slashdot: News for nerds, stuff that matters, & software",
    "generator": null,
    "feeds": [
@@ -4076,7 +4076,7 @@
   }
  },
  "betamagic.nl": {
-  "checked": "2026-11-24T07:24:17Z",
+  "checked": "2026-12-30T06:40:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4100,7 +4100,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:17Z",
+   "checked": "2026-12-30T06:40:52Z",
    "title": "Betamagic - Welcome!",
    "generator": null,
    "feeds": [],
@@ -4112,7 +4112,7 @@
   }
  },
  "betanews.com": {
-  "checked": "2026-11-24T07:24:20Z",
+  "checked": "2026-12-30T06:40:56Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4140,7 +4140,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:20Z",
+   "checked": "2026-12-30T06:40:56Z",
    "title": "Technology News and Analysis - BetaNews",
    "generator": null,
    "feeds": [
@@ -4161,7 +4161,7 @@
   }
  },
  "betashop.com": {
-  "checked": "2026-11-24T07:24:23Z",
+  "checked": "2026-12-30T06:40:58Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4182,7 +4182,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:24:23Z",
+   "checked": "2026-12-30T06:40:58Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4193,7 +4193,7 @@
   }
  },
  "betterbundobook.com": {
-  "checked": "2026-11-24T07:24:23Z",
+  "checked": "2026-12-30T06:40:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4220,7 +4220,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:23Z",
+   "checked": "2026-12-30T06:40:59Z",
    "title": "A Day in the Life of MARLON BUNDO",
    "generator": null,
    "feeds": [],
@@ -4230,7 +4230,7 @@
   }
  },
  "betterdev.blog": {
-  "checked": "2026-11-24T07:24:27Z",
+  "checked": "2026-12-30T06:41:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4257,7 +4257,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:27Z",
+   "checked": "2026-12-30T06:41:02Z",
    "title": "Serverless on AWS | Better Dev",
    "generator": null,
    "feeds": [
@@ -4312,7 +4312,7 @@
   }
  },
  "betterworks.com": {
-  "checked": "2026-11-24T07:24:30Z",
+  "checked": "2026-12-30T06:41:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4334,7 +4334,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:30Z",
+   "checked": "2026-12-30T06:41:06Z",
    "title": "Real-Time Performance Management & Talent Intelligence | Betterworks",
    "generator": null,
    "feeds": [],
@@ -4344,7 +4344,7 @@
   }
  },
  "betula.mycorrhiza.wiki": {
-  "checked": "2026-11-24T07:24:33Z",
+  "checked": "2026-12-30T06:41:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4363,7 +4363,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:33Z",
+   "checked": "2026-12-30T06:41:08Z",
    "title": "Betula",
    "generator": null,
    "feeds": [],
@@ -4373,7 +4373,7 @@
   }
  },
  "beyondloom.com": {
-  "checked": "2026-11-24T07:24:37Z",
+  "checked": "2026-12-30T06:41:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4395,7 +4395,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:37Z",
+   "checked": "2026-12-30T06:41:13Z",
    "title": "Beyond Loom",
    "generator": null,
    "feeds": [],
@@ -4405,7 +4405,7 @@
   }
  },
  "beyondpower.io": {
-  "checked": "2026-11-24T07:24:39Z",
+  "checked": "2026-12-30T06:41:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4424,7 +4424,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:24:39Z",
+   "checked": "2026-12-30T06:41:15Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4435,7 +4435,7 @@
   }
  },
  "beza1e1.tuxen.de": {
-  "checked": "2026-11-24T07:24:39Z",
+  "checked": "2026-12-30T06:41:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4454,7 +4454,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:39Z",
+   "checked": "2026-12-30T06:41:15Z",
    "title": "Andreas Zwinkau",
    "generator": null,
    "feeds": [],
@@ -4466,15 +4466,27 @@
   }
  },
  "bgpmon.net": {
-  "checked": "2026-11-24T07:24:43Z",
+  "checked": "2026-12-30T06:41:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "54.174.159.226"
+    "65.8.27.43",
+    "65.8.27.45",
+    "65.8.27.58",
+    "65.8.27.104"
    ],
-   "aaaa": [],
+   "aaaa": [
+    "2600:9000:2123:a00:13:6b60:1cc0:93a1",
+    "2600:9000:2123:c00:13:6b60:1cc0:93a1",
+    "2600:9000:2123:1600:13:6b60:1cc0:93a1",
+    "2600:9000:2123:3600:13:6b60:1cc0:93a1",
+    "2600:9000:2123:3c00:13:6b60:1cc0:93a1",
+    "2600:9000:2123:7400:13:6b60:1cc0:93a1",
+    "2600:9000:2123:d000:13:6b60:1cc0:93a1",
+    "2600:9000:2123:ee00:13:6b60:1cc0:93a1"
+   ],
    "cname": null,
    "ns": [
     "ns-107.awsdns-13.com",
@@ -4485,20 +4497,18 @@
    "mx": true
   },
   "https": {
-   "reachable": false,
-   "redirects_http": false,
-   "status": null,
-   "error": "timeout"
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:24:43Z",
-   "title": null,
+   "checked": "2026-12-30T06:41:19Z",
+   "title": "Cisco Crosswork Cloud",
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "timeout"
+   "webmention": null
   }
  },
  "bgr.com": {
@@ -4550,16 +4560,16 @@
   }
  },
  "bhaskar-ramanasundaram.blogspot.com": {
-  "checked": "2026-11-24T07:25:14Z",
+  "checked": "2026-12-30T06:41:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.211.1"
+    "142.250.217.97"
    ],
    "aaaa": [
-    "2607:f8b0:4009:81c::2001"
+    "2607:f8b0:4009:810::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -4571,7 +4581,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:14Z",
+   "checked": "2026-12-30T06:41:20Z",
    "title": "My Thoughts - Exactly !",
    "generator": "blogger",
    "feeds": [
@@ -4629,7 +4639,7 @@
   }
  },
  "bibblelabs.com": {
-  "checked": "2026-11-24T07:25:17Z",
+  "checked": "2026-12-30T06:41:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4652,7 +4662,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:25:17Z",
+   "checked": "2026-12-30T06:41:23Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4663,7 +4673,7 @@
   }
  },
  "bicycling.com": {
-  "checked": "2026-11-24T07:25:17Z",
+  "checked": "2026-12-30T06:41:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4690,7 +4700,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:17Z",
+   "checked": "2026-12-30T06:41:23Z",
    "title": "Bicycling",
    "generator": null,
    "feeds": [
@@ -4711,7 +4721,7 @@
   }
  },
  "bigdata.2minutestreaming.com": {
-  "checked": "2026-11-24T07:25:20Z",
+  "checked": "2026-12-30T06:41:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4734,7 +4744,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:20Z",
+   "checked": "2026-12-30T06:41:25Z",
    "title": "Stanislav’s Big Data Stream | Substack",
    "generator": null,
    "feeds": [
@@ -4750,7 +4760,7 @@
   }
  },
  "biggreenegg.com": {
-  "checked": "2026-11-24T07:25:22Z",
+  "checked": "2026-12-30T06:41:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4772,7 +4782,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:22Z",
+   "checked": "2026-12-30T06:41:28Z",
    "title": "Big Green Egg | Premium Kamado Grill, Smoker, Outdoor Cooking Solution",
    "generator": null,
    "feeds": [],
@@ -4782,7 +4792,7 @@
   }
  },
  "bigmapblog.com": {
-  "checked": "2026-11-24T07:25:25Z",
+  "checked": "2026-12-30T06:41:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4804,7 +4814,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:25:25Z",
+   "checked": "2026-12-30T06:41:32Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -4815,18 +4825,18 @@
   }
  },
  "bigscreenvr.com": {
-  "checked": "2026-11-24T07:25:25Z",
+  "checked": "2026-12-30T06:41:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.21.37.53",
-    "172.67.204.199"
+    "104.21.16.1",
+    "104.21.32.1"
    ],
    "aaaa": [
-    "2606:4700:3031::ac43:ccc7",
-    "2606:4700:3032::6815:2535"
+    "2606:4700:3030::6815:1001",
+    "2606:4700:3030::6815:2001"
    ],
    "cname": null,
    "ns": [
@@ -4841,7 +4851,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:25Z",
+   "checked": "2026-12-30T06:41:32Z",
    "title": "Bigscreen Beyond 2 | The world's smallest VR headset",
    "generator": null,
    "feeds": [],
@@ -4887,16 +4897,16 @@
   }
  },
  "bigtsbge.blogspot.com": {
-  "checked": "2026-11-24T07:25:29Z",
+  "checked": "2026-12-30T06:41:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.211.1"
+    "142.250.217.97"
    ],
    "aaaa": [
-    "2607:f8b0:4009:81c::2001"
+    "2607:f8b0:4009:810::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -4908,7 +4918,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:29Z",
+   "checked": "2026-12-30T06:41:36Z",
    "title": "Big T's Big Green Egg Recipe Blog",
    "generator": "blogger",
    "feeds": [
@@ -4929,7 +4939,7 @@
   }
  },
  "bigwords.page": {
-  "checked": "2026-11-24T07:25:31Z",
+  "checked": "2026-12-30T06:41:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4955,7 +4965,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:31Z",
+   "checked": "2026-12-30T06:41:37Z",
    "title": "BIGWORDS.PAGE: Turn any screen into a sign",
    "generator": null,
    "feeds": [],
@@ -4965,7 +4975,7 @@
   }
  },
  "bikepacking.com": {
-  "checked": "2026-11-24T07:25:33Z",
+  "checked": "2026-12-30T06:41:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -4979,7 +4989,7 @@
     "ns47.worldnic.com",
     "ns48.worldnic.com"
    ],
-   "mx": true
+   "mx": false
   },
   "https": {
    "reachable": true,
@@ -4987,7 +4997,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:33Z",
+   "checked": "2026-12-30T06:41:39Z",
    "title": "BIKEPACKING.com – Bikepacking Routes, Stories, Gear, and Inspiration",
    "generator": null,
    "feeds": [
@@ -5003,7 +5013,7 @@
   }
  },
  "bikes.oobrien.com": {
-  "checked": "2026-11-24T07:25:36Z",
+  "checked": "2026-12-30T06:41:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5023,7 +5033,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'bikes.oobrien.com'"
   },
   "home": {
-   "checked": "2026-11-24T07:25:36Z",
+   "checked": "2026-12-30T06:41:42Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5034,7 +5044,7 @@
   }
  },
  "bikewalkweek.org": {
-  "checked": "2026-11-24T07:25:39Z",
+  "checked": "2026-12-30T06:41:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5057,30 +5067,40 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 403
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:39Z",
-   "title": null,
-   "generator": null,
-   "feeds": [],
+   "checked": "2026-12-30T06:41:45Z",
+   "title": "รวมคาสิโนออนไลน์ที่ดีที่สุด 2026 ถูกกฎหมาย การเงินชัวร์",
+   "generator": "WordPress 7.1.5",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.gameshub.com/feed/",
+     "title": "GamesHub » Feed"
+    },
+    {
+     "type": "rss",
+     "url": "https://www.gameshub.com/comments/feed/",
+     "title": "GamesHub » Comments Feed"
+    }
+   ],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "HTTP 403"
+   "webmention": null
   }
  },
  "bikingbrady.blogspot.com": {
-  "checked": "2026-11-24T07:25:42Z",
+  "checked": "2026-12-30T06:41:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "142.251.211.1"
+    "142.251.41.65"
    ],
    "aaaa": [
-    "2607:f8b0:4009:81c::2001"
+    "2607:f8b0:4009:810::2001"
    ],
    "cname": "blogspot.l.googleusercontent.com",
    "ns": [],
@@ -5092,7 +5112,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:42Z",
+   "checked": "2026-12-30T06:41:48Z",
    "title": "The Life and Times of Biking Brady",
    "generator": "blogger",
    "feeds": [
@@ -5115,7 +5135,7 @@
   }
  },
  "billarmstrong.photography": {
-  "checked": "2026-11-24T07:25:44Z",
+  "checked": "2026-12-30T06:41:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5134,7 +5154,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:25:44Z",
+   "checked": "2026-12-30T06:41:50Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5145,7 +5165,7 @@
   }
  },
  "billmei.net": {
-  "checked": "2026-11-24T07:25:44Z",
+  "checked": "2026-12-30T06:41:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5171,7 +5191,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:44Z",
+   "checked": "2026-12-30T06:41:50Z",
    "title": "Bill Mei",
    "generator": "Astro v7.3.8",
    "feeds": [],
@@ -5181,7 +5201,7 @@
   }
  },
  "billthelizard.com": {
-  "checked": "2026-11-24T07:25:48Z",
+  "checked": "2026-12-30T06:41:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5200,7 +5220,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:25:48Z",
+   "checked": "2026-12-30T06:41:54Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5211,7 +5231,7 @@
   }
  },
  "billwadman.com": {
-  "checked": "2026-11-24T07:25:48Z",
+  "checked": "2026-12-30T06:41:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5233,7 +5253,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:48Z",
+   "checked": "2026-12-30T06:41:54Z",
    "title": "Bill Wadman, Photographer",
    "generator": null,
    "feeds": [],
@@ -5243,7 +5263,7 @@
   }
  },
  "binpress.com": {
-  "checked": "2026-11-24T07:25:51Z",
+  "checked": "2026-12-30T06:41:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5265,7 +5285,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:25:51Z",
+   "checked": "2026-12-30T06:41:57Z",
    "title": "Bot Verification",
    "generator": null,
    "feeds": [],
@@ -5275,7 +5295,7 @@
   }
  },
  "bio-ontologies.knowledgeblog.org": {
-  "checked": "2026-11-24T07:26:00Z",
+  "checked": "2026-12-30T06:42:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5295,7 +5315,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T07:26:00Z",
+   "checked": "2026-12-30T06:42:00Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5306,13 +5326,13 @@
   }
  },
  "biopharma-reporter.com": {
-  "checked": "2026-11-24T07:26:31Z",
+  "checked": "2026-12-30T06:42:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "40.68.215.10"
+    "20.229.27.38"
    ],
    "aaaa": [],
    "cname": null,
@@ -5327,21 +5347,21 @@
   "https": {
    "reachable": true,
    "redirects_http": false,
-   "status": 410
+   "status": 404
   },
   "home": {
-   "checked": "2026-11-24T07:26:31Z",
+   "checked": "2026-12-30T06:42:32Z",
    "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null,
-   "error": "HTTP 410"
+   "error": "HTTP 404"
   }
  },
  "birchfeed.app": {
-  "checked": "2026-11-24T07:26:33Z",
+  "checked": "2026-12-30T06:42:34Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5363,7 +5383,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:26:33Z",
+   "checked": "2026-12-30T06:42:34Z",
    "title": "Birchfeed",
    "generator": null,
    "feeds": [],
@@ -5373,7 +5393,7 @@
   }
  },
  "birchtree.me": {
-  "checked": "2026-11-24T07:26:36Z",
+  "checked": "2026-12-30T06:42:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5403,9 +5423,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:26:36Z",
+   "checked": "2026-12-30T06:42:36Z",
    "title": "Birchtree",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.85",
    "feeds": [
     {
      "type": "rss",
@@ -5421,7 +5441,7 @@
   }
  },
  "birdhouseapp.com": {
-  "checked": "2026-11-24T07:26:38Z",
+  "checked": "2026-12-30T06:42:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5443,7 +5463,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:26:38Z",
+   "checked": "2026-12-30T06:42:39Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5453,7 +5473,7 @@
   }
  },
  "birdpost.com": {
-  "checked": "2026-11-24T07:26:49Z",
+  "checked": "2026-12-30T06:42:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5476,7 +5496,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:26:49Z",
+   "checked": "2026-12-30T06:42:41Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5486,7 +5506,7 @@
   }
  },
  "birds.audubon.org": {
-  "checked": "2026-11-24T07:26:50Z",
+  "checked": "2026-12-30T06:42:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5508,7 +5528,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:26:50Z",
+   "checked": "2026-12-30T06:42:42Z",
    "title": "National Audubon Society",
    "generator": null,
    "feeds": [],
@@ -5518,7 +5538,7 @@
   }
  },
  "birdwatchingdaily.com": {
-  "checked": "2026-11-24T07:26:53Z",
+  "checked": "2026-12-30T06:42:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5544,7 +5564,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:26:53Z",
+   "checked": "2026-12-30T06:42:45Z",
    "title": "BirdWatching - Your source for becoming a better birder",
    "generator": "WP Rocket 3.18",
    "feeds": [
@@ -5565,7 +5585,7 @@
   }
  },
  "bitbucket.org": {
-  "checked": "2026-11-24T07:26:56Z",
+  "checked": "2026-12-30T06:42:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5595,7 +5615,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:26:56Z",
+   "checked": "2026-12-30T06:42:49Z",
    "title": "Bitbucket Home Page",
    "generator": null,
    "feeds": [],
@@ -5605,7 +5625,7 @@
   }
  },
  "bitbytebit.substack.com": {
-  "checked": "2026-11-24T07:26:59Z",
+  "checked": "2026-12-30T06:42:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5628,7 +5648,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:26:59Z",
+   "checked": "2026-12-30T06:42:52Z",
    "title": "Bit Byte Bit | Zarar Siddiqi | Substack",
    "generator": null,
    "feeds": [
@@ -5644,7 +5664,7 @@
   }
  },
  "bitchats.app": {
-  "checked": "2026-11-24T07:27:01Z",
+  "checked": "2026-12-30T06:42:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5666,7 +5686,7 @@
    "status": 451
   },
   "home": {
-   "checked": "2026-11-24T07:27:01Z",
+   "checked": "2026-12-30T06:42:54Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5677,7 +5697,7 @@
   }
  },
  "bitclout.com": {
-  "checked": "2026-11-24T07:27:04Z",
+  "checked": "2026-12-30T06:42:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5703,7 +5723,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:27:04Z",
+   "checked": "2026-12-30T06:42:57Z",
    "title": "Welcome to BitClout",
    "generator": null,
    "feeds": [],
@@ -5713,7 +5733,7 @@
   }
  },
  "bitcoin-ring.com": {
-  "checked": "2026-11-24T07:27:07Z",
+  "checked": "2026-12-30T06:43:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5736,7 +5756,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:27:07Z",
+   "checked": "2026-12-30T06:43:00Z",
    "title": "BoltRing - The Bitcoin Payment Ring – boltring",
    "generator": null,
    "feeds": [],
@@ -5746,7 +5766,7 @@
   }
  },
  "bitcoindefense.org": {
-  "checked": "2026-11-24T07:27:09Z",
+  "checked": "2026-12-30T06:43:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5771,7 +5791,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:27:09Z",
+   "checked": "2026-12-30T06:43:03Z",
    "title": "Bitcoin Legal Defense Fund – Legal Defense By The Bitcoin Community, For The Bitcoin Community",
    "generator": null,
    "feeds": [],
@@ -5781,7 +5801,7 @@
   }
  },
  "bitcoinwatch.com": {
-  "checked": "2026-11-24T07:27:12Z",
+  "checked": "2026-12-30T06:43:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5808,7 +5828,7 @@
    "error": "network: No route to host"
   },
   "home": {
-   "checked": "2026-11-24T07:27:12Z",
+   "checked": "2026-12-30T06:43:05Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -5860,7 +5880,7 @@
   }
  },
  "bitestring.com": {
-  "checked": "2026-11-24T07:27:44Z",
+  "checked": "2026-12-30T06:43:37Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5882,21 +5902,22 @@
   },
   "https": {
    "reachable": true,
-   "redirects_http": true,
-   "status": 200
+   "redirects_http": false,
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-24T07:27:44Z",
-   "title": "Best No KYC Casinos Australia - Top Verification-Free Sites",
+   "checked": "2026-12-30T06:43:37Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   }
  },
  "bitkey.world": {
-  "checked": "2026-11-24T07:27:46Z",
+  "checked": "2026-12-30T06:43:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5921,7 +5942,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:27:46Z",
+   "checked": "2026-12-30T06:43:38Z",
    "title": "Bitcoin Self-Custody Wallet, App & Hardware | Bitkey",
    "generator": null,
    "feeds": [],
@@ -5931,7 +5952,7 @@
   }
  },
  "bitlog.com": {
-  "checked": "2026-11-24T07:27:49Z",
+  "checked": "2026-12-30T06:43:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5947,7 +5968,7 @@
     "ns-cloud-d3.googledomains.com",
     "ns-cloud-d4.googledomains.com"
    ],
-   "mx": false
+   "mx": true
   },
   "https": {
    "reachable": true,
@@ -5955,7 +5976,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:27:49Z",
+   "checked": "2026-12-30T06:43:42Z",
    "title": "Blog posts - bitlog.com",
    "generator": null,
    "feeds": [
@@ -5971,7 +5992,7 @@
   }
  },
  "bitrazor.com": {
-  "checked": "2026-11-24T07:27:52Z",
+  "checked": "2026-12-30T06:43:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -5994,7 +6015,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:27:52Z",
+   "checked": "2026-12-30T06:43:45Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -6005,7 +6026,7 @@
   }
  },
  "bitrig.app": {
-  "checked": "2026-11-24T07:27:52Z",
+  "checked": "2026-12-30T06:43:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6028,9 +6049,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:27:52Z",
+   "checked": "2026-12-30T06:43:45Z",
    "title": "Bitrig | Build and ship native Swift apps with AI",
-   "generator": "Framer 0d9ff52",
+   "generator": "Framer 7c43d76",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -6096,7 +6117,7 @@
   }
  },
  "bitsaboutmoney.com": {
-  "checked": "2026-11-24T07:27:56Z",
+  "checked": "2026-12-30T06:43:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6120,9 +6141,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:27:56Z",
+   "checked": "2026-12-30T06:43:49Z",
    "title": "Bits about Money by Patrick McKenzie (patio11)",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.85",
    "feeds": [
     {
      "type": "rss",
@@ -6141,7 +6162,7 @@
   }
  },
  "bitvise.com": {
-  "checked": "2026-11-24T07:28:00Z",
+  "checked": "2026-12-30T06:43:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6165,7 +6186,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:28:00Z",
+   "checked": "2026-12-30T06:43:52Z",
    "title": "Bitvise: SSH software for Windows | Bitvise",
    "generator": null,
    "feeds": [],
@@ -6175,7 +6196,7 @@
   }
  },
  "bitwarden.com": {
-  "checked": "2026-11-24T07:28:02Z",
+  "checked": "2026-12-30T06:43:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6200,7 +6221,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:28:02Z",
+   "checked": "2026-12-30T06:43:55Z",
    "title": "Best Password Manager for Business, Enterprise & Personal | Bitwarden | Bitwarden",
    "generator": null,
    "feeds": [],
@@ -6210,7 +6231,7 @@
   }
  },
  "bitworking.org": {
-  "checked": "2026-11-24T07:28:05Z",
+  "checked": "2026-12-30T06:43:57Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6233,7 +6254,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:28:05Z",
+   "checked": "2026-12-30T06:43:57Z",
    "title": "BitWorking",
    "generator": "Hugo 0.123.7",
    "feeds": [],
@@ -6303,7 +6324,7 @@
   }
  },
  "bjango.com": {
-  "checked": "2026-11-24T07:28:08Z",
+  "checked": "2026-12-30T06:44:00Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6325,7 +6346,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:28:08Z",
+   "checked": "2026-12-30T06:44:00Z",
    "title": "Bjango",
    "generator": null,
    "feeds": [],
@@ -6397,7 +6418,7 @@
   }
  },
  "blaag.haard.se": {
-  "checked": "2026-11-24T07:28:11Z",
+  "checked": "2026-12-30T06:44:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6416,7 +6437,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:28:11Z",
+   "checked": "2026-12-30T06:44:03Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -6427,7 +6448,7 @@
   }
  },
  "blablameter.com": {
-  "checked": "2026-11-24T07:28:11Z",
+  "checked": "2026-12-30T06:44:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6452,7 +6473,7 @@
    "error": "tls: TLSV1_ALERT_INTERNAL_ERROR"
   },
   "home": {
-   "checked": "2026-11-24T07:28:11Z",
+   "checked": "2026-12-30T06:44:03Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -6463,7 +6484,7 @@
   }
  },
  "blackboxofpm.com": {
-  "checked": "2026-11-24T07:28:15Z",
+  "checked": "2026-12-30T06:44:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6497,7 +6518,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T07:28:15Z",
+   "checked": "2026-12-30T06:44:07Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -6508,7 +6529,7 @@
   }
  },
  "blackdot.tattoo": {
-  "checked": "2026-11-24T07:34:16Z",
+  "checked": "2026-12-30T06:50:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6535,7 +6556,7 @@
    "status": 401
   },
   "home": {
-   "checked": "2026-11-24T07:34:16Z",
+   "checked": "2026-12-30T06:50:08Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -6546,7 +6567,7 @@
   }
  },
  "blackhat.com": {
-  "checked": "2026-11-24T07:34:18Z",
+  "checked": "2026-12-30T06:50:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6575,20 +6596,21 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-24T07:34:18Z",
-   "title": "Black Hat - Global Cybersecurity Events & Training",
+   "checked": "2026-12-30T06:50:11Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403 (Cloudflare challenge)"
   }
  },
  "blacksmithcoffee.com": {
-  "checked": "2026-11-24T07:34:21Z",
+  "checked": "2026-12-30T06:50:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6612,7 +6634,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:34:21Z",
+   "checked": "2026-12-30T06:50:14Z",
    "title": "Home | Blacksmith Coffee Shop & Roastery - Online Ordering",
    "generator": "Square Online",
    "feeds": [],
@@ -6656,7 +6678,7 @@
   }
  },
  "blakewatson.com": {
-  "checked": "2026-11-24T07:34:24Z",
+  "checked": "2026-12-30T06:50:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6682,7 +6704,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:34:24Z",
+   "checked": "2026-12-30T06:50:17Z",
    "title": "blakewatson.com - Homepage",
    "generator": null,
    "feeds": [
@@ -6710,13 +6732,13 @@
   }
  },
  "blamcast.net": {
-  "checked": "2026-11-24T07:34:27Z",
+  "checked": "2026-12-30T06:50:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "45.55.93.108"
+    "165.227.35.194"
    ],
    "aaaa": [],
    "cname": null,
@@ -6728,20 +6750,18 @@
    "mx": true
   },
   "https": {
-   "reachable": false,
+   "reachable": true,
    "redirects_http": true,
-   "status": null,
-   "error": "tls: certificate has expired"
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:34:27Z",
-   "title": null,
+   "checked": "2026-12-30T06:50:20Z",
+   "title": "Blamcast.net",
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "tls: certificate has expired"
+   "webmention": null
   }
  },
  "bleepingcomputer.com": {
@@ -6782,13 +6802,13 @@
   }
  },
  "blink.sh": {
-  "checked": "2026-11-24T07:34:30Z",
+  "checked": "2026-12-30T06:50:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "64.29.17.65",
+    "64.29.17.1",
     "216.198.79.65"
    ],
    "aaaa": [],
@@ -6805,7 +6825,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:34:30Z",
+   "checked": "2026-12-30T06:50:23Z",
    "title": "Blink Shell is a professional, desktop grade terminal for iOS. With Mosh & SSH clients for iOS, local UNIX tools, lightning fast and fully customizable. The best terminal for iOS and iPadOS.",
    "generator": null,
    "feeds": [],
@@ -6815,7 +6835,7 @@
   }
  },
  "blip.tv": {
-  "checked": "2026-11-24T07:34:33Z",
+  "checked": "2026-12-30T06:50:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6839,7 +6859,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:34:33Z",
+   "checked": "2026-12-30T06:50:25Z",
    "title": "Disney.com | The official home for all things Disney",
    "generator": null,
    "feeds": [],
@@ -6849,7 +6869,7 @@
   }
  },
  "blobs.app": {
-  "checked": "2026-11-24T07:34:35Z",
+  "checked": "2026-12-30T06:50:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6875,7 +6895,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:34:35Z",
+   "checked": "2026-12-30T06:50:27Z",
    "title": "SVG blob generator: organic shapes for web and apps · Blobs",
    "generator": null,
    "feeds": [],
@@ -6885,7 +6905,7 @@
   }
  },
  "block.github.io": {
-  "checked": "2026-11-24T07:34:37Z",
+  "checked": "2026-12-30T06:50:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -6912,7 +6932,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:34:37Z",
+   "checked": "2026-12-30T06:50:30Z",
    "title": "Block Open Source",
    "generator": null,
    "feeds": [],
@@ -6989,7 +7009,7 @@
   }
  },
  "blog.0x74696d.com": {
-  "checked": "2026-11-24T07:34:40Z",
+  "checked": "2026-12-30T06:50:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7012,7 +7032,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:34:40Z",
+   "checked": "2026-12-30T06:50:32Z",
    "title": "0x74696d",
    "generator": "Hugo 0.117.0",
    "feeds": [
@@ -7132,7 +7152,7 @@
   }
  },
  "blog.abhiomkar.in": {
-  "checked": "2026-11-24T07:34:43Z",
+  "checked": "2026-12-30T06:50:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7151,7 +7171,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:34:43Z",
+   "checked": "2026-12-30T06:50:35Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7162,15 +7182,15 @@
   }
  },
  "blog.aboutamazon.com": {
-  "checked": "2026-11-24T07:34:43Z",
+  "checked": "2026-12-30T06:50:35Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "23.21.28.150",
-    "34.205.204.69",
-    "100.63.246.52"
+    "3.216.77.207",
+    "35.175.12.48",
+    "184.198.52.125"
    ],
    "aaaa": [],
    "cname": "abouta-domai-b5dc6ybp7m0h-1398574914.us-east-1.elb.amazonaws.com",
@@ -7183,7 +7203,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:34:43Z",
+   "checked": "2026-12-30T06:50:35Z",
    "title": "Amazon News: Breaking news about Amazon and latest company updates",
    "generator": null,
    "feeds": [
@@ -7257,7 +7277,7 @@
   }
  },
  "blog.adambell.ca": {
-  "checked": "2026-11-24T07:34:47Z",
+  "checked": "2026-12-30T06:50:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7280,7 +7300,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:34:47Z",
+   "checked": "2026-12-30T06:50:39Z",
    "title": "Adam Bell",
    "generator": null,
    "feeds": [
@@ -7298,7 +7318,7 @@
   }
  },
  "blog.agile.ws": {
-  "checked": "2026-11-24T07:34:50Z",
+  "checked": "2026-12-30T06:50:42Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7318,7 +7338,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T07:34:50Z",
+   "checked": "2026-12-30T06:50:42Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7378,7 +7398,7 @@
   }
  },
  "blog.alexellis.io": {
-  "checked": "2026-11-24T07:35:21Z",
+  "checked": "2026-12-30T06:51:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7405,7 +7425,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:35:21Z",
+   "checked": "2026-12-30T06:51:13Z",
    "title": "Alex Ellis' Blog",
    "generator": null,
    "feeds": [
@@ -7460,7 +7480,7 @@
   }
  },
  "blog.alexmaccaw.com": {
-  "checked": "2026-11-24T07:35:24Z",
+  "checked": "2026-12-30T06:51:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7487,9 +7507,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:35:24Z",
+   "checked": "2026-12-30T06:51:16Z",
    "title": "Alex MacCaw",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.85",
    "feeds": [
     {
      "type": "rss",
@@ -7503,7 +7523,7 @@
   }
  },
  "blog.alicegoldfuss.com": {
-  "checked": "2026-11-24T07:35:26Z",
+  "checked": "2026-12-30T06:51:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7530,7 +7550,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:35:26Z",
+   "checked": "2026-12-30T06:51:19Z",
    "title": "Blog – Alice Goldfuss",
    "generator": null,
    "feeds": [
@@ -7546,7 +7566,7 @@
   }
  },
  "blog.amnestyusa.org": {
-  "checked": "2026-11-24T07:35:29Z",
+  "checked": "2026-12-30T06:51:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7569,7 +7589,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:35:29Z",
+   "checked": "2026-12-30T06:51:21Z",
    "title": "Rights Here and Now Blog | Amnesty International USA",
    "generator": null,
    "feeds": [],
@@ -7579,7 +7599,7 @@
   }
  },
  "blog.appliedcomputing.io": {
-  "checked": "2026-11-24T07:35:30Z",
+  "checked": "2026-12-30T06:51:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7602,7 +7622,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:35:30Z",
+   "checked": "2026-12-30T06:51:23Z",
    "title": "Applied Computing Research Labs | drmorr | Substack",
    "generator": null,
    "feeds": [
@@ -7618,7 +7638,7 @@
   }
  },
  "blog.aptitive.com": {
-  "checked": "2026-11-24T07:35:33Z",
+  "checked": "2026-12-30T06:51:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7637,7 +7657,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:35:33Z",
+   "checked": "2026-12-30T06:51:25Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7707,7 +7727,7 @@
   }
  },
  "blog.armory.io": {
-  "checked": "2026-11-24T07:35:33Z",
+  "checked": "2026-12-30T06:51:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7727,7 +7747,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'blog.armory.io'"
   },
   "home": {
-   "checked": "2026-11-24T07:35:33Z",
+   "checked": "2026-12-30T06:51:25Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7738,7 +7758,7 @@
   }
  },
  "blog.arpitnext.com": {
-  "checked": "2026-11-24T07:35:36Z",
+  "checked": "2026-12-30T06:51:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7756,7 +7776,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:35:36Z",
+   "checked": "2026-12-30T06:51:28Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7767,7 +7787,7 @@
   }
  },
  "blog.assembla.com": {
-  "checked": "2026-11-24T07:35:36Z",
+  "checked": "2026-12-30T06:51:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7790,9 +7810,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:35:36Z",
+   "checked": "2026-12-30T06:51:28Z",
    "title": "Blog | Assembla",
-   "generator": "Site Kit by Google 1.192.0",
+   "generator": "Site Kit by Google 1.194.0",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -7800,7 +7820,7 @@
   }
  },
  "blog.atomly.com": {
-  "checked": "2026-11-24T07:35:43Z",
+  "checked": "2026-12-30T06:51:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7820,7 +7840,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T07:35:43Z",
+   "checked": "2026-12-30T06:51:36Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7873,7 +7893,7 @@
   }
  },
  "blog.ayjay.org": {
-  "checked": "2026-11-24T07:36:14Z",
+  "checked": "2026-12-30T06:52:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7892,9 +7912,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:36:14Z",
+   "checked": "2026-12-30T06:52:07Z",
    "title": "The Homebound Symphony – Stagger onward rejoicing",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -7915,7 +7935,7 @@
   }
  },
  "blog.balancedpayments.com": {
-  "checked": "2026-11-24T07:36:18Z",
+  "checked": "2026-12-30T06:52:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7933,7 +7953,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:36:18Z",
+   "checked": "2026-12-30T06:52:11Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -7944,7 +7964,7 @@
   }
  },
  "blog.ballerina.io": {
-  "checked": "2026-11-24T07:36:18Z",
+  "checked": "2026-12-30T06:52:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -7966,7 +7986,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:36:18Z",
+   "checked": "2026-12-30T06:52:11Z",
    "title": "Blog - The Ballerina programming language",
    "generator": null,
    "feeds": [],
@@ -8019,7 +8039,7 @@
   }
  },
  "blog.basimhennawi.com": {
-  "checked": "2026-11-24T07:36:22Z",
+  "checked": "2026-12-30T06:52:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8043,7 +8063,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T07:36:22Z",
+   "checked": "2026-12-30T06:52:15Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -8054,7 +8074,7 @@
   }
  },
  "blog.benjamin-encz.de": {
-  "checked": "2026-11-24T07:36:53Z",
+  "checked": "2026-12-30T06:52:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8077,7 +8097,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'blog.benjamin-encz.de'"
   },
   "home": {
-   "checked": "2026-11-24T07:36:53Z",
+   "checked": "2026-12-30T06:52:46Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -8129,7 +8149,7 @@
   }
  },
  "blog.binaris.com": {
-  "checked": "2026-11-24T07:36:55Z",
+  "checked": "2026-12-30T06:52:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8148,7 +8168,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:36:55Z",
+   "checked": "2026-12-30T06:52:48Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -8159,7 +8179,7 @@
   }
  },
  "blog.bittorrent.com": {
-  "checked": "2026-11-24T07:36:55Z",
+  "checked": "2026-12-30T06:52:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8178,7 +8198,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:36:55Z",
+   "checked": "2026-12-30T06:52:48Z",
    "title": "BitTorrent Blog",
    "generator": null,
    "feeds": [],
@@ -8219,7 +8239,7 @@
   }
  },
  "blog.bluelinescreative.com": {
-  "checked": "2026-11-24T07:36:58Z",
+  "checked": "2026-12-30T06:52:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8238,7 +8258,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-24T07:36:58Z",
+   "checked": "2026-12-30T06:52:51Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -8249,7 +8269,7 @@
   }
  },
  "blog.brachiosoft.com": {
-  "checked": "2026-11-24T07:36:58Z",
+  "checked": "2026-12-30T06:52:51Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8272,7 +8292,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-24T07:36:58Z",
+   "checked": "2026-12-30T06:52:51Z",
    "title": "軟體考古學家 | 軟體考古學家",
    "generator": "Hugo 0.115.3",
    "feeds": [
@@ -8291,7 +8311,7 @@
   }
  },
  "blog.bradfieldcs.com": {
-  "checked": "2026-11-24T07:37:02Z",
+  "checked": "2026-12-30T06:52:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -8322,7 +8342,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-24T07:37:02Z",
+   "checked": "2026-12-30T06:52:55Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -26114,6 +26134,41 @@
      "title": "buzzneon"
     }
    ],
+   "hcard": false,
+   "rel_me": [],
+   "webmention": null
+  }
+ },
+ "buzzsprout.com": {
+  "checked": "2026-12-30T06:30:23Z",
+  "method": "enrich_hosts",
+  "version": 2,
+  "dns": {
+   "resolves": true,
+   "a": [
+    "52.84.127.2",
+    "52.84.127.81",
+    "52.84.127.82",
+    "52.84.127.101"
+   ],
+   "aaaa": [],
+   "cname": null,
+   "ns": [
+    "bill.ns.cloudflare.com",
+    "ivy.ns.cloudflare.com"
+   ],
+   "mx": true
+  },
+  "https": {
+   "reachable": true,
+   "redirects_http": true,
+   "status": 200
+  },
+  "home": {
+   "checked": "2026-12-30T06:30:23Z",
+   "title": "Free Podcast Hosting - Buzzsprout",
+   "generator": null,
+   "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null
