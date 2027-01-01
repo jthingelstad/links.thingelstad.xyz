@@ -22092,7 +22092,7 @@
   }
  },
  "bracken.wordpress.com": {
-  "checked": "2026-11-25T07:03:06Z",
+  "checked": "2027-01-01T06:30:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22112,7 +22112,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:03:06Z",
+   "checked": "2027-01-01T06:30:03Z",
    "title": "Private Site",
    "generator": null,
    "feeds": [],
@@ -22122,7 +22122,7 @@
   }
  },
  "bradbarrish.com": {
-  "checked": "2026-11-25T07:03:09Z",
+  "checked": "2027-01-01T06:30:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22144,7 +22144,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:03:09Z",
+   "checked": "2027-01-01T06:30:05Z",
    "title": "Brad Barrish",
    "generator": "Hugo 0.158.0",
    "feeds": [
@@ -22167,7 +22167,7 @@
   }
  },
  "bradburyscoffee.com": {
-  "checked": "2026-11-25T07:03:11Z",
+  "checked": "2027-01-01T06:30:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22189,8 +22189,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:03:11Z",
-   "title": null,
+   "checked": "2027-01-01T06:30:08Z",
+   "title": "Bradbury's Coffee",
    "generator": "Square Online",
    "feeds": [],
    "hcard": false,
@@ -22199,7 +22199,7 @@
   }
  },
  "bradford-delong.com": {
-  "checked": "2026-11-25T07:03:14Z",
+  "checked": "2027-01-01T06:30:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22223,7 +22223,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'bradford-delong.com'"
   },
   "home": {
-   "checked": "2026-11-25T07:03:14Z",
+   "checked": "2027-01-01T06:30:11Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -22282,7 +22282,7 @@
   }
  },
  "bradkellett.com": {
-  "checked": "2026-11-25T07:03:15Z",
+  "checked": "2027-01-01T06:30:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22308,7 +22308,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:03:15Z",
+   "checked": "2027-01-01T06:30:12Z",
    "title": "bradKELLETT",
    "generator": null,
    "feeds": [],
@@ -22318,7 +22318,7 @@
   }
  },
  "bradt.ca": {
-  "checked": "2026-11-25T07:03:18Z",
+  "checked": "2027-01-01T06:30:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22340,9 +22340,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:03:18Z",
+   "checked": "2027-01-01T06:30:15Z",
    "title": "Brad Touesnard - Founder & CEO of SpinupWP",
-   "generator": "WordPress 7.1.5",
+   "generator": "WordPress 7.2",
    "feeds": [
     {
      "type": "rss",
@@ -22366,7 +22366,7 @@
   }
  },
  "braid.news": {
-  "checked": "2026-11-25T07:03:21Z",
+  "checked": "2027-01-01T06:30:18Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22388,7 +22388,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:03:21Z",
+   "checked": "2027-01-01T06:30:18Z",
    "title": "PeeryView",
    "generator": null,
    "feeds": [],
@@ -22398,7 +22398,7 @@
   }
  },
  "brainfacts.org": {
-  "checked": "2026-11-25T07:03:24Z",
+  "checked": "2027-01-01T06:30:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22415,18 +22415,20 @@
    "mx": true
   },
   "https": {
-   "reachable": true,
+   "reachable": false,
    "redirects_http": true,
-   "status": 200
+   "status": null,
+   "error": "tls: certificate has expired"
   },
   "home": {
-   "checked": "2026-11-25T07:03:24Z",
-   "title": "BrainFacts",
+   "checked": "2027-01-01T06:30:21Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "tls: certificate has expired"
   }
  },
  "brainpickings.org": {
@@ -22474,7 +22476,7 @@
   }
  },
  "braintreepayments.com": {
-  "checked": "2026-11-25T07:03:25Z",
+  "checked": "2027-01-01T06:30:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22499,7 +22501,7 @@
    "status": 403
   },
   "home": {
-   "checked": "2026-11-25T07:03:25Z",
+   "checked": "2027-01-01T06:30:22Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -22510,7 +22512,7 @@
   }
  },
  "brandautopsy.typepad.com": {
-  "checked": "2026-11-25T07:03:28Z",
+  "checked": "2027-01-01T06:30:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22530,20 +22532,21 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-25T07:03:28Z",
-   "title": "Typepad | Network Solutions",
+   "checked": "2027-01-01T06:30:25Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403"
   }
  },
  "brandimpact.wordpress.com": {
-  "checked": "2026-11-25T07:03:29Z",
+  "checked": "2027-01-01T06:30:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22563,7 +22566,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:03:29Z",
+   "checked": "2027-01-01T06:30:26Z",
    "title": "Connection Agent | What do you need? Ask Steve!",
    "generator": "WordPress.com",
    "feeds": [
@@ -22584,7 +22587,7 @@
   }
  },
  "brandon.wang": {
-  "checked": "2026-11-25T07:03:32Z",
+  "checked": "2027-01-01T06:30:29Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22610,7 +22613,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:03:32Z",
+   "checked": "2027-01-01T06:30:29Z",
    "title": "Brandon Wang | Entrepreneur, engineering leader, & optimist",
    "generator": null,
    "feeds": [],
@@ -22620,7 +22623,7 @@
   }
  },
  "brandonsmith.ninja": {
-  "checked": "2026-11-25T07:03:36Z",
+  "checked": "2027-01-01T06:30:32Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22643,7 +22646,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-25T07:03:36Z",
+   "checked": "2027-01-01T06:30:32Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -22654,7 +22657,7 @@
   }
  },
  "brandur.org": {
-  "checked": "2026-11-25T07:04:07Z",
+  "checked": "2027-01-01T06:31:03Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22666,14 +22669,14 @@
     "99.84.203.80"
    ],
    "aaaa": [
-    "2600:9000:20c5:0:b:ff4a:3880:93a1",
-    "2600:9000:20c5:1e00:b:ff4a:3880:93a1",
-    "2600:9000:20c5:4400:b:ff4a:3880:93a1",
-    "2600:9000:20c5:5800:b:ff4a:3880:93a1",
-    "2600:9000:20c5:7e00:b:ff4a:3880:93a1",
-    "2600:9000:20c5:8400:b:ff4a:3880:93a1",
-    "2600:9000:20c5:ba00:b:ff4a:3880:93a1",
-    "2600:9000:20c5:ea00:b:ff4a:3880:93a1"
+    "2600:9000:20c5:800:b:ff4a:3880:93a1",
+    "2600:9000:20c5:2e00:b:ff4a:3880:93a1",
+    "2600:9000:20c5:3400:b:ff4a:3880:93a1",
+    "2600:9000:20c5:3e00:b:ff4a:3880:93a1",
+    "2600:9000:20c5:5600:b:ff4a:3880:93a1",
+    "2600:9000:20c5:6e00:b:ff4a:3880:93a1",
+    "2600:9000:20c5:7800:b:ff4a:3880:93a1",
+    "2600:9000:20c5:cc00:b:ff4a:3880:93a1"
    ],
    "cname": null,
    "ns": [
@@ -22688,7 +22691,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:04:07Z",
+   "checked": "2027-01-01T06:31:03Z",
    "title": "Home — brandur.org",
    "generator": null,
    "feeds": [
@@ -22827,7 +22830,7 @@
   }
  },
  "braythwayt.com": {
-  "checked": "2026-11-25T07:04:10Z",
+  "checked": "2027-01-01T06:31:06Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22853,7 +22856,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:04:10Z",
+   "checked": "2027-01-01T06:31:06Z",
    "title": "Reginald Braithwaite",
    "generator": null,
    "feeds": [],
@@ -22863,7 +22866,7 @@
   }
  },
  "breaker101.com": {
-  "checked": "2026-11-25T07:04:12Z",
+  "checked": "2027-01-01T06:31:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22889,7 +22892,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:04:12Z",
+   "checked": "2027-01-01T06:31:08Z",
    "title": "Home | Hacker101",
    "generator": "Jekyll v3.10.0",
    "feeds": [],
@@ -22899,7 +22902,7 @@
   }
  },
  "breakermag.com": {
-  "checked": "2026-11-25T07:04:13Z",
+  "checked": "2027-01-01T06:31:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22925,7 +22928,7 @@
    "status": 404
   },
   "home": {
-   "checked": "2026-11-25T07:04:13Z",
+   "checked": "2027-01-01T06:31:09Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -22936,7 +22939,7 @@
   }
  },
  "breakthroughideas.org": {
-  "checked": "2026-11-25T07:04:25Z",
+  "checked": "2027-01-01T06:31:11Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22959,7 +22962,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:04:25Z",
+   "checked": "2027-01-01T06:31:11Z",
    "title": "MN Cup | Minnesota Carlson",
    "generator": "Drupal 11 (https://www.drupal.org)",
    "feeds": [],
@@ -22969,7 +22972,7 @@
   }
  },
  "breck-mckye.com": {
-  "checked": "2026-11-25T07:04:29Z",
+  "checked": "2027-01-01T06:31:15Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -22996,7 +22999,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:04:29Z",
+   "checked": "2027-01-01T06:31:15Z",
    "title": "Developing Opinions | Jimmy Breck-McKye",
    "generator": null,
    "feeds": [
@@ -23045,7 +23048,7 @@
   }
  },
  "brendanlong.com": {
-  "checked": "2026-11-25T07:04:31Z",
+  "checked": "2027-01-01T06:31:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23071,7 +23074,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:04:31Z",
+   "checked": "2027-01-01T06:31:17Z",
    "title": "Top Posts - Brendan Long",
    "generator": null,
    "feeds": [
@@ -23127,7 +23130,7 @@
   }
  },
  "brennancenter.org": {
-  "checked": "2026-11-25T07:04:32Z",
+  "checked": "2027-01-01T06:31:19Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23153,7 +23156,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:04:32Z",
+   "checked": "2027-01-01T06:31:19Z",
    "title": "Brennan Center for Justice",
    "generator": "Drupal 11 (https://www.drupal.org)",
    "feeds": [],
@@ -23163,7 +23166,7 @@
   }
  },
  "brenthaven.com": {
-  "checked": "2026-11-25T07:04:33Z",
+  "checked": "2027-01-01T06:31:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23189,9 +23192,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:04:33Z",
+   "checked": "2027-01-01T06:31:20Z",
    "title": "Brenthaven - iPad Cases, MacBook Cases, Headphones, Cable-Free Charging",
-   "generator": "Site Kit by Google 1.191.0",
+   "generator": "Site Kit by Google 1.193.0",
    "feeds": [
     {
      "type": "rss",
@@ -23210,7 +23213,7 @@
   }
  },
  "brentozar.com": {
-  "checked": "2026-11-25T07:04:36Z",
+  "checked": "2027-01-01T06:31:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23235,9 +23238,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:04:36Z",
+   "checked": "2027-01-01T06:31:24Z",
    "title": "Brent Ozar Unlimited - SQL Server Consulting and Training",
-   "generator": "Site Kit by Google 1.192.0",
+   "generator": "Site Kit by Google 1.194.0",
    "feeds": [
     {
      "type": "rss",
@@ -23256,7 +23259,7 @@
   }
  },
  "bresink.com": {
-  "checked": "2026-11-25T07:04:38Z",
+  "checked": "2027-01-01T06:31:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23278,7 +23281,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:04:38Z",
+   "checked": "2027-01-01T06:31:27Z",
    "title": "Marcel Bresink Software-Systeme",
    "generator": null,
    "feeds": [],
@@ -23409,7 +23412,7 @@
   }
  },
  "brewhouse.io": {
-  "checked": "2026-11-25T07:04:42Z",
+  "checked": "2027-01-01T06:31:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23432,7 +23435,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-25T07:04:42Z",
+   "checked": "2027-01-01T06:31:30Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -23443,7 +23446,7 @@
   }
  },
  "brewingtv.com": {
-  "checked": "2026-11-25T07:05:00Z",
+  "checked": "2027-01-01T06:31:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23466,7 +23469,7 @@
    "error": "tls: Hostname mismatch, certificate is not valid for 'brewingtv.com'"
   },
   "home": {
-   "checked": "2026-11-25T07:05:00Z",
+   "checked": "2027-01-01T06:31:48Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -23477,7 +23480,7 @@
   }
  },
  "brewmethods.com": {
-  "checked": "2026-11-25T07:05:02Z",
+  "checked": "2027-01-01T06:31:50Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23501,7 +23504,7 @@
    "status": 500
   },
   "home": {
-   "checked": "2026-11-25T07:05:02Z",
+   "checked": "2027-01-01T06:31:50Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -23512,18 +23515,18 @@
   }
  },
  "brewpony.com": {
-  "checked": "2026-11-25T07:05:49Z",
+  "checked": "2027-01-01T06:32:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "195.35.60.100",
-    "212.1.212.184"
+    "147.79.72.105",
+    "147.79.79.48"
    ],
    "aaaa": [
-    "2a02:4780:1d:da5e:db5e:b1ff:ac84:de00",
-    "2a02:4780:21:e110:dddb:f827:20df:f8ae"
+    "2a02:4780:4a:193c:8e1f:f948:4f31:5346",
+    "2a02:4780:4d:c2bb:b281:f0d3:d272:4ae9"
    ],
    "cname": null,
    "ns": [
@@ -23538,7 +23541,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:05:49Z",
+   "checked": "2027-01-01T06:32:33Z",
    "title": "Brewpony™ Your Online Matcha & Coffee Shop",
    "generator": null,
    "feeds": [],
@@ -23548,7 +23551,7 @@
   }
  },
  "brianchristner.io": {
-  "checked": "2026-11-25T07:05:52Z",
+  "checked": "2027-01-01T06:32:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23576,9 +23579,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:05:52Z",
+   "checked": "2027-01-01T06:32:36Z",
    "title": "BrianChristner.io - I Build Products, Share Ideas, and crash Mountain Bikes",
-   "generator": "Ghost 6.79",
+   "generator": "Ghost 6.85",
    "feeds": [
     {
      "type": "rss",
@@ -23592,13 +23595,13 @@
   }
  },
  "briankoberlein.com": {
-  "checked": "2026-11-25T07:05:55Z",
+  "checked": "2027-01-01T06:32:39Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "104.198.14.52"
+    "75.2.60.5"
    ],
    "aaaa": [],
    "cname": null,
@@ -23614,7 +23617,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:05:55Z",
+   "checked": "2027-01-01T06:32:39Z",
    "title": "Brian Koberlein",
    "generator": "Brian Koberlein",
    "feeds": [
@@ -23630,7 +23633,7 @@
   }
  },
  "brianschrader.com": {
-  "checked": "2026-11-25T07:05:58Z",
+  "checked": "2027-01-01T06:32:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23657,7 +23660,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:05:58Z",
+   "checked": "2027-01-01T06:32:41Z",
    "title": "BiteofanApple",
    "generator": null,
    "feeds": [
@@ -23680,39 +23683,33 @@
   }
  },
  "brickit.app": {
-  "checked": "2026-11-25T07:06:01Z",
+  "checked": "2027-01-01T06:32:45Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "216.239.32.21",
-    "216.239.34.21",
-    "216.239.36.21",
-    "216.239.38.21"
+    "104.21.42.247",
+    "172.67.213.222"
    ],
    "aaaa": [
-    "2001:4860:4802:32::15",
-    "2001:4860:4802:34::15",
-    "2001:4860:4802:36::15",
-    "2001:4860:4802:38::15"
+    "2606:4700:3031::6815:2af7",
+    "2606:4700:3031::ac43:d5de"
    ],
    "cname": null,
    "ns": [
-    "ns-cloud-d1.googledomains.com",
-    "ns-cloud-d2.googledomains.com",
-    "ns-cloud-d3.googledomains.com",
-    "ns-cloud-d4.googledomains.com"
+    "aitana.ns.cloudflare.com",
+    "eoin.ns.cloudflare.com"
    ],
    "mx": true
   },
   "https": {
    "reachable": true,
-   "redirects_http": true,
+   "redirects_http": false,
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:01Z",
+   "checked": "2027-01-01T06:32:45Z",
    "title": "Brickit — Build new creations from your good old bricks",
    "generator": null,
    "feeds": [],
@@ -23722,7 +23719,7 @@
   }
  },
  "bridge.grumpy-troll.org": {
-  "checked": "2026-11-25T07:06:03Z",
+  "checked": "2027-01-01T06:32:46Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23734,14 +23731,14 @@
     "65.8.27.112"
    ],
    "aaaa": [
-    "2600:9000:2123:6e00:7:1080:8580:93a1",
+    "2600:9000:2123:1a00:7:1080:8580:93a1",
+    "2600:9000:2123:1c00:7:1080:8580:93a1",
     "2600:9000:2123:7000:7:1080:8580:93a1",
-    "2600:9000:2123:8000:7:1080:8580:93a1",
-    "2600:9000:2123:8800:7:1080:8580:93a1",
-    "2600:9000:2123:9a00:7:1080:8580:93a1",
-    "2600:9000:2123:d400:7:1080:8580:93a1",
-    "2600:9000:2123:e800:7:1080:8580:93a1",
-    "2600:9000:2123:ea00:7:1080:8580:93a1"
+    "2600:9000:2123:9400:7:1080:8580:93a1",
+    "2600:9000:2123:9c00:7:1080:8580:93a1",
+    "2600:9000:2123:ec00:7:1080:8580:93a1",
+    "2600:9000:2123:f600:7:1080:8580:93a1",
+    "2600:9000:2123:fa00:7:1080:8580:93a1"
    ],
    "cname": "d1wnxzj9i22oeu.cloudfront.net",
    "ns": [],
@@ -23753,7 +23750,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:03Z",
+   "checked": "2027-01-01T06:32:46Z",
    "title": "The Grumpy Troll",
    "generator": "https://gohugo.io/",
    "feeds": [
@@ -23832,7 +23829,7 @@
   }
  },
  "bridgetkromhout.github.io": {
-  "checked": "2026-11-25T07:06:06Z",
+  "checked": "2027-01-01T06:32:49Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23859,7 +23856,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:06Z",
+   "checked": "2027-01-01T06:32:49Z",
    "title": "Bridget Kromhout |",
    "generator": "Hugo 0.62.2",
    "feeds": [
@@ -23875,7 +23872,7 @@
   }
  },
  "brightball.com": {
-  "checked": "2026-11-25T07:06:10Z",
+  "checked": "2027-01-01T06:32:53Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23903,7 +23900,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:10Z",
+   "checked": "2027-01-01T06:32:53Z",
    "title": "Brightball | Barry Jones on Security, DevOps, and Elixir",
    "generator": null,
    "feeds": [
@@ -23955,7 +23952,7 @@
   }
  },
  "brink.dev": {
-  "checked": "2026-11-25T07:06:12Z",
+  "checked": "2027-01-01T06:32:55Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -23982,7 +23979,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:12Z",
+   "checked": "2027-01-01T06:32:55Z",
    "title": "Brink",
    "generator": null,
    "feeds": [],
@@ -23992,18 +23989,18 @@
   }
  },
  "britainexpress.com": {
-  "checked": "2026-11-25T07:06:15Z",
+  "checked": "2027-01-01T06:32:58Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "191.101.104.175",
-    "195.35.60.56"
+    "145.223.124.237",
+    "147.79.79.174"
    ],
    "aaaa": [
-    "2a02:4780:1e:26be:3b69:cb6:ffd8:3e7",
-    "2a02:4780:21:3055:19ef:ef68:5b57:71dc"
+    "2a02:4780:4b:df9d:e704:b2cd:fad6:94f6",
+    "2a02:4780:4c:50a9:5685:6093:8e5b:32c9"
    ],
    "cname": null,
    "ns": [
@@ -24018,7 +24015,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:15Z",
+   "checked": "2027-01-01T06:32:58Z",
    "title": "UK travel and heritage - Britain Express UK travel guide",
    "generator": null,
    "feeds": [],
@@ -24028,16 +24025,16 @@
   }
  },
  "bro.org": {
-  "checked": "2026-11-25T07:06:18Z",
+  "checked": "2027-01-01T06:33:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "13.226.53.7",
-    "13.226.53.13",
-    "13.226.53.17",
-    "13.226.53.48"
+    "18.160.102.5",
+    "18.160.102.21",
+    "18.160.102.95",
+    "18.160.102.121"
    ],
    "aaaa": [],
    "cname": null,
@@ -24055,7 +24052,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:18Z",
+   "checked": "2027-01-01T06:33:02Z",
    "title": "Zeek: The Open Source Network Monitor",
    "generator": null,
    "feeds": [
@@ -24076,7 +24073,7 @@
   }
  },
  "brockerhoff.net": {
-  "checked": "2026-11-25T07:06:20Z",
+  "checked": "2027-01-01T06:33:04Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24101,7 +24098,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:20Z",
+   "checked": "2027-01-01T06:33:04Z",
    "title": "Rainer Brockerhoff - Finely crafted software for the Macintosh",
    "generator": null,
    "feeds": [
@@ -24117,7 +24114,7 @@
   }
  },
  "brokenrecordpodcast.com": {
-  "checked": "2026-11-25T07:06:26Z",
+  "checked": "2027-01-01T06:33:10Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24139,7 +24136,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:26Z",
+   "checked": "2027-01-01T06:33:10Z",
    "title": "Broken Record Podcast - Rick Rubin and Malcolm Gladwell Music Podcast",
    "generator": null,
    "feeds": [],
@@ -24149,7 +24146,7 @@
   }
  },
  "bronnieware.com": {
-  "checked": "2026-11-25T07:06:29Z",
+  "checked": "2027-01-01T06:33:13Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24171,7 +24168,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:29Z",
+   "checked": "2027-01-01T06:33:13Z",
    "title": "Bronnie Ware",
    "generator": "WordPress 7.1.5",
    "feeds": [
@@ -24187,7 +24184,7 @@
   }
  },
  "brookehatton.com": {
-  "checked": "2026-11-25T07:06:32Z",
+  "checked": "2027-01-01T06:33:16Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24213,7 +24210,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:32Z",
+   "checked": "2027-01-01T06:33:16Z",
    "title": "Brooke Hatton",
    "generator": null,
    "feeds": [
@@ -24225,7 +24222,7 @@
    ],
    "hcard": false,
    "rel_me": [
-    "https://brookehatton.com/cdn-cgi/l/email-protection#c1a9a0b5b5aeafefa3b3aeaeaaa481aca4efa2aeac",
+    "https://brookehatton.com/cdn-cgi/l/email-protection#650d0411110a0b4b07170a0a0e002508004b060a08",
     "https://github.com/Brookke",
     "https://www.linkedin.com/in/brooke-h-68374895"
    ],
@@ -24233,18 +24230,18 @@
   }
  },
  "brooker.co.za": {
-  "checked": "2026-11-25T07:06:33Z",
+  "checked": "2027-01-01T06:33:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "52.70.169.206",
-    "52.204.133.41"
+    "34.192.241.245",
+    "98.91.158.39"
    ],
    "aaaa": [
-    "2600:1f18:6c6:3d00:e1b9:9bb2:ab82:f3e7",
-    "2600:1f18:6c6:3d01:5589:35e1:27fd:f4ff"
+    "2600:1f18:6c6:3d00:7967:c213:bb06:54f7",
+    "2600:1f18:6c6:3d01:bbaa:662e:a74:4299"
    ],
    "cname": null,
    "ns": [
@@ -24261,8 +24258,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:33Z",
-   "title": "Welcome to nginx!",
+   "checked": "2027-01-01T06:33:17Z",
+   "title": null,
    "generator": null,
    "feeds": [],
    "hcard": false,
@@ -24271,7 +24268,7 @@
   }
  },
  "brooks.team": {
-  "checked": "2026-11-25T07:06:36Z",
+  "checked": "2027-01-01T06:33:20Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24303,7 +24300,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:36Z",
+   "checked": "2027-01-01T06:33:20Z",
    "title": "Ben Brooks",
    "generator": null,
    "feeds": [],
@@ -24359,7 +24356,7 @@
   }
  },
  "brow.sh": {
-  "checked": "2026-11-25T07:06:38Z",
+  "checked": "2027-01-01T06:33:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24386,7 +24383,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:38Z",
+   "checked": "2027-01-01T06:33:22Z",
    "title": "Browsh",
    "generator": null,
    "feeds": [
@@ -24402,7 +24399,7 @@
   }
  },
  "browser.kagi.com": {
-  "checked": "2026-11-25T07:06:39Z",
+  "checked": "2027-01-01T06:33:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24423,7 +24420,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:39Z",
+   "checked": "2027-01-01T06:33:23Z",
    "title": "Orion Browser by Kagi",
    "generator": null,
    "feeds": [],
@@ -24433,7 +24430,7 @@
   }
  },
  "browsermcp.io": {
-  "checked": "2026-11-25T07:06:42Z",
+  "checked": "2027-01-01T06:33:26Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24451,7 +24448,7 @@
     "margot.ns.cloudflare.com",
     "shane.ns.cloudflare.com"
    ],
-   "mx": false
+   "mx": true
   },
   "https": {
    "reachable": true,
@@ -24459,7 +24456,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:42Z",
+   "checked": "2027-01-01T06:33:26Z",
    "title": "Browser MCP - Let AI use your real browser",
    "generator": null,
    "feeds": [
@@ -24475,7 +24472,7 @@
   }
  },
  "browsertoolkit.com": {
-  "checked": "2026-11-25T07:06:43Z",
+  "checked": "2027-01-01T06:33:28Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24497,7 +24494,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:43Z",
+   "checked": "2027-01-01T06:33:28Z",
    "title": "やれるアプリおすすめランキング！女性編集部が会員数と安全性で比較【2026年】",
    "generator": null,
    "feeds": [],
@@ -24507,7 +24504,7 @@
   }
  },
  "brusselstimes.com": {
-  "checked": "2026-11-25T07:06:48Z",
+  "checked": "2027-01-01T06:33:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24529,7 +24526,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:48Z",
+   "checked": "2027-01-01T06:33:33Z",
    "title": "The Brussels Times",
    "generator": null,
    "feeds": [],
@@ -24539,7 +24536,7 @@
   }
  },
  "brutalist-web.design": {
-  "checked": "2026-11-25T07:06:54Z",
+  "checked": "2027-01-01T06:33:38Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24566,7 +24563,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:54Z",
+   "checked": "2027-01-01T06:33:38Z",
    "title": "Brutalist Web Design",
    "generator": null,
    "feeds": [],
@@ -24576,7 +24573,7 @@
   }
  },
  "bryanbraun.com": {
-  "checked": "2026-11-25T07:06:57Z",
+  "checked": "2027-01-01T06:33:40Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24602,7 +24599,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:06:57Z",
+   "checked": "2027-01-01T06:33:40Z",
    "title": "Bryan Braun - Frontend Developer",
    "generator": null,
    "feeds": [
@@ -24662,7 +24659,7 @@
   }
  },
  "bti360.com": {
-  "checked": "2026-11-25T07:07:01Z",
+  "checked": "2027-01-01T06:33:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24687,7 +24684,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:01Z",
+   "checked": "2027-01-01T06:33:44Z",
    "title": "BTI360 | We Deliver Great Software Fast",
    "generator": null,
    "feeds": [
@@ -24703,7 +24700,7 @@
   }
  },
  "bubbles.town": {
-  "checked": "2026-11-25T07:07:04Z",
+  "checked": "2027-01-01T06:33:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24729,7 +24726,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:04Z",
+   "checked": "2027-01-01T06:33:48Z",
    "title": "Bubbles",
    "generator": null,
    "feeds": [
@@ -24835,7 +24832,7 @@
   }
  },
  "budibase.com": {
-  "checked": "2026-11-25T07:07:08Z",
+  "checked": "2027-01-01T06:33:52Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24863,7 +24860,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:08Z",
+   "checked": "2027-01-01T06:33:52Z",
    "title": "Budibase | Open source platform for enterprise processes",
    "generator": "Astro v7.4.12",
    "feeds": [
@@ -24879,7 +24876,7 @@
   }
  },
  "bugs.launchpad.net": {
-  "checked": "2026-11-25T07:07:10Z",
+  "checked": "2027-01-01T06:33:54Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24902,7 +24899,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:10Z",
+   "checked": "2027-01-01T06:33:54Z",
    "title": "Launchpad Bugs",
    "generator": null,
    "feeds": [],
@@ -24912,7 +24909,7 @@
   }
  },
  "bugs2.alvenda.com": {
-  "checked": "2026-11-25T07:07:14Z",
+  "checked": "2027-01-01T06:33:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24935,7 +24932,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:14Z",
+   "checked": "2027-01-01T06:33:59Z",
    "title": "Domain Default page",
    "generator": null,
    "feeds": [],
@@ -24945,7 +24942,7 @@
   }
  },
  "builder.io": {
-  "checked": "2026-11-25T07:07:16Z",
+  "checked": "2027-01-01T06:34:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -24968,21 +24965,10 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:16Z",
-   "title": "Builder.io: Collaborative Platform to Build With AI Agents",
+   "checked": "2027-01-01T06:34:02Z",
+   "title": null,
    "generator": null,
-   "feeds": [
-    {
-     "type": "rss",
-     "url": "https://www.builder.io/blog/feed/xml",
-     "title": "RSS Feed for the Builder.io blog"
-    },
-    {
-     "type": "atom",
-     "url": "https://www.builder.io/blog/feed/atom",
-     "title": "RSS Feed for the Builder.io blog"
-    }
-   ],
+   "feeds": [],
    "hcard": false,
    "rel_me": [],
    "webmention": null
@@ -25035,7 +25021,7 @@
   }
  },
  "builtbywords.substack.com": {
-  "checked": "2026-11-25T07:07:19Z",
+  "checked": "2027-01-01T06:34:04Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25058,7 +25044,7 @@
    "status": 404
   },
   "home": {
-   "checked": "2026-11-25T07:07:19Z",
+   "checked": "2027-01-01T06:34:04Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -25069,7 +25055,7 @@
   }
  },
  "builtin.com": {
-  "checked": "2026-11-25T07:07:21Z",
+  "checked": "2027-01-01T06:34:07Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25095,7 +25081,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:21Z",
+   "checked": "2027-01-01T06:34:07Z",
    "title": "Built In: Job Search & Company Research",
    "generator": null,
    "feeds": [],
@@ -25105,7 +25091,7 @@
   }
  },
  "bulletproof.com": {
-  "checked": "2026-11-25T07:07:24Z",
+  "checked": "2027-01-01T06:34:09Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25127,7 +25113,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:24Z",
+   "checked": "2027-01-01T06:34:09Z",
    "title": "Bulletproof Coffee, MCT Oil & Collagen | Shop Bulletproof",
    "generator": null,
    "feeds": [],
@@ -25137,7 +25123,7 @@
   }
  },
  "bunches.chat": {
-  "checked": "2026-11-25T07:07:27Z",
+  "checked": "2027-01-01T06:34:12Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25159,7 +25145,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:27Z",
+   "checked": "2027-01-01T06:34:12Z",
    "title": "bunches.chat",
    "generator": null,
    "feeds": [],
@@ -25216,13 +25202,14 @@
   }
  },
  "buoyant.io": {
-  "checked": "2026-11-25T07:07:29Z",
+  "checked": "2027-01-01T06:34:14Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "198.202.211.1"
+    "104.21.15.129",
+    "172.67.162.161"
    ],
    "aaaa": [],
    "cname": null,
@@ -25238,9 +25225,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:29Z",
+   "checked": "2027-01-01T06:34:14Z",
    "title": "Self-Hosted AI Inference and Linkerd Service Mesh | Buoyant",
-   "generator": null,
+   "generator": "Hugo 0.171.0",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -25248,7 +25235,7 @@
   }
  },
  "burk.io": {
-  "checked": "2026-11-25T07:07:31Z",
+  "checked": "2027-01-01T06:34:17Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25274,9 +25261,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:31Z",
+   "checked": "2027-01-01T06:34:17Z",
    "title": "raaaaad.com",
-   "generator": "Ghost 6.78",
+   "generator": "Ghost 6.85",
    "feeds": [
     {
      "type": "rss",
@@ -25292,14 +25279,14 @@
   }
  },
  "burnenergyjournal.tumblr.com": {
-  "checked": "2026-11-25T07:07:36Z",
+  "checked": "2027-01-01T06:34:22Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "74.114.154.18",
-    "74.114.154.22"
+    "66.6.44.67",
+    "66.6.44.69"
    ],
    "aaaa": [],
    "cname": null,
@@ -25309,21 +25296,26 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 403
+   "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:36Z",
+   "checked": "2027-01-01T06:34:22Z",
    "title": null,
    "generator": null,
-   "feeds": [],
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://burnenergyjournal.tumblr.com/rss",
+     "title": null
+    }
+   ],
    "hcard": false,
    "rel_me": [],
-   "webmention": null,
-   "error": "HTTP 403"
+   "webmention": null
   }
  },
  "business.ticketmaster.com": {
-  "checked": "2026-11-25T07:07:39Z",
+  "checked": "2027-01-01T06:34:24Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25343,7 +25335,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:39Z",
+   "checked": "2027-01-01T06:34:24Z",
    "title": "Home - Ticketmaster Business",
    "generator": null,
    "feeds": [
@@ -25574,7 +25566,7 @@
   }
  },
  "busy.bar": {
-  "checked": "2026-11-25T07:07:41Z",
+  "checked": "2027-01-01T06:34:27Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25602,7 +25594,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:41Z",
+   "checked": "2027-01-01T06:34:27Z",
    "title": "BUSY Bar — Productivity Multi-tool Device with an LED pixel screen",
    "generator": null,
    "feeds": [],
@@ -25612,14 +25604,14 @@
   }
  },
  "busymac.com": {
-  "checked": "2026-11-25T07:07:44Z",
+  "checked": "2027-01-01T06:34:30Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
    "resolves": true,
    "a": [
-    "98.95.199.131",
-    "107.20.150.51"
+    "34.195.4.77",
+    "184.198.77.150"
    ],
    "aaaa": [],
    "cname": null,
@@ -25637,8 +25629,8 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:44Z",
-   "title": "Calendar App for Mac and iPhone with Tasks and Smart Filters | BusyCal | BusyCal & BusyContacts",
+   "checked": "2027-01-01T06:34:30Z",
+   "title": "Calendar App for Mac and iPhone with Tasks and Smart Filters | BusyCal | BusyMac",
    "generator": "Docusaurus v3.10.2",
    "feeds": [],
    "hcard": false,
@@ -25647,7 +25639,7 @@
   }
  },
  "busysimulator.com": {
-  "checked": "2026-11-25T07:07:47Z",
+  "checked": "2027-01-01T06:34:33Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25673,7 +25665,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:07:47Z",
+   "checked": "2027-01-01T06:34:33Z",
    "title": "Busy Simulator",
    "generator": null,
    "feeds": [],
@@ -25683,7 +25675,7 @@
   }
  },
  "buttercup.pw": {
-  "checked": "2026-11-25T07:07:49Z",
+  "checked": "2027-01-01T06:34:36Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25710,7 +25702,7 @@
    "status": 503
   },
   "home": {
-   "checked": "2026-11-25T07:07:49Z",
+   "checked": "2027-01-01T06:34:36Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -25835,7 +25827,7 @@
   }
  },
  "buygpi.com": {
-  "checked": "2026-11-25T07:08:13Z",
+  "checked": "2027-01-01T06:34:59Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25858,7 +25850,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:08:13Z",
+   "checked": "2027-01-01T06:34:59Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -25868,7 +25860,7 @@
   }
  },
  "buytaert.net": {
-  "checked": "2026-11-25T07:08:14Z",
+  "checked": "2027-01-01T06:35:01Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -25894,7 +25886,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:08:14Z",
+   "checked": "2027-01-01T06:35:01Z",
    "title": "On digital experiences, Open Source, Open Web, Drupal, and our digital future | Dries Buytaert",
    "generator": "Drupal 11 (https://www.drupal.org)",
    "feeds": [
@@ -26083,7 +26075,7 @@
   }
  },
  "buzzneon.com": {
-  "checked": "2026-11-25T07:08:16Z",
+  "checked": "2027-01-01T06:35:02Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -26106,14 +26098,14 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:08:16Z",
-   "title": "buzzneon | buzzneon",
-   "generator": "Hugo 0.138.0",
+   "checked": "2027-01-01T06:35:02Z",
+   "title": "Buzzneon",
+   "generator": null,
    "feeds": [
     {
-     "type": "rss",
-     "url": "https://buzzneon.com/index.xml",
-     "title": "buzzneon"
+     "type": "atom",
+     "url": "https://buzzneon.com/feed.atom",
+     "title": "Buzzneon"
     }
    ],
    "hcard": false,
@@ -26190,7 +26182,7 @@
   }
  },
  "bythom.com": {
-  "checked": "2026-11-25T07:08:18Z",
+  "checked": "2027-01-01T06:35:05Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -26213,9 +26205,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:08:18Z",
+   "checked": "2027-01-01T06:35:05Z",
    "title": "Cameras and Photography Explained by Thom Hogan",
-   "generator": "NewBox 2.2.3 (55)",
+   "generator": "NewBox 2.4.0 (58)",
    "feeds": [],
    "hcard": false,
    "rel_me": [],
@@ -26223,7 +26215,7 @@
   }
  },
  "bzg.fr": {
-  "checked": "2026-11-25T07:08:21Z",
+  "checked": "2027-01-01T06:35:08Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -26248,7 +26240,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:08:21Z",
+   "checked": "2027-01-01T06:35:08Z",
    "title": null,
    "generator": null,
    "feeds": [],
