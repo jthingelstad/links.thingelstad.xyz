@@ -15,7 +15,7 @@ what it points at and what points at it. Machine interfaces (JSON, Markdown,
 `llms.txt`, a feed, a SQLite file) beside every human page. An homage to the
 hyperlink.
 
-This is the fourth run at the idea, and the first with the whole corpus and a
+This is the third run at the idea, and the first with the whole corpus and a
 real connection layer:
 
 - **links_thing (2012)**: a Semantic MediaWiki bookmarking wiki, nearly 4,000
