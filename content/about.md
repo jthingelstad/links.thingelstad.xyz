@@ -27,7 +27,7 @@ issues of [The Weekly Thing](https://weekly.thingelstad.com/) that carried them.
 That is from [How I Find Links](https://www.thingelstad.com/2023/10/07/how-i-find.html),
 where I also wrote: "To me this feels like an ever growing database of knowledge."
 
-This is my fourth attempt at doing something with that database, after a wiki in
+This is my third attempt at doing something with that database, after a wiki in
 2012 and a link blog from 2017 to 2021. In
 [January 2024](https://weekly.thingelstad.com/archive/274/) I wrote: "I may create
 a link blog again in the future, but if I did I want it to not be
