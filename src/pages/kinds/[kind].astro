@@ -46,7 +46,7 @@ const lens: LensFacts = {
 
 <Layout
   title={`${words.title} · Linking Things`}
-  description={`${plural(list.length, 'link')} of the kind ${words.name.toLowerCase()} that Jamie Thingelstad has saved. ${words.about}`}
+  description={`${words.title} Jamie Thingelstad has saved, ${number(list.length)} of them. ${words.about}`}
   alternates={feedAlternates(feed)}
   feed
   card={{

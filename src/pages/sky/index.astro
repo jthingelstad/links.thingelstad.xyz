@@ -24,9 +24,9 @@ const families = constellations();
   <div class="sky-intro">
     <h1 class="page-title">Sky</h1>
     <p class="lede">
-      Every link a star, {number(stars.size)} of them, placed by what it says,
-      its ten nearest in meaning a click away. Time lays the same sky out by
-      year, 2005 farthest away.
+      Each of the {number(stars.size)} links is a star, and links about similar
+      things are close together. Click one to see the ten most like it. Choose
+      Time to sort the sky by year, with 2005 farthest away.
     </p>
   </div>
 
@@ -35,8 +35,9 @@ const families = constellations();
   <section class="constellations" aria-labelledby="constellations">
     <h2 id="constellations">Constellations</h2>
     <p class="constellations-lede">
-      The {skyTopics.length} topics the links fall into, each family a colour in
-      the sky, largest first, with the links nearest the middle of each.
+      The links fall into {skyTopics.length} topics, largest first. Topics in
+      the same family share a color. Under each are the links closest to its
+      center.
     </p>
     {families.map(({ family, topics }) => (
       <section class="constellation-family">

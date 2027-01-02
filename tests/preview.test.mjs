@@ -132,7 +132,7 @@ test('what connects a link comes in the record order, three to a group', () => {
         undefined,
         'ijk',
         '/links/aaaaaaaaaaaa/',
-        'All 4 on its record',
+        'All 4 on its page',
       ],
       [
         'More from',

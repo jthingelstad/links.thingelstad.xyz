@@ -447,7 +447,7 @@ export function findStars(sky: SkyData, query: Query): number[] | null {
 
 // A found set in words for the card: how many, and the years they span.
 export function foundWords(sky: SkyData, found: number[]) {
-  if (!found.length) return 'No titles or sites have those words.';
+  if (!found.length) return 'No links found. Try searching the notes too.';
   const years = found.map((i) => calendarYear(sky.day[i]));
   const first = Math.min(...years);
   const last = Math.max(...years);

@@ -286,7 +286,7 @@ export async function initSearch() {
       engine = await pagefind();
     } catch {
       status.textContent =
-        'Search could not load. Every link is also listed by year, issue and host.';
+        'Search could not load. Every link is also listed by year, issue and site.';
       return;
     }
     if (current !== run) return;

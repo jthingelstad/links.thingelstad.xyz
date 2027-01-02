@@ -517,7 +517,7 @@ for (const [name, viewport] of [
       await page
         .locator('.sky-home [data-home-find] .sky-home-lede')
         .textContent(),
-      'No titles or sites have those words.',
+      'No links found. Try searching the notes too.',
     );
     // Doors from the whole sky takes a star, and the address says which.
     await landing();
