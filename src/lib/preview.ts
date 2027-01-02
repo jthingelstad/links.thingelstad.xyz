@@ -118,7 +118,7 @@ export function sections(twin: Twin, limit = 3): Section[] {
               ? {
                   more: {
                     href: record,
-                    text: `All ${number(refs.length)} on its record`,
+                    text: `All ${number(refs.length)} on its page`,
                   },
                 }
               : {}),

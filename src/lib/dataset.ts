@@ -323,7 +323,7 @@ export function llmsTxt() {
     '',
     '## Pages',
     '',
-    `- [Home](${a('/')}): a search box and the number of links in the index`,
+    `- [Home](${a('/')}): the sky, every link as a star, with a search box`,
     `- [Search](${a('/search/')}): full-text search over titles, notes and hosts, with \`site:\`, \`year:\`, \`wt:\` and \`kind:\``,
     `- [Newest](${a(newestPath)}): the ${FEED_SIZE} links saved most recently`,
     `- [Years](${a('/years/')}): the links saved each year, by month`,

@@ -46,7 +46,7 @@ export async function renderCard(
   title.append(anchor(record, sky.titles[i]));
   if (sky.titles[i].length > 80) title.classList.add('long');
   const foot = element('p', 'sky-card-foot');
-  foot.append(anchor(record, 'Its record'));
+  foot.append(anchor(record, 'Open its page'));
   if (back >= 0) {
     const button = element(
       'button',
@@ -83,7 +83,7 @@ export async function renderCard(
       element(
         'p',
         'sky-card-failed',
-        'Its note did not load. Its record has it.',
+        "The note didn't load. You can read it on the link's page.",
       ),
     );
   }

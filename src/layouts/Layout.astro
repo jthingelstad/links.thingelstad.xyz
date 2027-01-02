@@ -46,7 +46,7 @@ interface Props {
 const SITE_NAME = 'Linking Things';
 const {
   title = SITE_NAME,
-  description = 'Every link Jamie Thingelstad has saved since 2005: a searchable, connected database of twenty-one years of curation.',
+  description = 'Every link Jamie Thingelstad has saved since 2005. Search them, or look around.',
   alternates = [],
   notFound = false,
   noindex = false,
@@ -219,7 +219,7 @@ const current = (href: string) =>
     </main>
     <footer class="site-footer">
       <p>
-        Every link saved since 2005 by{' '}
+        Every link{' '}
         <a class="h-card" href={owner.url} rel="me author">
           <img
             class="u-photo"
@@ -231,9 +231,9 @@ const current = (href: string) =>
           <span class="p-name">{owner.name}</span>
           <data class="u-url" value={owner.url}></data>
           <data class="p-note" value={owner.note}></data>
-        </a>
-        , as a database: one page per link, and what connects them. Times are US
-        Central. <a href="/about/">About</a>
+        </a>{' '}
+        has saved since 2005, each with its own page. Times are US Central.{' '}
+        <a href="/about/">About</a>
       </p>
     </footer>
     <Analytics />

@@ -81,12 +81,9 @@ const waysIn = [
   {!lens && (
     <>
       <p class="doors-about doors-only">
-        One link at a time, and the ten nearest it in meaning as doors to step
-        through
-        <span class="doors-wide">
-          , each on the side where it lies on the map behind
-        </span>
-        . The path you take is kept as you go.
+        One link at a time, with the ten most like it
+        <span class="doors-wide"> around the edges</span>. Pick one to go there.
+        Your path is saved as you go.
       </p>
       <div class="doors" hidden>
         <canvas class="doors-map" aria-hidden="true"></canvas>
@@ -131,7 +128,7 @@ const waysIn = [
       data-suggest={suggestPath}
     >
       <label class="sr-only" for="sky-find">
-        Find links by the words of their titles and sites
+        Search link titles and sites
       </label>
       <input
         id="sky-find"
@@ -213,7 +210,7 @@ const waysIn = [
         <a
           class="sky-lens-close"
           href="/"
-          aria-label="Close the lens: the whole sky"
+          aria-label="Back to the whole sky"
           title="The whole sky"
         >
           <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true">
@@ -237,9 +234,9 @@ const waysIn = [
   <aside class="sky-home sky-card-body sky-only" aria-label="The whole sky">
     <div data-home-about>
       <p class="sky-home-lede">
-        <b>{number(stars.size)}</b> links saved since {years[0]}. Each is a
-        star, set beside the links it is most like. Choose one to open it, or
-        find some by their words.
+        <b>{number(stars.size)}</b> links saved since {years[0]}. Each one is a
+        star, close to the links it's most like. Choose one to open it, or
+        search for a word.
       </p>
       {home &&
         quotes.map((quote, i) => (

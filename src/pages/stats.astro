@@ -158,7 +158,7 @@ const tiles = [
     sub: `${percent(s.withNote, s.links)} of links`,
   },
   {
-    label: 'Bare links',
+    label: 'Links without a note',
     value: number(s.links - s.withNote),
     sub: 'No note, only the link',
   },
@@ -235,13 +235,12 @@ const sections = [
 
 <Layout
   title="Statistics · Linking Things"
-  description="Linking volume along a number of dimensions: Jamie Thingelstad's links by year, month, weekday and hour, notes, Weekly Thing issues and sites."
+  description="How many links Jamie Thingelstad has saved, when, and from where: by year, month, weekday and hour, notes, Weekly Thing issues and sites."
 >
   <h1 class="page-title">Statistics</h1>
   <p class="lede">
-    Linking volume along a number of dimensions, from the first link, saved{' '}
-    {dayLabel(firstDay)}, to the latest, saved {dayLabel(lastDay)}. Every number
-    here is computed from the data when the site is built. Days, weekdays and
+    How many links Jamie has saved, when, and from where. The first was saved{' '}
+    {dayLabel(firstDay)} and the latest {dayLabel(lastDay)}. Days, weekdays and
     hours are US Central.
   </p>
   <nav class="stats-nav" aria-label="On this page">
@@ -497,8 +496,8 @@ const sections = [
   <section class="stats-section" id="notes">
     <h2>Notes</h2>
     <p>
-      A note is the text saved with a link; a bare link has none. Lengths are in
-      characters.
+      A note is the text saved with a link. Some links don't have one. Lengths
+      are in characters.
     </p>
     <div class="stats-grid">
       <Figure
@@ -699,7 +698,7 @@ const sections = [
 
       <Figure
         id="concentration"
-        title="How concentrated the linking is"
+        title="How many links come from the top sites"
         caption={`${topTen ? `The 10 most-linked sites hold ${percent(topTen.links, s.links)} of all links` : ''}${topHundred ? `, the top 100 ${percent(topHundred.links, s.links)}` : ''}. The ${number(s.singles)} sites with a single link hold ${percent(s.singles, s.links)}.`}
       >
         <HBars

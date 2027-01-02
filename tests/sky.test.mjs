@@ -308,7 +308,10 @@ test('Find: site:, year:, wt: and kind: narrow it, alone or with words', () => {
 });
 
 test('Find in words: how many, and the years they span', () => {
-  assert.equal(foundWords(FOUR, []), 'No titles or sites have those words.');
+  assert.equal(
+    foundWords(FOUR, []),
+    'No links found. Try searching the notes too.',
+  );
   assert.equal(foundWords(FOUR, [0]), 'One link, in 2012.');
   assert.equal(foundWords(FOUR, [0, 2]), '2 links, in 2012.');
   assert.equal(foundWords(FOUR, [3, 0]), '2 links, from 2012 to 2024.');

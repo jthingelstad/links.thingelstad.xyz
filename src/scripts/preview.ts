@@ -160,7 +160,7 @@ export async function showPreview(
       element(
         'p',
         'preview-failed',
-        'Its note and connections did not load. Its record has them.',
+        "This didn't load. You can see it all on the link's page.",
       ),
     );
     return;

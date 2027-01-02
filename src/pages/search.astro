@@ -11,7 +11,7 @@ const numbers = issues.flatMap((issue) => issue.number ?? []);
 
 <Layout
   title="Search · Linking Things"
-  description="Search every link Jamie Thingelstad has saved since 2005, by title, note and host."
+  description="Search every link Jamie Thingelstad has saved since 2005, by title, note and site."
 >
   <div
     data-search
@@ -76,11 +76,11 @@ const numbers = issues.flatMap((issue) => issue.number ?? []);
       </label>
     </div>
     <p class="search-help">
-      Also <code>site:macstories.net</code>, <code>year:2019</code>,{' '}
+      You can also use <code>site:macstories.net</code>, <code>year:2019</code>,{' '}
       <code>wt:300</code>, <code>kind:video</code>,{' '}
-      <code>"exact word or phrase"</code> and <code>-word</code>; start one and
-      the box suggests the rest. Press <kbd>/</kbd> to search, arrow keys to
-      move through suggestions and results.
+      <code>"exact word or phrase"</code> and <code>-word</code>. Start typing
+      one and you'll see suggestions. Press <kbd>/</kbd> to search, arrow keys
+      to move through suggestions and results.
     </p>
     <div class="search-layout">
       <div class="search-main">
