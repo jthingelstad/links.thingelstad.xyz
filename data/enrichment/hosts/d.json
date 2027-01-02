@@ -1,6 +1,6 @@
 {
  "d0.awsstatic.com": {
-  "checked": "2026-11-25T07:36:40Z",
+  "checked": "2027-01-02T06:48:41Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -12,14 +12,14 @@
     "65.8.27.115"
    ],
    "aaaa": [
-    "2600:9000:2123:3200:f:6dc5:9bc0:93a1",
-    "2600:9000:2123:4000:f:6dc5:9bc0:93a1",
-    "2600:9000:2123:7c00:f:6dc5:9bc0:93a1",
-    "2600:9000:2123:8c00:f:6dc5:9bc0:93a1",
-    "2600:9000:2123:9200:f:6dc5:9bc0:93a1",
-    "2600:9000:2123:a000:f:6dc5:9bc0:93a1",
-    "2600:9000:2123:ac00:f:6dc5:9bc0:93a1",
-    "2600:9000:2123:ae00:f:6dc5:9bc0:93a1"
+    "2600:9000:2123:1400:f:6dc5:9bc0:93a1",
+    "2600:9000:2123:2000:f:6dc5:9bc0:93a1",
+    "2600:9000:2123:3e00:f:6dc5:9bc0:93a1",
+    "2600:9000:2123:5a00:f:6dc5:9bc0:93a1",
+    "2600:9000:2123:8600:f:6dc5:9bc0:93a1",
+    "2600:9000:2123:b400:f:6dc5:9bc0:93a1",
+    "2600:9000:2123:b800:f:6dc5:9bc0:93a1",
+    "2600:9000:2123:dc00:f:6dc5:9bc0:93a1"
    ],
    "cname": null,
    "ns": [
@@ -36,7 +36,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:36:40Z",
+   "checked": "2027-01-02T06:48:41Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -47,7 +47,7 @@
   }
  },
  "d2lang.com": {
-  "checked": "2026-11-25T07:36:42Z",
+  "checked": "2027-01-02T06:48:44Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -72,9 +72,9 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:36:42Z",
+   "checked": "2027-01-02T06:48:44Z",
    "title": "Home | D2 Documentation",
-   "generator": "Docusaurus v3.8.1",
+   "generator": "Docusaurus v3.10.2",
    "feeds": [
     {
      "type": "rss",
@@ -93,7 +93,7 @@
   }
  },
  "da.vidbuchanan.co.uk": {
-  "checked": "2026-11-25T07:36:45Z",
+  "checked": "2027-01-02T06:48:47Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -111,7 +111,7 @@
    "error": "does not resolve"
   },
   "home": {
-   "checked": "2026-11-25T07:36:45Z",
+   "checked": "2027-01-02T06:48:47Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -122,7 +122,7 @@
   }
  },
  "dabbledb.com": {
-  "checked": "2026-11-25T07:36:45Z",
+  "checked": "2027-01-02T06:48:48Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -149,7 +149,7 @@
    "error": "timeout"
   },
   "home": {
-   "checked": "2026-11-25T07:36:45Z",
+   "checked": "2027-01-02T06:48:48Z",
    "title": null,
    "generator": null,
    "feeds": [],
@@ -160,7 +160,7 @@
   }
  },
  "dabeaz.com": {
-  "checked": "2026-11-25T07:37:17Z",
+  "checked": "2027-01-02T06:49:21Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -182,7 +182,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:37:17Z",
+   "checked": "2027-01-02T06:49:21Z",
    "title": "Dabeaz",
    "generator": null,
    "feeds": [],
@@ -192,7 +192,7 @@
   }
  },
  "dadant.com": {
-  "checked": "2026-11-25T07:37:19Z",
+  "checked": "2027-01-02T06:49:23Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -217,31 +217,21 @@
   "https": {
    "reachable": true,
    "redirects_http": true,
-   "status": 200
+   "status": 403
   },
   "home": {
-   "checked": "2026-11-25T07:37:19Z",
-   "title": "Quality Beekeeping Supplies & Accessories | Dadant & Sons",
-   "generator": "WP Rocket 3.20.3",
-   "feeds": [
-    {
-     "type": "rss",
-     "url": "https://www.dadant.com/feed/",
-     "title": "Beekeeping Supplies & Equipment | Dadant & Sons 1863 » Feed"
-    },
-    {
-     "type": "rss",
-     "url": "https://www.dadant.com/comments/feed/",
-     "title": "Beekeeping Supplies & Equipment | Dadant & Sons 1863 » Comments Feed"
-    }
-   ],
+   "checked": "2027-01-02T06:49:23Z",
+   "title": null,
+   "generator": null,
+   "feeds": [],
    "hcard": false,
    "rel_me": [],
-   "webmention": null
+   "webmention": null,
+   "error": "HTTP 403 (Cloudflare challenge)"
   }
  },
  "daddytypes.com": {
-  "checked": "2026-11-25T07:37:20Z",
+  "checked": "2027-01-02T06:49:25Z",
   "method": "enrich_hosts",
   "version": 2,
   "dns": {
@@ -263,7 +253,7 @@
    "status": 200
   },
   "home": {
-   "checked": "2026-11-25T07:37:20Z",
+   "checked": "2027-01-02T06:49:25Z",
    "title": "Daddy Types — the weblog for new dads",
    "generator": "Movable Type Pro 4.34-en",
    "feeds": [
